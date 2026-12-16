@@ -26,9 +26,9 @@
   <meta name="twitter:description" content="24-Hour UP FSDA 2026 Compliance Website, Weekly Medicine Stock Updater &amp; Counter QR Standee for UP Retail &amp; Hospital Pharmacies." />
   <meta name="twitter:image" content="https://www.papasystem.in/og-banner.png" />
 
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
-  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
 
   <!-- Structured Data (LocalBusiness + FAQPage) -->
   <script type="application/ld+json">
@@ -112,14 +112,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
 
   <!-- Compiled Static Tailwind CSS -->
-  <link rel="stylesheet" href="/styles.css?v=1" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
 
   <!-- QRCode Generator Library with Complete Offline Deterministic Fallback -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 
   <style>
     html {
-      scroll-padding-top: 124px;
+      scroll-padding-top: 96px;
       overflow-x: clip;
     }
 
@@ -255,22 +255,21 @@
     </div>
 
     <!-- Main Single-Line Sticky Navigation Inside Crisp White Card Holder -->
-    <div class="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 py-2">
-      <div class="bg-white text-navy-900 rounded-2xl px-2.5 sm:px-5 flex items-center justify-between gap-2 sm:gap-3 h-14 sm:h-16 shadow-xl border border-white">
-        <!-- Geometric Shield-Checkmark SVG + Brand Title -->
+    <div class="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 py-1.5">
+      <div class="bg-white text-navy-900 rounded-2xl px-3 sm:px-5 flex items-center justify-between gap-2 sm:gap-3 h-12 sm:h-14 shadow-xl border border-white">
+        <!-- Exact PAPA SYSTEM Shield Mark + Brand Title -->
         <a href="#" class="flex items-center gap-2 sm:gap-2.5 min-w-0 shrink group focus:outline-none">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-navy-900 flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition-transform">
-            <svg class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M20 4L7 9.5V19.5C7 27.8 12.5 35.1 20 37C27.5 35.1 33 27.8 33 19.5V9.5L20 4Z" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" />
-              <path d="M13.5 19.5L18 24L29 12.5" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
+          <img
+            src="/papa-logo-mark.png"
+            alt="PAPA SYSTEM Logo"
+            class="h-8 sm:h-10 w-auto object-contain shrink-0 group-hover:scale-105 transition-transform"
+          />
           <div class="min-w-0">
             <div class="flex items-center gap-1 leading-none">
               <span class="font-heading text-base sm:text-xl tracking-tight text-navy-900">PAPA</span>
               <span class="font-heading text-base sm:text-xl tracking-tight text-burnt-600">SYSTEM</span>
             </div>
-            <span class="hidden sm:block text-[10px] font-semibold uppercase tracking-[0.13em] text-slate-500 mt-1">
+            <span class="hidden sm:block text-[9px] font-semibold uppercase tracking-[0.13em] text-slate-500 mt-0.5">
               UP Pharmacy Compliance
             </span>
           </div>
@@ -286,16 +285,16 @@
           <a href="#faq" class="whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
         </nav>
 
-        <!-- Right-Aligned Burnt Orange Call/WhatsApp CTA + Mobile Hamburger -->
-        <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <!-- Right-Aligned Burnt Orange Call CTA + Brand-Native Desk Chat Icon + Mobile Hamburger -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <a
             href="tel:+917837313315"
-            class="btn-glossy whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 sm:gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-[11px] sm:text-[13px] px-2.5 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-md transition-all"
+            class="btn-glossy whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 sm:gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-[11px] sm:text-[13px] px-2.5 sm:px-4 py-2 rounded-xl shadow-md transition-all"
           >
             <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
             </svg>
-            <span class="hidden sm:inline whitespace-nowrap">Call / WhatsApp:</span>
+            <span class="hidden sm:inline whitespace-nowrap">Call / Desk:</span>
             <span class="whitespace-nowrap">7837313315</span>
           </a>
 
@@ -303,12 +302,12 @@
             href="https://wa.me/917837313315?text=Hello%20PAPA%20SYSTEM%2C%20I%20want%20UP%20FSDA%202026%20Website%20%26%20Counter%20QR%20compliance%20setup%20for%20my%20pharmacy."
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Chat on WhatsApp"
-            title="Chat on WhatsApp"
-            class="hidden md:inline-flex items-center justify-center w-10 h-10 rounded-xl bg-navy-900 hover:bg-navy-800 text-white shrink-0 transition-colors"
+            aria-label="Message Support Desk"
+            title="Message Support Desk"
+            class="hidden md:inline-flex items-center justify-center w-9 h-9 rounded-xl bg-navy-900 hover:bg-navy-800 text-burnt-500 border border-navy-800 shrink-0 transition-colors"
           >
-            <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
             </svg>
           </a>
 
@@ -318,7 +317,7 @@
             type="button"
             aria-label="Open Navigation Menu"
             aria-expanded="false"
-            class="xl:hidden p-2 sm:p-2.5 rounded-xl border border-slate-200 text-navy-900 hover:bg-slate-100 transition-colors shrink-0"
+            class="xl:hidden p-2 rounded-xl border border-slate-200 text-navy-900 hover:bg-slate-100 transition-colors shrink-0"
           >
             <svg id="iconBars" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -351,16 +350,16 @@
   </header>
 
   <!-- ==================== 2. HERO SECTION + GLOSSY OFFICIAL PROVISION NOTICE CARD ==================== -->
-  <section id="official-provision" class="relative bg-navy-grid text-white overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24 border-b border-navy-800">
+  <section id="official-provision" class="relative bg-navy-grid text-white overflow-hidden pt-5 pb-8 sm:pt-7 sm:pb-10 border-b border-navy-800">
     <!-- Decorative Burnt Orange Geometric Diagonal Slash Accent -->
     <div class="hidden lg:block absolute top-0 right-0 w-80 h-full bg-navy-950/60 skew-x-[-18deg] translate-x-28 pointer-events-none"></div>
     <div class="hidden lg:block absolute top-0 right-0 w-24 h-full bg-burnt-600/90 skew-x-[-18deg] translate-x-8 pointer-events-none"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-7 items-center">
 
         <!-- LEFT COLUMN: Headline, Value Proposition, CTAs & MSME Trust Strip (6 Cols) -->
-        <div class="lg:col-span-6 min-w-0 space-y-6">
+        <div class="lg:col-span-6 min-w-0 space-y-4">
           <div class="inline-flex flex-wrap items-center gap-2 bg-navy-800/90 border border-slate-700 rounded-2xl sm:rounded-full px-3.5 py-1.5 max-w-full shadow-sm">
             <span class="px-2 py-0.5 text-[10px] font-heading uppercase tracking-wider bg-burnt-600 text-white rounded-full shrink-0">
               UP FSDA 2026 Guide
@@ -370,20 +369,20 @@
             </span>
           </div>
 
-          <h1 class="font-heading text-3xl sm:text-4xl lg:text-[42px] leading-[1.16] tracking-tight text-white">
+          <h1 class="font-heading text-2xl sm:text-4xl lg:text-[38px] leading-[1.14] tracking-tight text-white">
             UP FSDA 2026 Website &amp; Counter QR Compliance —
             <span class="text-burnt-500">Live in 24 Hours</span>
           </h1>
 
-          <p class="text-sm sm:text-base lg:text-[17px] text-slate-300 leading-relaxed">
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
             Built exclusively for <strong class="text-white font-semibold">Uttar Pradesh retail medical stores and hospital pharmacies</strong>. Protect your drug licence from show-cause notices with a publicly accessible compliance webpage, weekly medicine stock updater, and printable billing counter QR standee.
           </p>
 
           <!-- Primary CTAs -->
-          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-0.5">
             <a
               href="#whatsapp-onboarding"
-              class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-xs sm:text-sm px-5 py-3.5 sm:py-4 rounded-xl shadow-lg shadow-burnt-600/30 transition-all text-center"
+              class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-xs sm:text-sm px-5 py-3.5 rounded-xl shadow-lg shadow-burnt-600/30 transition-all text-center"
             >
               <span>Start 24-Hr Setup on WhatsApp</span>
               <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
@@ -393,7 +392,7 @@
 
             <a
               href="#qr-generator"
-              class="shrink-0 inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-navy-900 font-heading text-xs sm:text-sm px-5 py-3.5 sm:py-4 rounded-xl shadow-lg transition-all text-center"
+              class="shrink-0 inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-navy-900 font-heading text-xs sm:text-sm px-5 py-3.5 rounded-xl shadow-lg transition-all text-center"
             >
               <svg class="w-4 h-4 text-burnt-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
@@ -403,14 +402,14 @@
           </div>
 
           <!-- MSME Trust Card Holder (Crisp White Surface) -->
-          <div class="pt-2">
-            <div class="white-card-holder rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-l-4 border-l-burnt-600">
+          <div class="pt-1">
+            <div class="white-card-holder rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-l-4 border-l-burnt-600">
               <div class="flex items-center gap-3 min-w-0">
-                <div class="w-10 h-10 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-                    <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
-                  </svg>
-                </div>
+                <img
+                  src="/papa-logo-mark.png"
+                  alt="PAPA SYSTEM Verified Emblem"
+                  class="h-9 w-auto object-contain shrink-0"
+                />
                 <div class="min-w-0">
                   <p class="text-xs font-heading text-navy-900 tracking-wide">
                     MSME Registered: <span class="text-burnt-600">UDYAM-UP-28-0255774</span>
@@ -431,21 +430,23 @@
         <!-- RIGHT COLUMN: GLOSSY OFFICIAL PROVISION NOTICE CARD (6 Cols) -->
         <div class="lg:col-span-6 min-w-0">
           <div class="glossy-notice-surface rounded-2xl overflow-hidden border-2 border-white text-navy-900 relative">
-            <!-- Subtle Shield Watermark -->
-            <svg class="absolute inset-0 m-auto w-72 h-72 text-navy-900/[0.04] pointer-events-none" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M20 4L7 9.5V19.5C7 27.8 12.5 35.1 20 37C27.5 35.1 33 27.8 33 19.5V9.5L20 4Z" stroke="currentColor" stroke-width="2.5" />
-              <path d="M13.5 19.5L18 24L29 12.5" stroke="#EA580C" stroke-opacity="0.14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
+            <!-- Exact PAPA SYSTEM Shield Watermark -->
+            <img
+              src="/papa-logo-mark.png"
+              alt=""
+              aria-hidden="true"
+              class="absolute inset-0 m-auto w-56 h-auto opacity-[0.06] pointer-events-none select-none"
+            />
 
             <!-- Glossy Card Header Banner -->
-            <div class="relative bg-navy-900 px-5 py-4 border-b-4 border-burnt-600 overflow-hidden">
+            <div class="relative bg-navy-900 px-4 py-3 border-b-4 border-burnt-600 overflow-hidden">
               <div class="absolute top-0 right-0 w-28 h-full bg-burnt-600/90 skew-x-[-22deg] translate-x-10 pointer-events-none"></div>
               <div class="relative flex flex-wrap items-center justify-between gap-2">
                 <div class="min-w-0">
                   <span class="inline-block bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded whitespace-nowrap">
                     Official Compliance Notice
                   </span>
-                  <h2 class="font-heading text-white text-sm sm:text-base lg:text-[17px] mt-1 tracking-tight">
+                  <h2 class="font-heading text-white text-sm sm:text-base mt-1 tracking-tight">
                     MANDATORY PUBLIC NOTICE — FSDA/OC/2026-27/3208
                   </h2>
                 </div>
@@ -456,12 +457,12 @@
             </div>
 
             <!-- 7 Official Provisions with Burnt Orange Left Accent Bar -->
-            <div class="relative m-3.5 sm:m-4 p-4 sm:p-5 bg-white border border-slate-200 border-l-4 border-l-burnt-600 rounded-r-xl shadow-xs space-y-3">
-              <p class="text-xs font-semibold text-navy-800 pb-2 border-b border-slate-200">
+            <div class="relative m-3 p-3.5 sm:p-4 bg-white border border-slate-200 border-l-4 border-l-burnt-600 rounded-r-xl shadow-xs space-y-2">
+              <p class="text-xs font-semibold text-navy-800 pb-1.5 border-b border-slate-200">
                 Complete Summary of Mandatory Provisions for Retail &amp; Hospital Pharmacies in Uttar Pradesh:
               </p>
 
-              <ul class="space-y-2.5 text-xs sm:text-[13px] leading-snug">
+              <ul class="space-y-1.5 text-xs leading-snug">
                 <li class="flex items-start gap-2.5">
                   <span class="mt-0.5 w-5 h-5 rounded-md bg-burnt-600/15 text-burnt-600 font-bold flex items-center justify-center shrink-0 text-[11px]">✓</span>
                   <div class="min-w-0">
@@ -537,8 +538,8 @@
   </section>
 
   <!-- ==================== 3. DUAL-DIRECTION UP DISTRICTS COVERAGE RIBBONS ==================== -->
-  <section aria-label="Uttar Pradesh Districts Served" class="py-10 bg-navy-grid border-b border-navy-800 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5 text-center">
+  <section aria-label="Uttar Pradesh Districts Served" class="py-6 bg-navy-grid border-b border-navy-800 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-3.5 text-center">
       <p class="font-heading text-xs sm:text-sm uppercase tracking-wider text-amber-300">
         24-Hour Remote Onboarding Across All 75 Uttar Pradesh Districts
       </p>
@@ -662,21 +663,21 @@
   </section>
 
   <!-- ==================== 4. COMPLETE UP FSDA 2026 COMPLIANCE SERVICES GRID ==================== -->
-  <section id="services" class="py-16 sm:py-24 bg-navy-grid text-white border-b border-navy-800">
+  <section id="services" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-xs uppercase tracking-wider">
+      <div class="max-w-3xl mx-auto text-center space-y-2 mb-7 sm:mb-8">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
           Complete 6-Module Compliance Stack
         </span>
-        <h2 class="font-heading text-2xl sm:text-4xl text-white tracking-tight">
+        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
           Everything Required to Fulfill UP FSDA 2026 Rules
         </h2>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
           We configure, host, and maintain every clause of Circular <strong class="text-white font-semibold">FSDA/OC/2026-27/3208</strong> so your pharmacy stays 100% inspection-ready without technical hassle.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
         <!-- Card 1 (Crisp White Card Holder) -->
         <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
           <div>
@@ -819,35 +820,35 @@
   </section>
 
   <!-- ==================== 5. INTERACTIVE INSTANT PHARMACY COUNTER QR CODE STANDEE GENERATOR ==================== -->
-  <section id="qr-generator" class="py-16 sm:py-24 bg-navy-grid text-white border-b border-navy-800">
+  <section id="qr-generator" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-xs uppercase tracking-wider">
+      <div class="max-w-3xl mx-auto text-center space-y-2 mb-6">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
           Free Interactive Counter Tool
         </span>
-        <h2 class="font-heading text-2xl sm:text-4xl text-white tracking-tight">
+        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
           Instant Pharmacy Counter QR Code Standee Generator
         </h2>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-          Type your medical store details below to preview a real, scannable <strong class="text-white font-semibold">UP FSDA 2026 Counter QR Standee</strong> and download the high-resolution PNG image ready for printing.
+        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+          Type your medical store details below to preview a real, scannable <strong class="text-white font-semibold">UP FSDA 2026 Counter QR Standee</strong> and download the print-ready PNG.
         </p>
       </div>
 
-      <div class="white-card-holder border-2 border-white rounded-3xl p-5 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      <div class="white-card-holder border-2 border-white rounded-3xl p-5 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <!-- Left Inputs (6 Cols) -->
-        <div class="lg:col-span-6 space-y-5 min-w-0">
-          <div class="border-b border-slate-200 pb-4">
-            <h3 class="font-heading text-lg sm:text-xl text-navy-900">
+        <div class="lg:col-span-6 space-y-4 min-w-0">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="font-heading text-base sm:text-lg text-navy-900">
               1. Enter Your Pharmacy Details
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            <p class="text-xs text-slate-600 mt-0.5">
               The counter standee preview updates live on the right as you type.
             </p>
           </div>
 
-          <div class="space-y-4">
+          <div class="space-y-3">
             <div>
-              <label for="qrStoreName" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1.5">
+              <label for="qrStoreName" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1">
                 Pharmacy / Medical Store Name *
               </label>
               <input
@@ -855,13 +856,13 @@
                 type="text"
                 value="SHREE BALAJI MEDICOS"
                 placeholder="e.g., Shree Balaji Medicos"
-                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
               />
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label for="qrLicenceNo" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1.5">
+                <label for="qrLicenceNo" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1">
                   Drug Licence No. (Form 20/21) *
                 </label>
                 <input
@@ -869,12 +870,12 @@
                   type="text"
                   value="UP-GBN-20-2026-1042"
                   placeholder="e.g., UP-GBN-20-2026-1042"
-                  class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
                 />
               </div>
 
               <div>
-                <label for="qrCity" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1.5">
+                <label for="qrCity" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1">
                   City / District in UP *
                 </label>
                 <input
@@ -882,13 +883,13 @@
                   type="text"
                   value="Noida, Uttar Pradesh"
                   placeholder="e.g., Lucknow, Uttar Pradesh"
-                  class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
                 />
               </div>
             </div>
 
             <div>
-              <div class="flex items-center justify-between gap-2 mb-1.5">
+              <div class="flex items-center justify-between gap-2 mb-1">
                 <label for="qrWebsiteUrl" class="block text-xs font-semibold uppercase tracking-wider text-navy-900">
                   Public Compliance Website URL *
                 </label>
@@ -905,19 +906,19 @@
                 type="url"
                 value="https://www.papasystem.in/#live-demo"
                 placeholder="https://www.papasystem.in/#live-demo"
-                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
               />
-              <p class="text-[11px] text-slate-500 mt-1.5">
+              <p class="text-[11px] text-slate-500 mt-1">
                 Default QR scans directly to our live compliance demo below. Upon 24-hour activation, we point your QR to your store's dedicated live URL.
               </p>
             </div>
           </div>
 
-          <div class="pt-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+          <div class="pt-1 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
             <button
               id="downloadStandeeBtn"
               type="button"
-              class="btn-glossy inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-xs sm:text-sm px-4 sm:px-6 py-3.5 rounded-xl shadow-md transition-all text-center"
+              class="btn-glossy inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-xl shadow-md transition-all text-center"
             >
               <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -927,7 +928,7 @@
 
             <a
               href="#whatsapp-onboarding"
-              class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-heading text-xs sm:text-sm px-5 py-3.5 rounded-xl transition-colors text-center"
+              class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-heading text-xs sm:text-sm px-5 py-3 rounded-xl transition-colors text-center"
             >
               <span>Activate Live Link</span>
             </a>
@@ -938,7 +939,7 @@
 
         <!-- Right Live High-Res HTML5 Canvas Standee Preview (6 Cols) -->
         <div class="lg:col-span-6 flex flex-col items-center justify-center min-w-0">
-          <div class="w-full max-w-[360px] bg-white p-3 rounded-2xl border border-slate-200 shadow-xl">
+          <div class="w-full max-w-[290px] bg-white p-2.5 rounded-2xl border border-slate-200 shadow-xl">
             <canvas
               id="standeeCanvas"
               width="720"
@@ -947,7 +948,7 @@
               class="w-full h-auto rounded-xl block"
             ></canvas>
           </div>
-          <p class="text-[11px] font-medium text-slate-500 mt-3 text-center">
+          <p class="text-[11px] font-medium text-slate-500 mt-2 text-center">
             High-resolution 720&times;960px print-ready card &bull; Scan with any phone camera to test URL
           </p>
         </div>
@@ -956,18 +957,18 @@
   </section>
 
   <!-- ==================== 6. INTERACTIVE LIVE STORE COMPLIANCE DEMO SWITCHER ==================== -->
-  <section id="live-demo" class="py-16 sm:py-24 bg-navy-grid text-white border-b border-navy-800">
+  <section id="live-demo" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-        <div class="max-w-2xl space-y-2.5 min-w-0">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-xs uppercase tracking-wider">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+        <div class="max-w-2xl space-y-1.5 min-w-0">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
             Interactive Store Compliance Preview
           </span>
-          <h2 class="font-heading text-2xl sm:text-4xl text-white tracking-tight">
+          <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
             What Drug Inspectors &amp; Customers See When They Scan Your QR
           </h2>
-          <p class="text-slate-300 text-sm sm:text-base">
-            Toggle between <strong class="text-white font-semibold">Retail Medical Store View</strong> and <strong class="text-white font-semibold">Hospital Pharmacy View (PTR / PTC / MRP)</strong> to inspect the exact layout we deploy for your pharmacy.
+          <p class="text-slate-300 text-xs sm:text-sm">
+            Toggle between <strong class="text-white font-semibold">Retail Medical Store View</strong> and <strong class="text-white font-semibold">Hospital Pharmacy View (PTR / PTC / MRP)</strong> to inspect the exact layout we deploy.
           </p>
         </div>
 
@@ -1010,7 +1011,7 @@
         </div>
 
         <!-- Simulated Store Header & Credentials -->
-        <div class="p-5 sm:p-8 space-y-6">
+        <div class="p-4 sm:p-6 space-y-5">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             <!-- Drug Licence & Premises Block (7 Cols) -->
             <div class="lg:col-span-7 bg-white border-2 border-navy-900/15 rounded-2xl p-5 space-y-4 min-w-0">
@@ -1129,21 +1130,21 @@
   </section>
 
   <!-- ==================== 7. TRANSPARENT PRICING SECTION ==================== -->
-  <section id="pricing" class="py-16 sm:py-24 bg-navy-grid text-white border-b border-navy-800">
+  <section id="pricing" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-xs uppercase tracking-wider">
+      <div class="max-w-3xl mx-auto text-center space-y-2 mb-8">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
           Transparent Pharmacy Setup Pricing
         </span>
-        <h2 class="font-heading text-2xl sm:text-4xl text-white tracking-tight">
+        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
           24-Hour Compliance Packages for Every Store Size
         </h2>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
           No hidden developer retainers. Every package includes full <strong class="text-white font-semibold">UP FSDA Circular FSDA/OC/2026-27/3208</strong> compliance, counter QR standee design, and official MSME invoice.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
         <!-- Plan 1: Starter Retail Plan (Crisp White Card Holder) -->
         <div class="white-card-holder rounded-3xl p-7 border-2 border-white flex flex-col justify-between min-w-0">
           <div>
@@ -1281,33 +1282,33 @@
   </section>
 
   <!-- ==================== 8. INTERACTIVE WHATSAPP 24-HOUR ONBOARDING LEAD FORM ==================== -->
-  <section id="whatsapp-onboarding" class="py-16 sm:py-24 bg-navy-grid text-white relative overflow-hidden border-b border-navy-800">
+  <section id="whatsapp-onboarding" class="py-10 sm:py-12 bg-navy-grid text-white relative overflow-hidden border-b border-navy-800">
     <div class="absolute top-0 right-0 w-96 h-96 bg-burnt-600/15 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
         <!-- Left Pitch Column (5 Cols) -->
-        <div class="lg:col-span-5 space-y-5 min-w-0">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600/20 border border-burnt-500/40 text-orange-200 font-heading text-xs uppercase tracking-wider">
-            24-Hour WhatsApp Activation
+        <div class="lg:col-span-5 space-y-4 min-w-0">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600/20 border border-burnt-500/40 text-orange-200 font-heading text-[11px] uppercase tracking-wider">
+            24-Hour Fast-Track Activation
           </span>
-          <h2 class="font-heading text-2xl sm:text-4xl text-white leading-tight">
+          <h2 class="font-heading text-2xl sm:text-3xl text-white leading-tight">
             Launch Your Pharmacy Website &amp; Counter QR in <span class="text-burnt-500">24 Hours</span>
           </h2>
-          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-            Fill in your pharmacy details and send your onboarding request directly to our compliance team on WhatsApp (<strong class="text-white font-semibold">7837313315</strong>). Once submitted, simply share photos of your Form 20/21 licence and UPPC pharmacist certificate on WhatsApp—we handle the rest.
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Fill in your pharmacy details and send your onboarding request directly to our compliance desk (<strong class="text-white font-semibold">+91 7837313315</strong>). Once submitted, simply share photos of your Form 20/21 licence and UPPC pharmacist certificate—we handle the rest.
           </p>
 
-          <div class="space-y-3 pt-2 text-xs sm:text-sm">
-            <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3.5">
+          <div class="space-y-2.5 pt-1 text-xs sm:text-sm">
+            <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
               <span class="w-7 h-7 rounded-lg bg-burnt-600 text-white font-heading text-xs flex items-center justify-center shrink-0">1</span>
               <span class="text-slate-200">Submit store details &amp; select your compliance plan</span>
             </div>
-            <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3.5">
+            <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
               <span class="w-7 h-7 rounded-lg bg-burnt-600 text-white font-heading text-xs flex items-center justify-center shrink-0">2</span>
-              <span class="text-slate-200">Share Form 20/21 &amp; Pharmacist photo on WhatsApp</span>
+              <span class="text-slate-200">Share Form 20/21 &amp; Pharmacist photo with our desk</span>
             </div>
-            <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3.5">
+            <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
               <span class="w-7 h-7 rounded-lg bg-burnt-600 text-white font-heading text-xs flex items-center justify-center shrink-0">3</span>
               <span class="text-slate-200">Receive live website link + printable counter QR in 24 hrs</span>
             </div>
@@ -1316,7 +1317,7 @@
 
         <!-- Right Interactive Form Card (7 Cols) -->
         <div class="lg:col-span-7 min-w-0">
-          <form id="onboardingForm" novalidate class="bg-white text-navy-900 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-200 space-y-5">
+          <form id="onboardingForm" novalidate class="bg-white text-navy-900 rounded-3xl p-5 sm:p-6 shadow-2xl border border-slate-200 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-4">
               <div>
                 <h3 class="font-heading text-lg sm:text-xl text-navy-900">
@@ -1415,21 +1416,21 @@
               </div>
             </div>
 
-            <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <button
                 type="submit"
-                class="btn-glossy flex-1 whitespace-nowrap inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-sm px-6 py-4 rounded-xl shadow-lg shadow-burnt-600/25 transition-all"
+                class="btn-glossy flex-1 whitespace-nowrap inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-sm px-6 py-3.5 rounded-xl shadow-lg shadow-burnt-600/25 transition-all"
               >
-                <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
                 </svg>
-                <span>Send on WhatsApp (7837313315)</span>
+                <span>Send Inquiry to Desk (7837313315)</span>
               </button>
 
               <button
                 id="copyInquiryBtn"
                 type="button"
-                class="whitespace-nowrap inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy-900 font-heading text-xs sm:text-sm px-5 py-4 rounded-xl border border-slate-300 transition-colors"
+                class="whitespace-nowrap inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy-900 font-heading text-xs sm:text-sm px-5 py-3.5 rounded-xl border border-slate-300 transition-colors"
               >
                 <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -1444,21 +1445,21 @@
   </section>
 
   <!-- ==================== 9. INSPECTION & COMPLIANCE FAQ ACCORDION ==================== -->
-  <section id="faq" class="py-16 sm:py-24 bg-navy-grid text-white">
+  <section id="faq" class="py-10 sm:py-12 bg-navy-grid text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center space-y-3 mb-12">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-xs uppercase tracking-wider">
+      <div class="text-center space-y-2 mb-7">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
           Inspection &amp; Compliance FAQ
         </span>
-        <h2 class="font-heading text-2xl sm:text-4xl text-white tracking-tight">
+        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
           Frequently Asked Questions on UP FSDA 2026 Rules
         </h2>
-        <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+        <p class="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
           Clear answers for Uttar Pradesh retail chemists, medical store owners, and hospital pharmacy managers.
         </p>
       </div>
 
-      <div class="space-y-3.5" id="faqAccordion">
+      <div class="space-y-2.5" id="faqAccordion">
         <!-- FAQ 1 (Crisp White Card Holder) -->
         <div class="faq-card is-open white-card-holder border-2 border-white rounded-2xl overflow-hidden">
           <button
@@ -1577,19 +1578,18 @@
   </section>
 
   <!-- ==================== 10. PROFESSIONAL FOOTER (DEEP NAVY CANVAS + CRISP WHITE CARD HOLDER) ==================== -->
-  <footer class="bg-navy-grid text-white pb-12 pt-4">
+  <footer class="bg-navy-grid text-white pb-10 pt-2">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="white-card-holder rounded-3xl border-t-4 border-t-burnt-600 p-7 sm:p-10 lg:p-12">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-8 border-b border-slate-200">
+      <div class="white-card-holder rounded-3xl border-t-4 border-t-burnt-600 p-6 sm:p-8 lg:p-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-7 border-b border-slate-200">
           <!-- Brand & MSME Credentials (5 Cols) -->
-          <div class="lg:col-span-5 space-y-4 min-w-0">
+          <div class="lg:col-span-5 space-y-3.5 min-w-0">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-navy-900 flex items-center justify-center shrink-0">
-                <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M20 4L7 9.5V19.5C7 27.8 12.5 35.1 20 37C27.5 35.1 33 27.8 33 19.5V9.5L20 4Z" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" />
-                  <path d="M13.5 19.5L18 24L29 12.5" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </div>
+              <img
+                src="/papa-logo-mark.png"
+                alt="PAPA SYSTEM Logo"
+                class="h-10 w-auto object-contain shrink-0"
+              />
               <div>
                 <div class="font-heading text-xl text-navy-900 leading-none">
                   PAPA <span class="text-burnt-600">SYSTEM</span>
@@ -1625,38 +1625,40 @@
             </ul>
           </div>
 
-          <!-- Official Registered Office & Contact (4 Cols) -->
+          <!-- Official Registered Office & Contact (4 Cols — Crisp Aligned 2-Column Grid) -->
           <div class="lg:col-span-4 space-y-3 min-w-0">
             <h3 class="font-heading text-xs uppercase tracking-wider text-navy-900">
               Official Office &amp; Support Desk
             </h3>
-            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700">
-              <li class="flex items-start gap-2.5">
-                <span class="text-burnt-600 font-bold shrink-0">Address:</span>
-                <span>Block-A, Omicron-1A, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201310</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <span class="text-burnt-600 font-bold shrink-0">Call / WhatsApp:</span>
+            <dl class="grid grid-cols-[120px_1fr] gap-x-3 gap-y-2.5 text-xs sm:text-sm text-slate-700 items-start">
+              <dt class="text-burnt-600 font-bold">Address:</dt>
+              <dd class="leading-snug">Block-A, Omicron-1A, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201310</dd>
+
+              <dt class="text-burnt-600 font-bold">Call / Desk:</dt>
+              <dd>
                 <a href="tel:+917837313315" class="text-navy-900 font-semibold hover:text-burnt-600 transition-colors">+91 7837313315</a>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <span class="text-burnt-600 font-bold shrink-0">Website:</span>
+              </dd>
+
+              <dt class="text-burnt-600 font-bold">Website:</dt>
+              <dd>
                 <a href="https://www.papasystem.in" target="_blank" rel="noopener noreferrer" class="text-burnt-600 font-semibold hover:underline">www.papasystem.in</a>
-              </li>
-              <li class="flex items-center gap-2.5 pt-1 text-xs">
+              </dd>
+
+              <dt class="text-burnt-600 font-bold">Legal:</dt>
+              <dd class="text-xs leading-relaxed">
                 <a href="/privacy.html" class="text-slate-600 hover:text-burnt-600 underline">Privacy Policy</a>
-                <span class="text-slate-300">&bull;</span>
+                <span class="text-slate-300 mx-1.5">&bull;</span>
                 <a href="/terms.html" class="text-slate-600 hover:text-burnt-600 underline">Terms &amp; Refund Policy</a>
-              </li>
-            </ul>
+              </dd>
+            </dl>
           </div>
         </div>
 
-        <div class="pt-5 pb-4 border-b border-slate-200 text-[11px] sm:text-xs text-slate-500 leading-relaxed">
+        <div class="pt-4 pb-4 border-b border-slate-200 text-[11px] sm:text-xs text-slate-500 leading-relaxed">
           <strong class="text-navy-900">Disclaimer:</strong> PAPA SYSTEM (MSME Udyam Reg. No. UDYAM-UP-28-0255774) is an independent private software and IT compliance service provider. We are not affiliated with, endorsed by, or an official agency of the Food Safety &amp; Drug Administration (FSDA) Uttar Pradesh or the Government of Uttar Pradesh. Store names and medicine figures in the interactive preview above are illustrative demo data.
         </div>
 
-        <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
           <p>&copy; 2026 PAPA SYSTEM (UDYAM-UP-28-0255774). All Rights Reserved.</p>
           <p>UP FSDA Circular FSDA/OC/2026-27/3208 Compliance Solutions &bull; www.papasystem.in</p>
         </div>
@@ -1664,18 +1666,20 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Quick-Chat Button (Always Accessible on Mobile & Desktop) -->
+  <!-- Floating Brand-Native Support Desk Button (No WhatsApp Trademark Logo) -->
   <a
     href="https://wa.me/917837313315?text=Hello%20PAPA%20SYSTEM%2C%20I%20want%20UP%20FSDA%202026%20Website%20%26%20Counter%20QR%20compliance%20setup%20for%20my%20pharmacy."
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Chat with PAPA SYSTEM on WhatsApp"
-    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 shadow-2xl border-2 border-white/90 transition-transform hover:scale-105"
+    aria-label="Message PAPA SYSTEM Support Desk"
+    class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-navy-900 hover:bg-navy-800 text-white px-4 py-2.5 shadow-2xl border-2 border-burnt-500 transition-transform hover:scale-105"
   >
-    <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
-    </svg>
-    <span class="font-heading text-xs whitespace-nowrap">WhatsApp Desk</span>
+    <span class="w-6 h-6 rounded-full bg-burnt-600 flex items-center justify-center shrink-0">
+      <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+      </svg>
+    </span>
+    <span class="font-heading text-xs whitespace-nowrap">Live Help Desk</span>
   </a>
 
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
@@ -1712,6 +1716,12 @@
     const downloadStandeeBtn = document.getElementById('downloadStandeeBtn');
     const downloadStatusMsg = document.getElementById('downloadStatusMsg');
     const standeeCanvas = document.getElementById('standeeCanvas');
+    const standeeLogoImg = new Image();
+    standeeLogoImg.crossOrigin = 'anonymous';
+    standeeLogoImg.src = '/papa-logo-mark.png';
+    standeeLogoImg.onload = () => {
+      renderCounterStandee();
+    };
 
     let userEditedUrl = true;
 
@@ -1902,7 +1912,7 @@
       ctx.fill();
       ctx.restore();
 
-      // Top Header Text
+      // Top Header Text + Exact PAPA SYSTEM Logo Badge
       ctx.fillStyle = '#FFFFFF';
       ctx.textAlign = 'left';
       ctx.font = '700 22px Montserrat, sans-serif';
@@ -1916,6 +1926,15 @@
       ctx.fillStyle = '#FFFFFF';
       ctx.font = '600 16px Inter, sans-serif';
       ctx.fillText('REF: FSDA/OC/2026-27/3208', 62, 149);
+
+      // Exact PAPA SYSTEM Emblem in Crisp White Rounded Badge on Standee Header
+      if (standeeLogoImg.complete && standeeLogoImg.naturalWidth > 0) {
+        fillRoundRect(ctx, W - 134, 48, 92, 92, 18, '#FFFFFF');
+        const lScale = Math.min(72 / standeeLogoImg.naturalWidth, 72 / standeeLogoImg.naturalHeight);
+        const lw = standeeLogoImg.naturalWidth * lScale;
+        const lh = standeeLogoImg.naturalHeight * lScale;
+        ctx.drawImage(standeeLogoImg, W - 134 + (92 - lw) / 2, 48 + (92 - lh) / 2, lw, lh);
+      }
 
       // Pharmacy Name Section
       ctx.textAlign = 'center';
