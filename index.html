@@ -112,7 +112,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
 
   <!-- Compiled Static Tailwind CSS -->
-  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
 
   <!-- QRCode Generator Library with Complete Offline Deterministic Fallback -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
@@ -127,10 +127,9 @@
       font-family: 'Inter', sans-serif;
       color: #FFFFFF;
       background-color: #0F172A;
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 32px 32px;
+      background-image: url('/medical-doodle-bg.svg');
+      background-size: 440px 440px;
+      background-repeat: repeat;
       overflow-x: clip;
     }
 
@@ -139,13 +138,12 @@
       font-weight: 700;
     }
 
-    /* Subtle Technical Blueprint Grid Background */
+    /* Seamless Medical & Pharmacy Doodle Wallpaper Background */
     .bg-navy-grid {
       background-color: #0F172A;
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 32px 32px;
+      background-image: url('/medical-doodle-bg.svg');
+      background-size: 440px 440px;
+      background-repeat: repeat;
     }
 
     .bg-light-grid {
@@ -285,7 +283,7 @@
           <a href="#faq" class="whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
         </nav>
 
-        <!-- Right-Aligned Burnt Orange Call CTA + Brand-Native Desk Chat Icon + Mobile Hamburger -->
+        <!-- Right-Aligned Burnt Orange Call CTA + Robot Support Icon + Mobile Hamburger -->
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <a
             href="tel:+917837313315"
@@ -294,20 +292,27 @@
             <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
             </svg>
-            <span class="hidden sm:inline whitespace-nowrap">Call / Desk:</span>
-            <span class="whitespace-nowrap">7837313315</span>
+            <span class="hidden sm:inline whitespace-nowrap">Call:</span>
+            <span class="whitespace-nowrap">+91 7837313315</span>
           </a>
 
           <a
             href="https://wa.me/917837313315?text=Hello%20PAPA%20SYSTEM%2C%20I%20want%20UP%20FSDA%202026%20Website%20%26%20Counter%20QR%20compliance%20setup%20for%20my%20pharmacy."
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Message Support Desk"
-            title="Message Support Desk"
+            aria-label="Instant Compliance Assistant"
+            title="Instant Compliance Assistant"
             class="hidden md:inline-flex items-center justify-center w-9 h-9 rounded-xl bg-navy-900 hover:bg-navy-800 text-burnt-500 border border-navy-800 shrink-0 transition-colors"
           >
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="12" y1="3" x2="12" y2="7" />
+              <circle cx="12" cy="2.5" r="1" fill="currentColor" stroke="none" />
+              <rect x="4" y="7" width="16" height="12" rx="3.5" />
+              <line x1="2" y1="12" x2="4" y2="12" />
+              <line x1="20" y1="12" x2="22" y2="12" />
+              <circle cx="9.2" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+              <circle cx="14.8" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+              <path d="M9.5 16h5" />
             </svg>
           </a>
 
@@ -541,7 +546,7 @@
   <section aria-label="Uttar Pradesh Districts Served" class="py-6 bg-navy-grid border-b border-navy-800 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-3.5 text-center">
       <p class="font-heading text-xs sm:text-sm uppercase tracking-wider text-amber-300">
-        24-Hour Remote Onboarding Across All 75 Uttar Pradesh Districts
+        24-Hour Remote Onboarding Done Across All 75 Uttar Pradesh Districts
       </p>
     </div>
 
@@ -822,15 +827,15 @@
   <!-- ==================== 5. INTERACTIVE INSTANT PHARMACY COUNTER QR CODE STANDEE GENERATOR ==================== -->
   <section id="qr-generator" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center space-y-2 mb-6">
+      <div class="max-w-4xl mx-auto text-center space-y-2 mb-6">
         <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
           Free Interactive Counter Tool
         </span>
         <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
-          Instant Pharmacy Counter QR Code Standee Generator
+          Instant Pharmacy Counter QR Standee Generator
         </h2>
         <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-          Type your medical store details below to preview a real, scannable <strong class="text-white font-semibold">UP FSDA 2026 Counter QR Standee</strong> and download the print-ready PNG.
+          Enter your store details to preview &amp; download your print-ready <strong class="text-white font-semibold">UP FSDA 2026 Counter QR Standee</strong>.
         </p>
       </div>
 
@@ -1296,7 +1301,7 @@
             Launch Your Pharmacy Website &amp; Counter QR in <span class="text-burnt-500">24 Hours</span>
           </h2>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Fill in your pharmacy details and send your onboarding request directly to our compliance desk (<strong class="text-white font-semibold">+91 7837313315</strong>). Once submitted, simply share photos of your Form 20/21 licence and UPPC pharmacist certificate—we handle the rest.
+            Fill in your pharmacy details and send your onboarding request directly to our compliance team (<strong class="text-white font-semibold">+91 7837313315</strong>). Once submitted, simply share photos of your Form 20/21 licence and UPPC pharmacist certificate—we handle the rest.
           </p>
 
           <div class="space-y-2.5 pt-1 text-xs sm:text-sm">
@@ -1306,7 +1311,7 @@
             </div>
             <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
               <span class="w-7 h-7 rounded-lg bg-burnt-600 text-white font-heading text-xs flex items-center justify-center shrink-0">2</span>
-              <span class="text-slate-200">Share Form 20/21 &amp; Pharmacist photo with our desk</span>
+              <span class="text-slate-200">Share Form 20/21 &amp; Pharmacist photo with our team</span>
             </div>
             <div class="flex items-center gap-3 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
               <span class="w-7 h-7 rounded-lg bg-burnt-600 text-white font-heading text-xs flex items-center justify-center shrink-0">3</span>
@@ -1324,7 +1329,7 @@
                   UP FSDA 2026 Onboarding Request Form
                 </h3>
                 <p class="text-xs text-slate-500 mt-0.5">
-                  Instant WhatsApp dispatch to PAPA SYSTEM Desk (7837313315)
+                  Instant onboarding dispatch to PAPA SYSTEM (+91 7837313315)
                 </p>
               </div>
               <span class="text-[11px] font-semibold bg-burnt-600/10 text-burnt-700 px-3 py-1 rounded-full whitespace-nowrap">
@@ -1424,7 +1429,7 @@
                 <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
                 </svg>
-                <span>Send Inquiry to Desk (7837313315)</span>
+                <span>Send Inquiry (+91 7837313315)</span>
               </button>
 
               <button
@@ -1454,8 +1459,8 @@
         <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
           Frequently Asked Questions on UP FSDA 2026 Rules
         </h2>
-        <p class="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-          Clear answers for Uttar Pradesh retail chemists, medical store owners, and hospital pharmacy managers.
+        <p class="text-slate-300 text-xs sm:text-sm max-w-3xl mx-auto leading-relaxed">
+          Clear answers for Uttar Pradesh retail medical stores &amp; hospital pharmacies.
         </p>
       </div>
 
@@ -1628,13 +1633,13 @@
           <!-- Official Registered Office & Contact (4 Cols — Crisp Aligned 2-Column Grid) -->
           <div class="lg:col-span-4 space-y-3 min-w-0">
             <h3 class="font-heading text-xs uppercase tracking-wider text-navy-900">
-              Official Office &amp; Support Desk
+              Official Office &amp; Contact
             </h3>
             <dl class="grid grid-cols-[120px_1fr] gap-x-3 gap-y-2.5 text-xs sm:text-sm text-slate-700 items-start">
               <dt class="text-burnt-600 font-bold">Address:</dt>
               <dd class="leading-snug">Block-A, Omicron-1A, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201310</dd>
 
-              <dt class="text-burnt-600 font-bold">Call / Desk:</dt>
+              <dt class="text-burnt-600 font-bold">Call / Support:</dt>
               <dd>
                 <a href="tel:+917837313315" class="text-navy-900 font-semibold hover:text-burnt-600 transition-colors">+91 7837313315</a>
               </dd>
@@ -1666,20 +1671,27 @@
     </div>
   </footer>
 
-  <!-- Floating Brand-Native Support Desk Button (No WhatsApp Trademark Logo) -->
+  <!-- Floating Brand-Native Robot Support Button -->
   <a
     href="https://wa.me/917837313315?text=Hello%20PAPA%20SYSTEM%2C%20I%20want%20UP%20FSDA%202026%20Website%20%26%20Counter%20QR%20compliance%20setup%20for%20my%20pharmacy."
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Message PAPA SYSTEM Support Desk"
+    aria-label="Instant Support Assistant"
     class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-navy-900 hover:bg-navy-800 text-white px-4 py-2.5 shadow-2xl border-2 border-burnt-500 transition-transform hover:scale-105"
   >
     <span class="w-6 h-6 rounded-full bg-burnt-600 flex items-center justify-center shrink-0">
-      <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+      <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+        <line x1="12" y1="3" x2="12" y2="7" />
+        <circle cx="12" cy="2.5" r="1" fill="currentColor" stroke="none" />
+        <rect x="4" y="7" width="16" height="12" rx="3.5" />
+        <line x1="2" y1="12" x2="4" y2="12" />
+        <line x1="20" y1="12" x2="22" y2="12" />
+        <circle cx="9.2" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+        <circle cx="14.8" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+        <path d="M9.5 16h5" />
       </svg>
     </span>
-    <span class="font-heading text-xs whitespace-nowrap">Live Help Desk</span>
+    <span class="font-heading text-xs whitespace-nowrap">Live Support</span>
   </a>
 
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
@@ -1989,7 +2001,7 @@
       ctx.fillRect(0, H - 50, W, 50);
       ctx.fillStyle = '#FDE68A';
       ctx.font = '600 16px Inter, sans-serif';
-      ctx.fillText('HELP DESK: 7837313315  |  WWW.PAPASYSTEM.IN', W / 2, H - 19);
+      ctx.fillText('SUPPORT: +91 7837313315  |  WWW.PAPASYSTEM.IN', W / 2, H - 19);
     }
 
     downloadStandeeBtn.addEventListener('click', () => {
@@ -2304,7 +2316,7 @@
         document.execCommand('copy');
         markCopied();
       } catch (err) {
-        showFormAlert('Unable to copy automatically. Please click "Send on WhatsApp (7837313315)".', true);
+        showFormAlert('Unable to copy automatically. Please click "Send Inquiry (+91 7837313315)".', true);
       }
       document.body.removeChild(tempArea);
     });
