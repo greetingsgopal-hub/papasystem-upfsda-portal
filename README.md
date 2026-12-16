@@ -4,3 +4,4 @@ Static site for **PAPA SYSTEM** (MSME Registered `UDYAM-UP-28-0255774`), hosted 
 
 - Production: https://papasystem.in / https://www.papasystem.in
 - Pages URL: https://papasystem-upfsda-portal.pages.dev
+- Deployment: Automatic via GitHub (`main` branch) → Cloudflare Pages
