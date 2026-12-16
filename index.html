@@ -112,7 +112,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
 
   <!-- Compiled Static Tailwind CSS -->
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
 
   <!-- QRCode Generator Library with Complete Offline Deterministic Fallback -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
@@ -227,6 +227,36 @@
     .faq-card.is-open .faq-arrow {
       transform: rotate(180deg);
     }
+
+    /* Active Navigation Section Underline Indicator */
+    .nav-link {
+      position: relative;
+      padding-bottom: 4px;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2.5px;
+      border-radius: 9999px;
+      background-color: #EA580C;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.22s ease;
+    }
+    .nav-link.is-active {
+      color: #EA580C;
+    }
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+    .mobile-nav-link.is-active {
+      color: #EA580C;
+      background-color: #FFF7ED;
+      border-left: 3px solid #EA580C;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-burnt-600 selection:text-white">
@@ -275,12 +305,12 @@
 
         <!-- Single-Line Desktop Navigation (Never Wraps or Collides) -->
         <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-6 text-[13px] font-semibold text-navy-800 whitespace-nowrap">
-          <a href="#official-provision" class="whitespace-nowrap hover:text-burnt-600 transition-colors">Circular Summary</a>
-          <a href="#services" class="whitespace-nowrap hover:text-burnt-600 transition-colors">Services</a>
-          <a href="#qr-generator" class="whitespace-nowrap hover:text-burnt-600 transition-colors">QR Generator</a>
-          <a href="#live-demo" class="whitespace-nowrap hover:text-burnt-600 transition-colors">Live Demo</a>
-          <a href="#pricing" class="whitespace-nowrap hover:text-burnt-600 transition-colors">Pricing</a>
-          <a href="#faq" class="whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
+          <a href="#official-provision" data-nav-section="official-provision" class="nav-link is-active whitespace-nowrap hover:text-burnt-600 transition-colors">Circular</a>
+          <a href="#services" data-nav-section="services" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Services</a>
+          <a href="#qr-generator" data-nav-section="qr-generator" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">QR Generator</a>
+          <a href="#live-demo" data-nav-section="live-demo" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Live Demo</a>
+          <a href="#pricing" data-nav-section="pricing" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Pricing</a>
+          <a href="#faq" data-nav-section="faq" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
         </nav>
 
         <!-- Right-Aligned Burnt Orange Call CTA + Robot Support Icon + Mobile Hamburger -->
@@ -337,12 +367,12 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobileNavDrawer" class="hidden xl:hidden mx-3 sm:mx-6 mb-3 rounded-2xl bg-white border border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-2xl">
-      <a href="#official-provision" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Circular Summary</a>
-      <a href="#services" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Services</a>
-      <a href="#qr-generator" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">QR Generator</a>
-      <a href="#live-demo" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Live Demo</a>
-      <a href="#pricing" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Pricing</a>
-      <a href="#faq" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">FAQ</a>
+      <a href="#official-provision" data-nav-section="official-provision" class="mobile-nav-link is-active block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Circular</a>
+      <a href="#services" data-nav-section="services" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Services</a>
+      <a href="#qr-generator" data-nav-section="qr-generator" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">QR Generator</a>
+      <a href="#live-demo" data-nav-section="live-demo" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Live Demo</a>
+      <a href="#pricing" data-nav-section="pricing" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Pricing</a>
+      <a href="#faq" data-nav-section="faq" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">FAQ</a>
       <div class="pt-3 mt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         <a href="tel:+917837313315" class="text-center py-2.5 px-4 rounded-xl bg-navy-900 text-white font-heading text-xs whitespace-nowrap">
           Call Direct: +91 7837313315
@@ -1452,16 +1482,13 @@
   <!-- ==================== 9. INSPECTION & COMPLIANCE FAQ ACCORDION ==================== -->
   <section id="faq" class="py-10 sm:py-12 bg-navy-grid text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center space-y-2 mb-7">
+      <div class="text-center space-y-2 mb-5">
         <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
           Inspection &amp; Compliance FAQ
         </span>
         <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
           Frequently Asked Questions on UP FSDA 2026 Rules
         </h2>
-        <p class="text-slate-300 text-xs sm:text-sm max-w-3xl mx-auto leading-relaxed">
-          Clear answers for Uttar Pradesh retail medical stores &amp; hospital pharmacies.
-        </p>
       </div>
 
       <div class="space-y-2.5" id="faqAccordion">
@@ -1671,16 +1698,16 @@
     </div>
   </footer>
 
-  <!-- Floating Brand-Native Robot Support Button -->
+  <!-- Floating Brand-Native Robot Support Button (Exact Same Orange-on-Navy Robot as Header) -->
   <a
     href="https://wa.me/917837313315?text=Hello%20PAPA%20SYSTEM%2C%20I%20want%20UP%20FSDA%202026%20Website%20%26%20Counter%20QR%20compliance%20setup%20for%20my%20pharmacy."
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Instant Support Assistant"
-    class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-navy-900 hover:bg-navy-800 text-white px-4 py-2.5 shadow-2xl border-2 border-burnt-500 transition-transform hover:scale-105"
+    class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white pl-2.5 pr-4 py-2 shadow-2xl border-2 border-burnt-500 transition-transform hover:scale-105"
   >
-    <span class="w-6 h-6 rounded-full bg-burnt-600 flex items-center justify-center shrink-0">
-      <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+    <span class="w-8 h-8 rounded-xl bg-navy-950 text-burnt-500 border border-navy-800 flex items-center justify-center shrink-0">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
         <line x1="12" y1="3" x2="12" y2="7" />
         <circle cx="12" cy="2.5" r="1" fill="currentColor" stroke="none" />
         <rect x="4" y="7" width="16" height="12" rx="3.5" />
@@ -2337,10 +2364,55 @@
       buttonEl.setAttribute('aria-expanded', String(willOpen));
     }
 
+    // 7. Active Navigation Section Underline (Click + Scrollspy)
+    const navSectionIds = ['official-provision', 'services', 'qr-generator', 'live-demo', 'pricing', 'faq'];
+    const allNavLinks = document.querySelectorAll('[data-nav-section]');
+
+    function setActiveNavSection(sectionId) {
+      allNavLinks.forEach((link) => {
+        const isMatch = link.getAttribute('data-nav-section') === sectionId;
+        link.classList.toggle('is-active', isMatch);
+        if (isMatch) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    allNavLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        const targetId = link.getAttribute('data-nav-section');
+        if (targetId) setActiveNavSection(targetId);
+      });
+    });
+
+    let scrollSpyTicking = false;
+    function updateActiveSectionOnScroll() {
+      const scrollPos = window.scrollY + 140;
+      let currentId = navSectionIds[0];
+      for (const id of navSectionIds) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollPos) {
+          currentId = id;
+        }
+      }
+      setActiveNavSection(currentId);
+      scrollSpyTicking = false;
+    }
+
+    window.addEventListener('scroll', () => {
+      if (!scrollSpyTicking) {
+        scrollSpyTicking = true;
+        window.requestAnimationFrame(updateActiveSectionOnScroll);
+      }
+    }, { passive: true });
+
     // Initialize Dynamic Components on Load
     window.addEventListener('DOMContentLoaded', () => {
       renderCounterStandee();
       setDemoView('retail');
+      updateActiveSectionOnScroll();
     });
   </script>
 </body>
