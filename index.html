@@ -31,18 +31,53 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
 
-  <!-- Connected Structured Data Graph (LocalBusiness/ProfessionalService + Offers + FAQPage) -->
+  <!-- Connected Structured Data Graph (WebSite + LocalBusiness/ProfessionalService + Founder/Author E-E-A-T + Offers + BreadcrumbList + FAQPage) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://papasystem.in/#website",
+        "url": "https://papasystem.in/",
+        "name": "PAPA SYSTEM — UP FSDA 2026 Pharmacy Compliance Portal",
+        "inLanguage": "en-IN",
+        "publisher": { "@id": "https://papasystem.in/#organization" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://papasystem.in/about#author",
+        "name": "Gopal — Founder & Compliance Systems Architect, PAPA SYSTEM",
+        "jobTitle": "Founder & Pharmacy Compliance Technology Specialist",
+        "url": "https://papasystem.in/about",
+        "worksFor": { "@id": "https://papasystem.in/#organization" },
+        "knowsAbout": [
+          "UP FSDA Circular FSDA/OC/2026-27/3208",
+          "Form 20 / 21 / 20B / 21B Pharmacy Compliance Websites",
+          "Weekly Medicine Stock & Hospital PTR/PTC/MRP Disclosure Systems",
+          "Billing Counter QR Standee Generation"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://papasystem.in/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://papasystem.in/"
+          }
+        ]
+      },
+      {
         "@type": ["LocalBusiness", "ProfessionalService"],
         "@id": "https://papasystem.in/#organization",
         "name": "PAPA SYSTEM",
-        "url": "https://papasystem.in",
-        "logo": "https://papasystem.in/apple-touch-icon.png",
+        "url": "https://papasystem.in/",
+        "logo": "https://papasystem.in/papa-logo-mark.webp",
         "image": "https://papasystem.in/og-banner.png",
+        "founder": { "@id": "https://papasystem.in/about#author" },
         "description": "PAPA SYSTEM is an independent software and compliance technology provider (MSME Reg: UDYAM-UP-28-0255774) building UP FSDA Circular FSDA/OC/2026-27/3208 compliance websites, weekly medicine stock updaters, and billing counter QR standees for Uttar Pradesh retail and hospital pharmacies.",
         "telephone": "+91-7837313315",
         "email": "greetings.gopal@gmail.com",
@@ -152,16 +187,21 @@
   }
   </script>
 
-  <!-- Google Fonts: Montserrat (700) & Inter (400, 500, 600) -->
+  <!-- Performance Preloads (Sub-2s Load & Zero CLS) -->
+  <link rel="preload" href="/styles.css?v=6" as="style" />
+  <link rel="preload" href="/papa-logo-mark.webp" as="image" type="image/webp" fetchpriority="high" />
+
+  <!-- Google Fonts (Non-Blocking Async Load with Swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" /></noscript>
 
   <!-- Compiled Static Tailwind CSS -->
   <link rel="stylesheet" href="/styles.css?v=6" />
 
-  <!-- QRCode Generator Library with Complete Offline Deterministic Fallback -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <!-- Deferred Non-Blocking QRCode Generator Library -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 
   <style>
     html {
@@ -361,11 +401,18 @@
       <div class="bg-white text-navy-900 rounded-2xl px-3 sm:px-5 flex items-center justify-between gap-2 sm:gap-3 h-12 sm:h-14 shadow-xl border border-white">
         <!-- Exact PAPA SYSTEM Shield Mark + Brand Title -->
         <a href="#home" class="flex items-center gap-2 sm:gap-2.5 min-w-0 shrink group focus:outline-none">
-          <img
-            src="/papa-logo-mark.png"
-            alt="PAPA SYSTEM Logo"
-            class="h-8 sm:h-10 w-auto object-contain shrink-0 group-hover:scale-105 transition-transform"
-          />
+          <picture class="shrink-0">
+            <source srcset="/papa-logo-mark.webp" type="image/webp" />
+            <img
+              src="/papa-logo-mark.png"
+              alt="PAPA SYSTEM — UP FSDA 2026 Pharmacy Compliance Shield Logo"
+              width="81"
+              height="90"
+              fetchpriority="high"
+              decoding="async"
+              class="h-8 sm:h-10 w-auto object-contain shrink-0 group-hover:scale-105 transition-transform"
+            />
+          </picture>
           <div class="min-w-0">
             <div class="flex items-center gap-1 leading-none">
               <span class="font-heading text-base sm:text-xl tracking-tight text-navy-900">PAPA</span>
@@ -542,11 +589,17 @@
       <div class="pt-3 max-w-4xl mx-auto">
         <div class="white-card-holder rounded-2xl p-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4 border-l-4 border-l-burnt-600 text-left">
           <div class="flex items-center gap-3 min-w-0">
-            <img
-              src="/papa-logo-mark.png"
-              alt="PAPA SYSTEM Verified Emblem"
-              class="h-10 w-auto object-contain shrink-0"
-            />
+            <picture class="shrink-0">
+              <source srcset="/papa-logo-mark.webp" type="image/webp" />
+              <img
+                src="/papa-logo-mark.png"
+                alt="PAPA SYSTEM MSME Registered Compliance Vendor Emblem"
+                width="81"
+                height="90"
+                decoding="async"
+                class="h-10 w-auto object-contain shrink-0"
+              />
+            </picture>
             <div class="min-w-0">
               <p class="text-xs sm:text-sm font-heading text-navy-900 tracking-wide">
                 MSME Registered: <span class="text-burnt-600">UDYAM-UP-28-0255774</span>
@@ -1152,10 +1205,44 @@
             <div class="overflow-x-auto border border-slate-200 rounded-2xl">
               <table class="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead id="demoTableHead" class="bg-navy-900 text-white font-heading text-xs uppercase tracking-wider">
-                  <!-- Populated dynamically via JS -->
+                  <tr>
+                    <th class="py-3.5 px-4 whitespace-nowrap">Brand Name</th>
+                    <th class="py-3.5 px-4 whitespace-nowrap">Generic Salt / Molecule</th>
+                    <th class="py-3.5 px-4 whitespace-nowrap">Manufacturer</th>
+                    <th class="py-3.5 px-4 whitespace-nowrap">Weekly Stock Status</th>
+                  </tr>
                 </thead>
                 <tbody id="demoTableBody" class="divide-y divide-slate-200 bg-white">
-                  <!-- Populated dynamically via JS -->
+                  <tr class="hover:bg-slate-50">
+                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Augmentin 625 Duo Tablet</td>
+                    <td class="py-3 px-4 text-slate-700">Amoxicillin 500mg + Clavulanic Acid 125mg</td>
+                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">GlaxoSmithKline (GSK)</td>
+                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (140 Strips)</span></td>
+                  </tr>
+                  <tr class="hover:bg-slate-50">
+                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Pan-D Capsule PR</td>
+                    <td class="py-3 px-4 text-slate-700">Pantoprazole 40mg + Domperidone 30mg</td>
+                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Alkem Laboratories</td>
+                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (210 Strips)</span></td>
+                  </tr>
+                  <tr class="hover:bg-slate-50">
+                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Telma 40 Tablet</td>
+                    <td class="py-3 px-4 text-slate-700">Telmisartan 40mg IP</td>
+                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Glenmark Pharmaceuticals</td>
+                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (95 Strips)</span></td>
+                  </tr>
+                  <tr class="hover:bg-slate-50">
+                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Dolo 650 Tablet</td>
+                    <td class="py-3 px-4 text-slate-700">Paracetamol 650mg IP</td>
+                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Micro Labs Ltd</td>
+                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (320 Strips)</span></td>
+                  </tr>
+                  <tr class="hover:bg-slate-50">
+                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Monocef 1gm Injection</td>
+                    <td class="py-3 px-4 text-slate-700">Ceftriaxone Sodium 1000mg</td>
+                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Aristo Pharmaceuticals</td>
+                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (65 Vials)</span></td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -1650,11 +1737,18 @@
           <!-- Brand & MSME Credentials (5 Cols) -->
           <div class="lg:col-span-5 space-y-3.5 min-w-0">
             <div class="flex items-center gap-3">
-              <img
-                src="/papa-logo-mark.png"
-                alt="PAPA SYSTEM Logo"
-                class="h-10 w-auto object-contain shrink-0"
-              />
+              <picture class="shrink-0">
+                <source srcset="/papa-logo-mark.webp" type="image/webp" />
+                <img
+                  src="/papa-logo-mark.png"
+                  alt="PAPA SYSTEM — Pharmacy Compliance Technology Logo"
+                  width="81"
+                  height="90"
+                  loading="lazy"
+                  decoding="async"
+                  class="h-10 w-auto object-contain shrink-0"
+                />
+              </picture>
               <div>
                 <div class="font-heading text-xl text-navy-900 leading-none">
                   PAPA <span class="text-burnt-600">SYSTEM</span>
@@ -1682,6 +1776,7 @@
             </h3>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
               <li><a href="/circular" class="hover:text-burnt-600 transition-colors">Read Govt. Circular (3208)</a></li>
+              <li><a href="/about" class="hover:text-burnt-600 transition-colors">About &amp; Author Bio (E-E-A-T)</a></li>
               <li><a href="#services" class="hover:text-burnt-600 transition-colors">6 Mandatory Services</a></li>
               <li><a href="#qr-generator" class="hover:text-burnt-600 transition-colors">Free Counter QR Generator</a></li>
               <li><a href="#live-demo" class="hover:text-burnt-600 transition-colors">Retail vs Hospital Store Demo</a></li>
@@ -1795,7 +1890,10 @@
     const standeeCanvas = document.getElementById('standeeCanvas');
     const standeeLogoImg = new Image();
     standeeLogoImg.crossOrigin = 'anonymous';
-    standeeLogoImg.src = '/papa-logo-mark.png';
+    standeeLogoImg.src = '/papa-logo-mark.webp';
+    standeeLogoImg.onerror = () => {
+      if (!standeeLogoImg.src.endsWith('.png')) standeeLogoImg.src = '/papa-logo-mark.png';
+    };
     standeeLogoImg.onload = () => {
       renderCounterStandee();
     };
@@ -2464,6 +2562,7 @@
       setDemoView('retail');
       updateActiveSectionOnScroll();
     });
+    window.addEventListener('load', renderCounterStandee);
   </script>
 </body>
 </html>

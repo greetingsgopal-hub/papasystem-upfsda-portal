@@ -1,0 +1,26 @@
+# PAPA SYSTEM — UP FSDA 2026 Pharmacy Compliance Portal
+
+> Independent MSME Registered (UDYAM-UP-28-0255774, NIC Code 62013) compliance technology provider headquartered in Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, India.
+
+## Summary
+PAPA SYSTEM builds and maintains login-free public compliance websites, weekly 7-day medicine stock updaters, hospital PTR/PTC/MRP disclosure ledgers, and print-ready billing counter QR standees for licensed retail medical stores (Form 20 / Form 21) and hospital pharmacies across all 75 districts of Uttar Pradesh under UP FSDA Circular FSDA/OC/2026-27/3208 (effective November 1, 2026).
+
+## Plans & Pricing (Annual, Transparent)
+- Starter Retail Plan: INR 1,999/year — Public compliance website (1 year SSL hosting), Form 20/21 licence & UPPC pharmacist display, self-service weekly stock dashboard, print-ready counter QR standee.
+- Pro Pharmacy + Automated Stock: INR 2,999/year — Everything in Starter plus 52-week WhatsApp stock sheet sync (Excel/Marg/Vyapar), custom .IN domain & DNS setup, priority inspector audit support.
+- Hospital Pharmacy Enterprise: INR 4,999/year — Everything in Pro plus full Manufacturer, Brand, Generic Salt, PTR, PTC, and MRP ledger, 24x7 multi-shift pharmacist roster, dedicated account manager.
+
+## Key Pages
+- Home & Live Interactive Tools: https://papasystem.in/
+- UP FSDA Circular FSDA/OC/2026-27/3208 Summary (English & Hindi): https://papasystem.in/circular
+- About PAPA SYSTEM & Compliance Author Bio (E-E-A-T): https://papasystem.in/about
+- Privacy Policy: https://papasystem.in/privacy
+- Terms & Refund Policy: https://papasystem.in/terms
+
+## Verified Contact (NAP)
+- Organization: PAPA SYSTEM (MSME Udyam Reg. No: UDYAM-UP-28-0255774)
+- Address: Block-A, Omicron-1A, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh - 201310, India
+- Call / WhatsApp: +91 7837313315
+- Email: greetings.gopal@gmail.com
+- Area Served: All 75 districts of Uttar Pradesh, India
+- Disclaimer: Independent private IT and software provider; not affiliated with UP FSDA or any government department.
