@@ -439,6 +439,103 @@
       color: #64748B;
       margin-top: 2px;
     }
+
+    /* Compact Single-Viewport Services & Pricing Sections */
+    .compact-section {
+      padding-top: 28px;
+      padding-bottom: 32px;
+    }
+    .service-tile {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border-radius: 16px;
+      padding: 15px 16px;
+      border: 1.5px solid #FFFFFF;
+      border-top: 3.5px solid #0F172A;
+      box-shadow: 0 14px 28px -12px rgba(2, 6, 23, 0.55);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-tile:hover {
+      transform: translateY(-3px);
+      border-color: #EA580C;
+      box-shadow: 0 18px 34px -10px rgba(234, 88, 12, 0.25);
+    }
+    .service-tile.service-tile-accent {
+      border-top-color: #EA580C;
+    }
+    .service-num-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: #0F172A;
+      color: #F97316;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pricing-tile {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border-radius: 20px;
+      padding: 18px 20px;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 16px 32px -12px rgba(2, 6, 23, 0.58);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .pricing-tile:hover {
+      transform: translateY(-3px);
+    }
+    .pricing-tile.pricing-tile-popular {
+      border: 3px solid #EA580C;
+      box-shadow: 0 20px 38px -10px rgba(234, 88, 12, 0.32);
+    }
+    .popular-pill {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #EA580C;
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 14px;
+      border-radius: 9999px;
+      white-space: nowrap;
+      box-shadow: 0 6px 14px rgba(234, 88, 12, 0.35);
+    }
+    .pricing-price {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1.05;
+      color: #0F172A;
+      letter-spacing: -0.02em;
+    }
+    .pricing-list {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #E2E8F0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 12.5px;
+      line-height: 1.35;
+      color: #334155;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-burnt-600 selection:text-white">
@@ -840,207 +937,198 @@
     </div>
   </section>
 
-  <!-- ==================== 4. COMPLETE UP FSDA 2026 COMPLIANCE SERVICES GRID ==================== -->
-  <section id="services" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
+  <!-- ==================== 4. COMPLETE UP FSDA 2026 COMPLIANCE SERVICES GRID (COMPACT SINGLE-SCREEN) ==================== -->
+  <section id="services" class="compact-section bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center space-y-2 mb-7 sm:mb-8">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
+      <div class="max-w-3xl mx-auto text-center space-y-1.5 mb-5">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider">
           Complete 6-Module Compliance Kit
         </span>
-        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
+        <h2 class="font-heading text-xl sm:text-2xl text-white tracking-tight">
           Everything Required to Fulfill UP FSDA 2026 Rules
         </h2>
-        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-          We configure, host, and maintain every clause of Circular <strong class="text-white font-semibold">FSDA/OC/2026-27/3208</strong> so your pharmacy stays 100% inspection-ready without technical hassle.
+        <p class="text-slate-300 text-xs leading-snug">
+          Every clause of Circular <strong class="text-white font-semibold">FSDA/OC/2026-27/3208</strong> configured, hosted &amp; maintained in 24 hours.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-        <!-- Card 1 (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <!-- Card 1 -->
+        <div class="service-tile min-w-0">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-11 h-11 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center font-heading text-base shrink-0">
-                01
-              </div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-navy-900 text-white whitespace-nowrap">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="service-num-badge">01</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-navy-900 text-white whitespace-nowrap">
                 Clause 01 &bull; Hosting
               </span>
             </div>
-            <h3 class="font-heading text-lg text-navy-900 mb-2">
-              Public Compliance Portal &amp; Custom Domain/Subdomain Hosting
+            <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
+              Login-Free Public Pharmacy Website
             </h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Instant-loading, SSL-secured public pharmacy website with zero login barrier so customers and Drug Inspectors can verify your store on any mobile browser.
+            <p class="text-xs text-slate-600 leading-snug">
+              Fast SSL-secured portal open on any mobile browser with zero login or OTP barrier for customers &amp; inspectors.
             </p>
           </div>
-          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs font-semibold text-burnt-600">
-            &check; 99.9% Uptime &amp; Custom .IN Domain Ready
+          <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
+            &check; 99.9% Uptime &amp; Custom .IN Ready
           </div>
         </div>
 
-        <!-- Card 2 (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
+        <!-- Card 2 -->
+        <div class="service-tile min-w-0">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-11 h-11 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center font-heading text-base shrink-0">
-                02
-              </div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-navy-900 text-white whitespace-nowrap">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="service-num-badge">02</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-navy-900 text-white whitespace-nowrap">
                 Clause 02 &bull; Licensing
               </span>
             </div>
-            <h3 class="font-heading text-lg text-navy-900 mb-2">
-              Drug Licence (Form 20/21/20B/21B) &amp; Premises Verification Block
+            <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
+              Form 20 / 21 Licence &amp; Premises Block
             </h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Structured official badge block displaying your firm name, valid drug licence numbers, renewal validity dates, proprietor name, and licensed premises address.
+            <p class="text-xs text-slate-600 leading-snug">
+              Structured display of firm name, valid Form 20/21/20B/21B numbers, validity dates &amp; licensed store address.
             </p>
           </div>
-          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs font-semibold text-burnt-600">
-            &check; Verified Active Licence Status Seal
+          <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
+            &check; Verified Active Licence Seal
           </div>
         </div>
 
-        <!-- Card 3 (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
+        <!-- Card 3 -->
+        <div class="service-tile min-w-0">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-11 h-11 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center font-heading text-base shrink-0">
-                03
-              </div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-navy-900 text-white whitespace-nowrap">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="service-num-badge">03</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-navy-900 text-white whitespace-nowrap">
                 Clause 03 &bull; Pharmacist
               </span>
             </div>
-            <h3 class="font-heading text-lg text-navy-900 mb-2">
-              UPPC Registered Pharmacist Profile &amp; Duty Photo Card
+            <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
+              UPPC Pharmacist Profile &amp; Photo Card
             </h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Prominent credential card showcasing your registered pharmacist's full name, UP Pharmacy Council registration number, shift duty hours, and clear portrait photo.
+            <p class="text-xs text-slate-600 leading-snug">
+              Displays appointed pharmacist name, UPPC Registration No., duty shift timings &amp; clear portrait photograph.
             </p>
           </div>
-          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs font-semibold text-burnt-600">
-            &check; Supports Multi-Shift Pharmacist Rosters
+          <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
+            &check; Multi-Shift Roster Supported
           </div>
         </div>
 
-        <!-- Card 4 (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
+        <!-- Card 4 -->
+        <div class="service-tile min-w-0">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-11 h-11 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center font-heading text-base shrink-0">
-                04
-              </div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-navy-900 text-white whitespace-nowrap">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="service-num-badge">04</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-navy-900 text-white whitespace-nowrap">
                 Clause 04 &bull; Weekly Stock
               </span>
             </div>
-            <h3 class="font-heading text-lg text-navy-900 mb-2">
-              1-Click Weekly Medicine Stock Uploader (Every 7 Days)
+            <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
+              1-Click Weekly Medicine Stock Updater
             </h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Update your available medicine stock every 7 days via Excel, CSV, Marg/Vyapar export, or simply by sending your weekly stock list on WhatsApp to our team.
+            <p class="text-xs text-slate-600 leading-snug">
+              Refresh stock every 7 days via Excel, CSV, Marg/Vyapar export, or simply by forwarding your sheet on WhatsApp.
             </p>
           </div>
-          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs font-semibold text-burnt-600">
-            &check; Automatic Weekly Timestamp Audit Log
+          <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
+            &check; Automatic 7-Day Date Stamp Log
           </div>
         </div>
 
-        <!-- Card 5 (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
+        <!-- Card 5 -->
+        <div class="service-tile min-w-0">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-11 h-11 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center font-heading text-base shrink-0">
-                05
-              </div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-navy-900 text-white whitespace-nowrap">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="service-num-badge">05</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-navy-900 text-white whitespace-nowrap">
                 Clause 05 &bull; Counter QR
               </span>
             </div>
-            <h3 class="font-heading text-lg text-navy-900 mb-2">
-              Print-Ready Billing Counter QR Standee &amp; Sticker Pack
+            <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
+              Print-Ready Billing Counter QR Standee
             </h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              High-resolution counter display card featuring your store's scannable QR code, live URL, and Drug Licence number ready to laminate or paste at your billing desk.
+            <p class="text-xs text-slate-600 leading-snug">
+              High-resolution counter display card with scannable QR, live URL &amp; Drug Licence ready to paste at billing desk.
             </p>
           </div>
-          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs font-semibold text-burnt-600">
-            &check; Print-Ready PNG &amp; Sticker Files Included
+          <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
+            &check; Print-Ready PNG &amp; Sticker Files
           </div>
         </div>
 
-        <!-- Card 6 (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-2xl p-6 border-2 border-white hover:border-burnt-500 hover:-translate-y-1 transition-all flex flex-col justify-between min-w-0">
+        <!-- Card 6 -->
+        <div class="service-tile service-tile-accent min-w-0">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-11 h-11 rounded-xl bg-navy-900 text-burnt-500 flex items-center justify-center font-heading text-base shrink-0">
-                06
-              </div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-burnt-600 text-white whitespace-nowrap">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="service-num-badge">06</span>
+              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-burnt-600 text-white whitespace-nowrap">
                 Clause 06 &bull; Hospital Stores
               </span>
             </div>
-            <h3 class="font-heading text-lg text-navy-900 mb-2">
-              Hospital Pharmacy PTR / PTC / MRP &amp; Salt Transparency Engine
+            <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
+              Hospital PTR / PTC / MRP Salt Ledger
             </h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Dedicated hospital pharmacy pricing ledger displaying Manufacturer, Brand Name, Generic Salt, PTR (Price to Retailer), PTC (Price to Consumer), and MRP.
+            <p class="text-xs text-slate-600 leading-snug">
+              Dedicated hospital transparency ledger showing Manufacturer, Brand, Generic Salt, PTR, PTC &amp; MRP.
             </p>
           </div>
-          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs font-semibold text-burnt-600">
-            &check; 100% Hospital Audit Pricing Compliance
+          <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
+            &check; 100% Hospital Audit Compliant
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 5. TRANSPARENT PRICING SECTION ==================== -->
-  <section id="pricing" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
+  <!-- ==================== 5. TRANSPARENT PRICING SECTION (COMPACT SINGLE-SCREEN) ==================== -->
+  <section id="pricing" class="compact-section bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center space-y-2 mb-8">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
+      <div class="max-w-3xl mx-auto text-center space-y-1.5 mb-6">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider">
           Transparent Pharmacy Setup Pricing
         </span>
-        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
+        <h2 class="font-heading text-xl sm:text-2xl text-white tracking-tight">
           24-Hour Compliance Packages for Every Store Size
         </h2>
-        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-          No hidden developer retainers. Every package includes full <strong class="text-white font-semibold">UP FSDA Circular FSDA/OC/2026-27/3208</strong> compliance, counter QR standee design, and official MSME invoice.
+        <p class="text-slate-300 text-xs leading-snug">
+          No hidden retainers &mdash; full <strong class="text-white font-semibold">Circular 3208</strong> compliance, counter QR standee &amp; official MSME invoice included.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-        <!-- Plan 1: Starter Retail Plan (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-3xl p-7 border-2 border-white flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5 items-stretch">
+        <!-- Plan 1: Starter Retail Plan -->
+        <div class="pricing-tile min-w-0">
           <div>
-            <span class="inline-block px-3 py-1 rounded-lg bg-navy-900 text-white font-heading text-xs uppercase">
-              Starter Retail Plan
-            </span>
-            <div class="mt-4 flex items-baseline gap-1.5">
-              <span class="font-heading text-4xl text-navy-900">&#8377;1,999</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-navy-900 text-white font-heading text-[11px] uppercase">
+                Starter Retail Plan
+              </span>
+              <span class="text-[11px] font-semibold text-slate-500">Single Counter</span>
+            </div>
+            <div class="mt-2 flex items-baseline gap-1.5">
+              <span class="pricing-price">&#8377;1,999</span>
               <span class="text-xs font-semibold text-slate-500">/ year</span>
             </div>
-            <p class="text-xs sm:text-sm text-slate-600 mt-2">
-              Ideal for single-counter retail medical stores needing fast compliance before inspection.
+            <p class="text-xs text-slate-600 mt-1 leading-snug">
+              Fast UP FSDA 2026 compliance for standalone retail medical stores.
             </p>
 
-            <ul class="mt-6 space-y-3 text-xs sm:text-sm text-slate-700 border-t border-slate-200 pt-5">
-              <li class="flex items-start gap-2.5">
+            <ul class="pricing-list">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span>Public Compliance Website (1 Year SSL Hosting)</span>
+                <span>Public Compliance Website (1 Yr SSL Hosting)</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>Form 20 / 21 Drug Licence &amp; Pharmacist Display</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>Self-Service Weekly Stock Updater Dashboard</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>Print-Ready Counter QR Standee PDF &amp; PNG</span>
               </li>
@@ -1050,44 +1138,45 @@
           <button
             type="button"
             onclick="choosePlanAndScroll('Starter Retail Plan (₹1,999/year)', 'Retail Medical Store')"
-            class="mt-8 w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-heading text-sm transition-colors whitespace-nowrap"
+            class="mt-4 w-full py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-heading text-xs sm:text-sm transition-colors whitespace-nowrap"
           >
             Select Starter Plan
           </button>
         </div>
 
-        <!-- Plan 2: Pro Pharmacy + Automated Stock (Crisp White Card Holder with Burnt Orange Border) -->
-        <div class="white-card-holder rounded-3xl p-7 border-4 border-burnt-600 relative flex flex-col justify-between lg:-translate-y-2 min-w-0">
-          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider px-4 py-1 rounded-full shadow-lg whitespace-nowrap">
-            Most Popular
-          </div>
+        <!-- Plan 2: Pro Pharmacy + Automated Stock -->
+        <div class="pricing-tile pricing-tile-popular min-w-0">
+          <div class="popular-pill">Most Popular</div>
 
           <div>
-            <span class="inline-block px-3 py-1 rounded-lg bg-burnt-600 text-white font-heading text-xs uppercase">
-              Pro Pharmacy + Automated Stock
-            </span>
-            <div class="mt-4 flex items-baseline gap-1.5">
-              <span class="font-heading text-4xl text-navy-900">&#8377;2,999</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-burnt-600 text-white font-heading text-[11px] uppercase">
+                Pro Pharmacy + Sync
+              </span>
+              <span class="text-[11px] font-semibold text-burnt-600">Hands-Free</span>
+            </div>
+            <div class="mt-2 flex items-baseline gap-1.5">
+              <span class="pricing-price">&#8377;2,999</span>
               <span class="text-xs font-semibold text-slate-500">/ year</span>
             </div>
-            <p class="text-xs sm:text-sm text-slate-600 mt-2">
-              Complete hands-free compliance with weekly WhatsApp stock sheet updates managed for you.
+            <p class="text-xs text-slate-600 mt-1 leading-snug">
+              Hands-free compliance with 52 weekly WhatsApp stock updates managed for you.
             </p>
 
-            <ul class="mt-6 space-y-3 text-xs sm:text-sm text-slate-700 border-t border-slate-200 pt-5">
-              <li class="flex items-start gap-2.5">
+            <ul class="pricing-list">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>Everything in Starter Retail Plan</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span><strong class="text-navy-900 font-semibold">WhatsApp Weekly Stock Sheet Sync</strong> (52 Weeks)</span>
+                <span><strong class="text-navy-900 font-semibold">WhatsApp Weekly Stock Sync</strong> (52 Weeks)</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span>Custom .IN Domain Setup &amp; DNS Configuration</span>
+                <span>Custom .IN Domain &amp; DNS Configuration</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>Priority Drug Inspector Audit Support</span>
               </li>
@@ -1097,42 +1186,45 @@
           <button
             type="button"
             onclick="choosePlanAndScroll('Pro Pharmacy + Automated Stock (₹2,999/year)', 'Retail Medical Store')"
-            class="btn-glossy mt-8 w-full py-3.5 px-5 rounded-xl bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-sm shadow-lg shadow-burnt-600/30 transition-all whitespace-nowrap"
+            class="btn-glossy mt-4 w-full py-2.5 px-4 rounded-xl bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-xs sm:text-sm shadow-lg shadow-burnt-600/30 transition-all whitespace-nowrap"
           >
             Select Pro Automated Plan
           </button>
         </div>
 
-        <!-- Plan 3: Hospital Pharmacy Enterprise (Crisp White Card Holder) -->
-        <div class="white-card-holder rounded-3xl p-7 border-2 border-white flex flex-col justify-between min-w-0">
+        <!-- Plan 3: Hospital Pharmacy Enterprise -->
+        <div class="pricing-tile min-w-0">
           <div>
-            <span class="inline-block px-3 py-1 rounded-lg bg-navy-900 text-white font-heading text-xs uppercase">
-              Hospital Pharmacy Enterprise
-            </span>
-            <div class="mt-4 flex items-baseline gap-1.5">
-              <span class="font-heading text-4xl text-navy-900">&#8377;4,999</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-navy-900 text-white font-heading text-[11px] uppercase">
+                Hospital Enterprise
+              </span>
+              <span class="text-[11px] font-semibold text-slate-500">PTR / PTC / MRP</span>
+            </div>
+            <div class="mt-2 flex items-baseline gap-1.5">
+              <span class="pricing-price">&#8377;4,999</span>
               <span class="text-xs font-semibold text-slate-500">/ year</span>
             </div>
-            <p class="text-xs sm:text-sm text-slate-600 mt-2">
-              Designed for nursing homes &amp; hospital pharmacies needing full PTR, PTC, MRP &amp; salt ledgers.
+            <p class="text-xs text-slate-600 mt-1 leading-snug">
+              Built for nursing homes &amp; hospital pharmacies needing full price transparency.
             </p>
 
-            <ul class="mt-6 space-y-3 text-xs sm:text-sm text-slate-700 border-t border-slate-200 pt-5">
-              <li class="flex items-start gap-2.5">
+            <ul class="pricing-list">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>Everything in Pro Pharmacy + Automated Stock</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span><strong class="text-navy-900 font-semibold">Full PTR / PTC / MRP &amp; Generic Salt Ledger</strong></span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
                 <span>24&times;7 Multi-Shift Pharmacist Roster Display</span>
               </li>
-              <li class="flex items-start gap-2.5">
+              <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span>Dedicated Account Manager &amp; Rate Revision Sync</span>
+                <span>Dedicated Account Manager &amp; Rate Sync</span>
               </li>
             </ul>
           </div>
@@ -1140,7 +1232,7 @@
           <button
             type="button"
             onclick="choosePlanAndScroll('Hospital Pharmacy Enterprise (₹4,999/year)', 'Hospital Pharmacy')"
-            class="mt-8 w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-heading text-sm transition-colors whitespace-nowrap"
+            class="mt-4 w-full py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-heading text-xs sm:text-sm transition-colors whitespace-nowrap"
           >
             Select Hospital Plan
           </button>
