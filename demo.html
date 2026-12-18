@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0F172A" />
+  <title>SAMPLE — Sharma Medical Store, Lucknow | Demo Pharmacy Website</title>
+  <meta name="description" content="Sample FSDA pharmacy website demo: licence, pharmacist, weekly stock search and counter QR." />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #0F172A;
+      --navy-dark: #090E1A;
+      --orange: #EA580C;
+      --orange-dark: #C2410C;
+      --paper: #F8FAFC;
+      --line: #E2E8F0;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--navy);
+      line-height: 1.55;
+      background-color: var(--navy);
+      background-image: url('/medical-doodle-bg.svg');
+      background-size: 440px 440px;
+      background-repeat: repeat;
+      background-attachment: fixed;
+    }
+    h1, h2 { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 2px solid #F97316;
+      outline-offset: 2px;
+    }
+    .wrap { max-width: 920px; margin: auto; padding: 0 16px; }
+    .sample {
+      background: #B45309;
+      color: #FFFFFF;
+      text-align: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 10px 12px;
+      letter-spacing: 0.05em;
+    }
+    .dealer {
+      background: #FFFFFF;
+      border-bottom: 2px solid var(--orange);
+      padding: 10px 0;
+      font-size: 14px;
+      color: var(--navy);
+    }
+    .dealer b { color: var(--orange); }
+    .hero {
+      background: var(--navy-dark);
+      color: #FFFFFF;
+      padding: 32px 0 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(26px, 5vw, 40px);
+      line-height: 1.12;
+      color: #FFFFFF;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      padding: 5px 11px;
+      border-radius: 9999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin: 6px 6px 0 0;
+    }
+    .badge-orange {
+      background: rgba(234, 88, 12, 0.22);
+      border-color: rgba(234, 88, 12, 0.6);
+      color: #FDBA74;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 2px solid #FFFFFF;
+      border-radius: 18px;
+      padding: 22px;
+      margin: 18px 0;
+      box-shadow: 0 18px 36px -12px rgba(2, 6, 23, 0.55);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: var(--navy);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 16px;
+      background: var(--navy);
+      border: 2.5px solid var(--orange);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--orange);
+      color: #FFFFFF !important;
+      padding: 12px 20px;
+      border-radius: 11px;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background-color 0.15s ease;
+    }
+    .btn:hover { background: var(--orange-dark); }
+    .btn2 {
+      background: #FFFFFF;
+      color: var(--navy) !important;
+      border: 2px solid var(--navy);
+    }
+    .btn2:hover { background: #FFF7ED; border-color: var(--orange); color: var(--orange-dark) !important; }
+    .hero .btn2 {
+      border-color: #FFFFFF;
+    }
+    input[type="search"] {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 16px;
+      border: 2px solid #CBD5E1;
+      border-radius: 12px;
+      color: var(--navy);
+    }
+    input[type="search"]:focus {
+      border-color: var(--orange);
+      outline: none;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    th, td { padding: 11px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--navy); color: #FFFFFF; font-family: 'Montserrat', sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    tr:nth-child(even) td { background: #F8FAFC; }
+    .ok { color: #047857; font-weight: 700; }
+    .muted { color: var(--muted); }
+    .small { font-size: 13px; }
+    .qr { text-align: center; }
+    .qr img {
+      width: 210px;
+      height: 210px;
+      padding: 10px;
+      background: #FFFFFF;
+      border: 2px solid var(--line);
+      border-radius: 14px;
+    }
+    .toggle { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+    .toggle button {
+      padding: 10px 16px;
+      border-radius: 9999px;
+      border: 2px solid var(--navy);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .toggle button.active {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+    .script-card {
+      border-left: 5px solid var(--orange);
+      background: #FFF7ED;
+      border-color: #FED7AA;
+    }
+    .script-card ol { padding-left: 20px; margin: 10px 0 18px; }
+    .script-card li { margin-bottom: 8px; font-size: 14.5px; color: var(--navy); }
+    footer { padding: 16px 0 88px; color: #CBD5E1; font-size: 13px; text-align: center; }
+    .sticky {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--navy-dark);
+      border-top: 2px solid var(--orange);
+      padding: 10px 12px;
+      display: flex;
+      gap: 10px;
+      z-index: 50;
+      box-shadow: 0 -8px 24px rgba(2, 6, 23, 0.55);
+    }
+    .sticky a { flex: 1; text-align: center; }
+    @media print {
+      body { background: #FFFFFF !important; }
+      .sample, .dealer, .hero, .sticky, .no-print, footer { display: none !important; }
+      .card { box-shadow: none !important; border: 2px solid #0F172A !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample">SAMPLE DEMO &mdash; NOT A REAL PHARMACY</div>
+  <div class="dealer">
+    <div class="wrap">
+      Powered by <b id="dealerName">[Your Dealer / Shop Name Here]</b> <span class="muted">&bull; Dealer white-label preview</span>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Sharma Medical Store</h1>
+      <p style="margin:0;color:#CBD5E1;">Hazratganj, Lucknow, Uttar Pradesh</p>
+      <div>
+        <span class="badge">Drug Licence: UP-LKO-20-XXXXXX (Sample)</span>
+        <span class="badge">Form 20 / 21</span>
+        <span class="badge badge-orange" id="updatedBadge">Stock updated: </span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="tel:+917837313315">Call Store</a>
+        <a class="btn btn2" href="https://wa.me/917837313315?text=Dealer%20demo%20dekha%2C%20mujhe%20apne%20client%20ke%20liye%20aisa%20website%20chahiye" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card no-print">
+      <div class="grid">
+        <div>
+          <h2>Licence &amp; Premises</h2>
+          <p style="margin:0;">
+            <strong>Firm:</strong> Sharma Medical Store (Sample)<br />
+            <strong>Licence:</strong> Form 20/21 No. UP-LKO-20-XXXXXX<br />
+            <strong>Valid till:</strong> 31 Dec 2028 (Sample)<br />
+            <strong>Address:</strong> Shop 12, Hazratganj, Lucknow &mdash; 226001
+          </p>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <div class="avatar">RS</div>
+          <div>
+            <h2>Registered Pharmacist</h2>
+            <p style="margin:0;">
+              <strong>Ramesh Sharma</strong><br />
+              UPPC Reg. No. XXXXX (Sample)<br />
+              <span class="muted small">Photo will appear here</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card no-print">
+      <h2>Medicine Stock Search</h2>
+      <p class="muted small" id="updatedText" style="margin:0 0 8px;"></p>
+      <div class="toggle" role="tablist">
+        <button id="retailBtn" type="button" class="active" onclick="setMode('retail')">Retail Store View</button>
+        <button id="hospitalBtn" type="button" onclick="setMode('hospital')">Hospital Pharmacy View (PTR/PTC)</button>
+      </div>
+      <input type="search" id="q" placeholder="Search medicine — try Paracetamol, Cetirizine, Omeprazole..." oninput="render()" aria-label="Search medicine" />
+      <p class="small muted" id="count" style="margin:8px 0;"></p>
+      <div style="overflow-x:auto;border:1px solid #E2E8F0;border-radius:12px;">
+        <table>
+          <thead><tr id="head"></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin:10px 0 0;">
+        Retail view shows availability only &mdash; no quantity, no purchase price. Hospital view adds manufacturer, generic salt, PTR, PTC and MRP.
+      </p>
+    </section>
+
+    <section class="card qr">
+      <h2>Counter QR &mdash; Scan Me</h2>
+      <p class="muted" style="margin-top:0;">Print this at the billing counter. Customer / inspector scans and this page opens. No login, no app.</p>
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXIAAAFyAQAAAADAX2ykAAACdElEQVR4nO2aQWrkMBBFX40NvVTDHKCPYt8s5EhzA/soOcCAtWyw+bOQ1O10T8iEOJ5WKC2Mhd/iQ1Fy/VKZ+Mgaf3wIB+edd9555513/i3e8mphPALEFohmEMu3fkc9zm/Md5KkCayPZmanOUXaehpJkl7zX63H+Y35mDNUAyBNi9FNeZsSe189zn8VH2YYj42sp7k3T4+v3/n1am/2RsgPYDG6X/vqcX5bvsQ3CIigsT8IoqX/r4iwzuJH0+/8P/GjmZkdwZ6mXFXRTY2sZ0nl8756nN+IT/l7zVARAcLZNB4bcmLvp8f5bXmS+emmnLAagoohCnMyTnSaE6fh0fQ7/87K8dXM30NbYp4ssse3Mp51QCdePUrPY7X1+FbGr89nQok0xfpKE0h+PtfKl/wtBXOO5QQaSqTTm+dvvXwK6PNpxq5dq1xzAVw7WY+p3/l3+PF0TndFGliM8STlm6QwYz2L+99vwAeJ0VropsXyJSGLpTuHYX89zn+aL3VTKLUyxQutEP//1s53Ly1mJ4luWkzPx8WKP2oE8eD/3zr5S38jF9E3mZz9rzx/K+XL+QxAuFgjmlXPQ0Nw/1spv+pPcjHB2RUl/0vpZHl8q+U1kFsb11WOZuk6vfOo+p1/c62H52iUvVCQSie6WV03eP7Wxq/qK+nan9TM2in5/VHtfDmBrY8HWX/5PppZ8kzDrnqc34a/na/TeJoRNDJiOwuWFuJP97/fg7enlzIJLZ3TTBZjunj4H3qc/xx/Nz+ZhigNIPyGblgQLK320eP8tvxt/VxqqZnS3/D6uWb+fn4yPZrywoxWxKPpd95555133vka+T+PZuRODF5naQAAAABJRU5ErkJggg==" alt="QR code linking to this sample pharmacy website" />
+      <p>
+        <strong>papasystem.in/demo.html</strong><br />
+        <span class="muted small">In live client site, QR points to client's own page, e.g. sharma-medical.papasystem.in</span>
+      </p>
+      <button class="btn no-print" type="button" onclick="window.print()">Print QR Standee Preview</button>
+    </section>
+
+    <section class="card script-card no-print">
+      <h2>Dealer ke liye 60-second demo</h2>
+      <ol>
+        <li>Client ko ye page kholo, QR scan karwao</li>
+        <li>Upar medicine search karke dikhao</li>
+        <li>Bolo: <em>&ldquo;Aapke client ka page aisa dikhega, upar aapka naam hoga. Aap &#8377;2,999 loge, &#8377;1,800 aapka, website + weekly update + support hamara.&rdquo;</em></li>
+        <li>2 client free demo &mdash; pasand aaye tabhi paisa</li>
+      </ol>
+      <a class="btn" href="https://wa.me/917837313315?text=Maine%20demo%20dekha.%20Mujhe%202%20free%20client%20demo%20chahiye." target="_blank" rel="noopener noreferrer">WhatsApp &mdash; 2 Free Client Demos</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p style="margin:0;">SAMPLE demo by PAPA SYSTEM (MSME UDYAM-UP-28-0255774), Greater Noida. Independent service, not affiliated with UP FSDA. All pharmacy, licence and stock data on this page is fictional sample data.</p>
+    </div>
+  </footer>
+
+  <div class="sticky">
+    <a class="btn btn2" href="#q" onclick="document.getElementById('q').focus()">Search Medicine</a>
+    <a class="btn" href="https://wa.me/917837313315?text=Dealer%20demo%20chahiye" target="_blank" rel="noopener noreferrer">WhatsApp Demo</a>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const customDealer = (params.get("dealer") || "").trim();
+    if (customDealer) {
+      document.getElementById("dealerName").textContent = customDealer;
+    }
+
+    const stock = [
+      ["Paracetamol 650mg", "Micro Labs", "Paracetamol", "₹32", "₹18", "₹28"],
+      ["Cetirizine 10mg", "Cipla", "Cetirizine", "₹55", "₹22", "₹45"],
+      ["Omeprazole 20mg", "Dr Reddy's", "Omeprazole", "₹98", "₹41", "₹85"],
+      ["Azithromycin 500mg", "Sun Pharma", "Azithromycin", "₹119", "₹62", "₹105"],
+      ["Metformin 500mg", "USV", "Metformin", "₹42", "₹19", "₹36"],
+      ["Amlodipine 5mg", "Mankind", "Amlodipine", "₹38", "₹16", "₹32"],
+      ["ORS Powder 21.5g", "FDC", "Oral Rehydration Salts", "₹22", "₹11", "₹20"],
+      ["Vitamin D3 60K", "Cadila", "Cholecalciferol", "₹145", "₹58", "₹125"],
+      ["Pantoprazole 40mg", "Alkem", "Pantoprazole", "₹112", "₹47", "₹98"],
+      ["Ibuprofen 400mg", "Abbott", "Ibuprofen", "₹46", "₹21", "₹40"]
+    ];
+    let mode = "retail";
+    const today = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+    document.getElementById("updatedBadge").textContent = "Stock updated: " + today;
+    document.getElementById("updatedText").textContent = "Last updated: " + today + " • Updated weekly from Marg / Vyapar / Excel export";
+
+    function setMode(m) {
+      mode = m;
+      document.getElementById("retailBtn").classList.toggle("active", m === "retail");
+      document.getElementById("hospitalBtn").classList.toggle("active", m === "hospital");
+      render();
+    }
+
+    function render() {
+      const q = document.getElementById("q").value.toLowerCase();
+      const list = stock.filter((r) => r.join(" ").toLowerCase().includes(q));
+      document.getElementById("count").textContent = list.length + " medicine(s) found";
+      document.getElementById("head").innerHTML =
+        mode === "retail"
+          ? "<th>Medicine</th><th>Company</th><th>MRP</th><th>Status</th>"
+          : "<th>Medicine</th><th>Manufacturer</th><th>Generic Salt</th><th>PTR</th><th>PTC</th><th>MRP</th>";
+      document.getElementById("rows").innerHTML =
+        list
+          .map((r) =>
+            mode === "retail"
+              ? `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[3]}</td><td class="ok">Available</td></tr>`
+              : `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[3]}</td></tr>`
+          )
+          .join("") || '<tr><td colspan="6">No medicine found. Try another name.</td></tr>';
+    }
+    render();
+  </script>
+</body>
+</html>

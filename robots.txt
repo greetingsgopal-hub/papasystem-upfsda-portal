@@ -41,5 +41,7 @@ User-agent: *
 Allow: /
 Disallow: /dealer
 Disallow: /dealer.html
+Disallow: /demo
+Disallow: /demo.html
 
 Sitemap: https://papasystem.in/sitemap.xml
