@@ -202,7 +202,7 @@
 
   <style>
     html {
-      scroll-padding-top: 96px;
+      scroll-padding-top: 98px;
       overflow-x: clip;
     }
 
@@ -442,8 +442,22 @@
 
     /* Compact Single-Viewport Services & Pricing Sections */
     .compact-section {
-      padding-top: 28px;
-      padding-bottom: 32px;
+      padding-top: 24px;
+      padding-bottom: 28px;
+    }
+    .viewport-section {
+      scroll-margin-top: 98px;
+    }
+    @media (min-width: 1024px) {
+      .viewport-section {
+        min-height: calc(100vh - 98px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .viewport-section > div:not(.absolute) {
+        width: 100%;
+      }
     }
     .service-tile {
       background-color: #FFFFFF;
@@ -694,7 +708,7 @@
   </header>
 
   <!-- ==================== 2. HOME HERO SECTION ==================== -->
-  <section id="home" class="relative bg-navy-grid text-white overflow-hidden pt-8 pb-10 sm:pt-12 sm:pb-12 border-b border-navy-800">
+  <section id="home" class="viewport-section compact-section relative bg-navy-grid text-white overflow-hidden border-b border-navy-800">
     <!-- Subtle Decorative Geometric Diagonal Accent -->
     <div class="hidden lg:block absolute top-0 right-0 w-72 h-full bg-navy-950/60 skew-x-[-18deg] translate-x-32 pointer-events-none"></div>
     <div class="hidden lg:block absolute top-0 right-0 w-20 h-full bg-burnt-600/85 skew-x-[-18deg] translate-x-10 pointer-events-none"></div>
@@ -938,7 +952,7 @@
   </section>
 
   <!-- ==================== 4. COMPLETE UP FSDA 2026 COMPLIANCE SERVICES GRID (COMPACT SINGLE-SCREEN) ==================== -->
-  <section id="services" class="compact-section bg-navy-grid text-white border-b border-navy-800">
+  <section id="services" class="viewport-section compact-section bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mx-auto text-center space-y-1.5 mb-5">
         <span class="inline-block px-3 py-0.5 rounded-full bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider">
@@ -1083,7 +1097,7 @@
   </section>
 
   <!-- ==================== 5. TRANSPARENT PRICING SECTION (COMPACT SINGLE-SCREEN) ==================== -->
-  <section id="pricing" class="compact-section bg-navy-grid text-white border-b border-navy-800">
+  <section id="pricing" class="viewport-section compact-section bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mx-auto text-center space-y-1.5 mb-6">
         <span class="inline-block px-3 py-0.5 rounded-full bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider">
@@ -1242,7 +1256,7 @@
   </section>
 
   <!-- ==================== 8. INTERACTIVE WHATSAPP 24-HOUR ONBOARDING LEAD FORM ==================== -->
-  <section id="whatsapp-onboarding" class="py-10 sm:py-12 bg-navy-grid text-white relative overflow-hidden border-b border-navy-800">
+  <section id="whatsapp-onboarding" class="viewport-section compact-section bg-navy-grid text-white relative overflow-hidden border-b border-navy-800">
     <div class="absolute top-0 right-0 w-96 h-96 bg-burnt-600/15 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1405,7 +1419,7 @@
   </section>
 
   <!-- ==================== 9. INSPECTION & COMPLIANCE FAQ ACCORDION ==================== -->
-  <section id="faq" class="py-10 sm:py-12 bg-navy-grid text-white">
+  <section id="faq" class="viewport-section compact-section bg-navy-grid text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center space-y-2 mb-5">
         <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
