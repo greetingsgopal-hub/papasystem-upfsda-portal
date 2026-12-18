@@ -198,6 +198,115 @@
       background: var(--navy);
       color: #FFFFFF;
     }
+    .agent-sim-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .sim-pill {
+      display: inline-block;
+      background: #FFF7ED;
+      border: 1px solid #FED7AA;
+      color: #C2410C;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+    .agent-mock {
+      border: 1.5px solid #CBD5E1;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #F8FAFC;
+      margin-bottom: 14px;
+    }
+    .agent-mock-bar {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 11px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .agent-mock-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .agent-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #A7F3D0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 9999px;
+    }
+    .agent-status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #34D399;
+      display: inline-block;
+    }
+    .agent-mock-rows {
+      padding: 12px 14px;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+    .agent-mock-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: baseline;
+    }
+    .agent-mock-label {
+      font-weight: 700;
+      color: var(--navy);
+      min-width: 84px;
+    }
+    .agent-mock-val {
+      color: #334155;
+      word-break: break-word;
+    }
+    .agent-mock-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: #E2E8F0;
+      color: var(--navy);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 12.5px;
+    }
+    .agent-steps {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      font-size: 14px;
+      color: var(--navy);
+    }
+    .agent-steps li { margin-bottom: 5px; }
+    .sim-note {
+      margin: 0;
+      background: #FFF7ED;
+      border: 1px solid #FED7AA;
+      border-left: 4px solid var(--orange);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #7C2D12;
+    }
     .script-card {
       border-left: 5px solid var(--orange);
       background: #FFF7ED;
@@ -294,6 +403,41 @@
       </div>
       <p class="small muted" style="margin:10px 0 0;">
         Retail view shows availability only &mdash; no quantity, no purchase price. Hospital view adds manufacturer, generic salt, PTR, PTC and MRP.
+      </p>
+    </section>
+
+    <section class="card no-print" aria-label="PAPA Sync Agent Simulation">
+      <div class="agent-sim-head">
+        <h2 style="margin:0;">PAPA Sync Agent &mdash; aise kaam karega (Simulation)</h2>
+        <span class="sim-pill">Simulation Preview</span>
+      </div>
+      <div class="agent-mock" role="region" aria-label="Simulated PAPA Sync Agent status window">
+        <div class="agent-mock-bar">
+          <span class="agent-mock-title">[PAPA Sync Agent]</span>
+          <span class="agent-status"><span class="agent-status-dot"></span>Status: Connected (Sample)</span>
+        </div>
+        <div class="agent-mock-rows">
+          <div class="agent-mock-row">
+            <span class="agent-mock-label">Last sync:</span>
+            <span class="agent-mock-val">Monday, 10:02 AM &mdash; 1,240 medicines published (Sample)</span>
+          </div>
+          <div class="agent-mock-row">
+            <span class="agent-mock-label">Next sync:</span>
+            <span class="agent-mock-val">Next Monday, 10:00 AM</span>
+          </div>
+          <div class="agent-mock-row">
+            <span class="agent-mock-label">Folder:</span>
+            <span class="agent-mock-val"><span class="agent-mock-code">D:\StockExport</span></span>
+          </div>
+        </div>
+      </div>
+      <ol class="agent-steps">
+        <li><strong>Marg se stock export karo</strong> (sirf 30 second)</li>
+        <li><strong>Folder me dalo</strong> (<code>D:\StockExport</code>)</li>
+        <li><strong>Agent automatic bhejega</strong> &mdash; website par stock date ke saath update + WhatsApp par confirmation aayega</li>
+      </ol>
+      <p class="sim-note">
+        <strong>Ye simulation hai, real agent onboarding ke time dealer dwara lagaya jayega.</strong> Agent ka koi alag charge nahi hai, Pro/Hospital plan me included hai. Marg / Vyapar export ke saath kaam karta hai.
       </p>
     </section>
 

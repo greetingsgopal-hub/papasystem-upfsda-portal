@@ -112,7 +112,7 @@
           {
             "@type": "Offer",
             "name": "Pro Pharmacy + Automated Stock",
-            "description": "Everything in Starter Retail Plan plus WhatsApp Weekly Stock Sheet Sync (52 Weeks), Custom .IN Domain Setup & DNS Configuration, and Priority Drug Inspector Audit Support.",
+            "description": "Everything in Starter Retail Plan plus PAPA Sync Agent (Windows folder-sync program installed during onboarding on Marg/billing PC) + 52 weekly auto stock updates (WhatsApp file option for Vyapar/mobile-only stores), Custom .IN Domain Setup & DNS Configuration, and Priority Drug Inspector Audit Support.",
             "price": "2999",
             "priceCurrency": "INR",
             "availability": "https://schema.org/InStock",
@@ -121,7 +121,7 @@
           {
             "@type": "Offer",
             "name": "Hospital Pharmacy Enterprise",
-            "description": "Everything in Pro Pharmacy + Automated Stock plus Full PTR / PTC / MRP & Generic Salt Ledger, 24x7 Multi-Shift Pharmacist Roster Display, and Dedicated Account Manager & Rate Revision Sync.",
+            "description": "Everything in Pro Pharmacy + PAPA Sync Agent (52 weekly auto stock updates) plus Full PTR / PTC / MRP & Generic Salt Ledger, 24x7 Multi-Shift Pharmacist Roster Display, and Dedicated Account Manager & Rate Revision Sync.",
             "price": "4999",
             "priceCurrency": "INR",
             "availability": "https://schema.org/InStock",
@@ -146,7 +146,7 @@
             "name": "2. How frequently must our medicine stock list be updated?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Under the directive, available medicine stock must be updated at least once every 7 days with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, you simply forward your weekly Excel/Marg/Vyapar stock sheet on WhatsApp and we publish the updated list for you."
+              "text": "Under the directive, available medicine stock must be updated at least once every 7 days with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, PAPA Sync Agent (installed on your Marg/billing PC during onboarding) automatically sends your 30-second stock export, publishes it with the date stamp, and sends a WhatsApp confirmation. Vyapar and mobile-only stores can use the WhatsApp file option, while the Starter plan uses self-service upload."
             }
           },
           {
@@ -179,6 +179,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No—PAPA SYSTEM is an independent Government of India MSME Udyam Registered software service (UDYAM-UP-28-0255774, NIC Code 62013, Greater Noida), not affiliated with or endorsed by UP FSDA. No software vendor is government-approved for this; we help publish the information reported as required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "7. PAPA Sync Agent kya hai? Kya iska alag charge hai?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PAPA Sync Agent ek chhota Windows program hai jo Marg/billing computer ke liye bana hai aur onboarding ke time dealer dwara lagaya jayega (public download nahi hai). Aap sirf 30-second stock export karke folder me dalte hain — agent automatic bhejega, website par stock date ke saath publish hoga, aur WhatsApp par confirmation aayega. Agent ka koi alag charge nahi hai, Pro (₹2,999/yr) aur Hospital (₹4,999/yr) plan me included hai."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "8. Mere paas Marg nahi, Vyapar hai to?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Koi dikkat nahi — PAPA Sync Agent Marg / Vyapar export ke saath kaam karta hai, aur Vyapar ya mobile-only medical stores ke liye WhatsApp par Excel/CSV stock file bhejne ka option bhi Pro aur Hospital plans me included hai."
             }
           }
         ]
@@ -561,6 +577,59 @@
       box-shadow: 0 10px 24px -10px rgba(2, 6, 23, 0.45);
     }
 
+    /* PAPA Sync Agent Highlight Banner inside Services */
+    .sync-agent-banner {
+      margin-top: 14px;
+      background: #FFFFFF;
+      color: #0F172A;
+      border-radius: 16px;
+      border: 2px solid #FFFFFF;
+      border-left: 5px solid #EA580C;
+      padding: 14px 18px;
+      box-shadow: 0 14px 28px -12px rgba(2, 6, 23, 0.55);
+    }
+    .sync-agent-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .sync-agent-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: #0F172A;
+      margin: 0;
+    }
+    .sync-agent-pill {
+      display: inline-block;
+      background: #FFF7ED;
+      border: 1px solid #FED7AA;
+      color: #C2410C;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+    .sync-agent-body {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #334155;
+    }
+    .sync-agent-note {
+      margin: 6px 0 0;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: #475569;
+    }
+
     /* Sticky Mobile Bottom CTA Bar (Never Covers Footer) */
     .mobile-sticky-cta {
       display: none;
@@ -872,7 +941,7 @@
                 MSME Registered: <span class="text-burnt-600">UDYAM-UP-28-0255774</span>
               </p>
               <p class="text-xs text-slate-600 mt-0.5">
-                All 75 UP Districts &bull; Weekly 7-Day Stock Sync &bull; Support: <a href="tel:+917837313315" class="text-navy-900 font-semibold underline decoration-burnt-600">+91 7837313315</a>
+                All 75 UP Districts &bull; PAPA Sync Agent (Pro/Hospital) &bull; Support: <a href="tel:+917837313315" class="text-navy-900 font-semibold underline decoration-burnt-600">+91 7837313315</a>
               </p>
             </div>
           </div>
@@ -1113,14 +1182,14 @@
               </span>
             </div>
             <h3 class="font-heading text-sm text-navy-900 leading-snug mb-1">
-              1-Click Weekly Medicine Stock Updater
+              PAPA Sync Agent &mdash; Weekly Stock Auto-Publish
             </h3>
             <p class="text-xs text-slate-600 leading-snug">
-              Refresh stock every 7 days via Excel, CSV, Marg/Vyapar export, or simply by forwarding your sheet on WhatsApp.
+              Sirf 30-second Marg export, baaki automatic &mdash; agent sends newest file &amp; publishes with date stamp (WhatsApp file option for Vyapar).
             </p>
           </div>
           <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
-            &check; Automatic 7-Day Date Stamp Log
+            &check; Installed During Onboarding (Pro/Hospital)
           </div>
         </div>
 
@@ -1165,6 +1234,20 @@
             &check; PTR / PTC / MRP &amp; Generic Salt Columns Included
           </div>
         </div>
+      </div>
+
+      <!-- PAPA Sync Agent Highlight Strip -->
+      <div class="sync-agent-banner">
+        <div class="sync-agent-head">
+          <h3 class="sync-agent-title">Weekly stock update, bina jhanjhat &mdash; PAPA Sync Agent</h3>
+          <span class="sync-agent-pill">Included in Pro &amp; Hospital &bull; No Extra Charge</span>
+        </div>
+        <p class="sync-agent-body">
+          Marg wale computer par ek chhota sa <strong class="text-navy-900">PAPA Sync Agent</strong> lagta hai (<em>Sync Agent onboarding ke time dealer dwara lagaya jayega</em>). Aap sirf stock export karke folder me daliye (<strong class="text-navy-900">30 second</strong>) &mdash; agent automatic bhejega, website par stock date ke saath publish hoga, aur WhatsApp par confirmation aayega. Agent ka koi alag charge nahi, Pro/Hospital plan me included hai.
+        </p>
+        <p class="sync-agent-note">
+          <strong class="text-navy-900">Note:</strong> Marg / Vyapar export ke saath kaam karta hai. Vyapar / mobile-only store ke liye WhatsApp par file bhejne ka option bhi hai.
+        </p>
       </div>
     </div>
   </section>
@@ -1213,7 +1296,7 @@
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span>Self-Service Weekly Stock Updater Dashboard</span>
+                <span>Self-Service Weekly Stock Upload Dashboard (No Agent)</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
@@ -1240,14 +1323,14 @@
               <span class="inline-block px-2.5 py-1 rounded-lg bg-burnt-600 text-white font-heading text-[11px] uppercase">
                 Pro Pharmacy + Sync
               </span>
-              <span class="text-[11px] font-semibold text-burnt-600">Hands-Free</span>
+              <span class="text-[11px] font-semibold text-burnt-600">Auto Sync</span>
             </div>
             <div class="mt-2 flex items-baseline gap-1.5">
               <span class="pricing-price">&#8377;2,999</span>
               <span class="text-xs font-semibold text-slate-500">/ year</span>
             </div>
             <p class="text-xs text-slate-600 mt-1 leading-snug">
-              Hands-free compliance with 52 weekly WhatsApp stock updates managed for you.
+              Sirf 30-second export, baaki automatic &mdash; Sync Agent onboarding par lagaya jayega.
             </p>
 
             <ul class="pricing-list">
@@ -1257,7 +1340,7 @@
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span><strong class="text-navy-900 font-semibold">WhatsApp Weekly Stock Sync</strong> (52 Weeks)</span>
+                <span><strong class="text-navy-900 font-semibold">PAPA Sync Agent + 52 weekly auto stock updates</strong> (no extra charge)</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
@@ -1299,7 +1382,7 @@
             <ul class="pricing-list">
               <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
-                <span>Everything in Pro Pharmacy + Automated Stock</span>
+                <span><strong class="text-navy-900 font-semibold">PAPA Sync Agent + 52 weekly auto stock updates</strong> (Everything in Pro)</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-burnt-600 font-bold shrink-0">&check;</span>
@@ -1329,7 +1412,7 @@
       <!-- Compact Why Not ₹499 Self-Serve Strip + Terms Link -->
       <div class="pricing-vs-strip flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <p>
-          <strong class="text-burnt-600">Why not a &#8377;499 self-serve plan?</strong> Self-serve plans are cheaper because <strong>you</strong> upload stock every week. On our Pro &amp; Hospital plans, just forward your Marg/Vyapar/Excel export on WhatsApp &mdash; we publish all 52 weekly updates with a date stamp for you.
+          <strong class="text-burnt-600">Why not a &#8377;499 self-serve plan?</strong> &#8377;499 self-serve me har hafte khud upload karna padta hai. PAPA Pro &amp; Hospital me <strong>PAPA Sync Agent</strong> (onboarding ke time dealer dwara lagaya jayega) sirf 30-second export ke baad stock automatic bhejta aur date stamp ke saath publish karta hai &mdash; koi alag charge nahi.
         </p>
         <a href="/terms" class="shrink-0 text-navy-900 hover:text-burnt-600 font-semibold underline whitespace-nowrap">
           Renewal &amp; Refund Terms
@@ -1528,7 +1611,7 @@
             How to display weekly medicine stock online in UP?
           </h3>
           <p class="text-xs text-slate-700 leading-relaxed">
-            Export your available medicine stock list every 7 days from Marg, Vyapar, Excel, or CSV and publish it with a visible last-updated timestamp on your public compliance webpage (including Manufacturer, Brand, Generic Salt, PTR, PTC, and MRP for hospital pharmacies), linked to your printed counter QR code.
+            Export your available medicine stock list every 7 days (Marg / Vyapar export ke saath kaam karta hai). On Pro &amp; Hospital plans, <strong class="text-navy-900">PAPA Sync Agent</strong> (installed during onboarding) automatically sends your 30-second folder export and publishes it with a visible date stamp, plus PTR/PTC/MRP for hospital pharmacies. Vyapar/mobile-only stores can use the WhatsApp file option; Starter uses self-service upload.
           </p>
         </article>
       </div>
@@ -1571,7 +1654,7 @@
           </button>
           <div id="faqBody2" class="faq-body px-5 sm:px-6">
             <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Under the directive, available medicine stock must be updated <strong class="text-navy-900 font-semibold">at least once every 7 days</strong> with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, you simply forward your weekly Excel/Marg/Vyapar stock sheet on WhatsApp and we publish the updated list for you.
+              Under the directive, available medicine stock must be updated <strong class="text-navy-900 font-semibold">at least once every 7 days</strong> with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> (installed on your Marg/billing PC during onboarding) automatically sends your 30-second stock export, publishes it with the date stamp, and sends a WhatsApp confirmation. Vyapar and mobile-only stores can use the WhatsApp file option, while the Starter plan uses self-service upload.
             </p>
           </div>
         </div>
@@ -1656,6 +1739,48 @@
           <div id="faqBody6" class="faq-body px-5 sm:px-6">
             <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
               No&mdash;<strong class="text-navy-900 font-semibold">PAPA SYSTEM</strong> is an independent Government of India MSME Udyam Registered software service (<strong class="text-navy-900 font-semibold">UDYAM-UP-28-0255774</strong>, NIC Code 62013, Greater Noida), not affiliated with or endorsed by UP FSDA. No software vendor is government-approved for this; we help publish the information reported as required.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 7 (PAPA Sync Agent) -->
+        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaqCard(this)"
+            aria-expanded="false"
+            aria-controls="faqBody7"
+            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+          >
+            <span>7. PAPA Sync Agent kya hai? Kya iska alag charge hai?</span>
+            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="faqBody7" class="faq-body px-5 sm:px-6">
+            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> ek chhota Windows program hai jo Marg/billing computer ke liye bana hai aur <strong class="text-navy-900 font-semibold">onboarding ke time dealer dwara lagaya jayega</strong> (public download nahi hai). Aap sirf 30-second stock export karke folder me dalte hain &mdash; agent automatic bhejega, website par stock date ke saath publish hoga, aur WhatsApp par confirmation aayega. Agent ka koi alag charge nahi hai, Pro (&#8377;2,999/yr) aur Hospital (&#8377;4,999/yr) plan me included hai.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 8 (Vyapar / Mobile-Only Stores) -->
+        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaqCard(this)"
+            aria-expanded="false"
+            aria-controls="faqBody8"
+            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+          >
+            <span>8. Mere paas Marg nahi, Vyapar hai to?</span>
+            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="faqBody8" class="faq-body px-5 sm:px-6">
+            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Koi dikkat nahi &mdash; PAPA Sync Agent Marg / Vyapar export ke saath kaam karta hai, aur Vyapar ya mobile-only medical stores ke liye <strong class="text-navy-900 font-semibold">WhatsApp par Excel/CSV stock file bhejne ka option</strong> bhi Pro aur Hospital plans me included hai.
             </p>
           </div>
         </div>
