@@ -162,7 +162,7 @@
             "name": "4. What happens if a Drug Inspector issues a 7-day show-cause notice?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "During ongoing district inspection drives, stores without a live public website or counter QR are typically served a 7-day show-cause notice before suspension proceedings begin. If you have received a notice, call +91 7837313315 immediately—we prioritize rapid same-day deployment so you can submit your live URL and QR proof within the deadline."
+              "text": "During ongoing district inspection drives, stores without a live public website or counter QR are typically served a 7-day show-cause notice before suspension proceedings begin. If you have received a notice, call or WhatsApp +91 7837313315 with the notice photo—we prioritize rapid 24-hour setup so you can share your live URL and QR, while only the authority can decide your case."
             }
           },
           {
@@ -175,10 +175,10 @@
           },
           {
             "@type": "Question",
-            "name": "6. Is PAPA SYSTEM a registered Indian enterprise?",
+            "name": "6. Are you approved by UP FSDA, or an independent MSME service?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. PAPA SYSTEM is an official Government of India MSME Udyam Registered software and IT compliance services enterprise (Udyam Reg. No: UDYAM-UP-28-0255774, NIC Code 62013), headquartered in Greater Noida, Gautam Buddha Nagar, Uttar Pradesh."
+              "text": "No—PAPA SYSTEM is an independent Government of India MSME Udyam Registered software service (UDYAM-UP-28-0255774, NIC Code 62013, Greater Noida), not affiliated with or endorsed by UP FSDA. No software vendor is government-approved for this; we help publish the information reported as required."
             }
           }
         ]
@@ -547,6 +547,69 @@
       line-height: 1.35;
       color: #334155;
     }
+
+    /* Compact Self-Serve vs Managed Comparison Strip inside Pricing */
+    .pricing-vs-strip {
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.96);
+      color: #0F172A;
+      border-radius: 14px;
+      border-left: 4px solid #EA580C;
+      padding: 11px 16px;
+      font-size: 12px;
+      line-height: 1.45;
+      box-shadow: 0 10px 24px -10px rgba(2, 6, 23, 0.45);
+    }
+
+    /* Sticky Mobile Bottom CTA Bar (Never Covers Footer) */
+    .mobile-sticky-cta {
+      display: none;
+    }
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: 72px;
+      }
+      .desktop-floating-support {
+        display: none !important;
+      }
+      .mobile-sticky-cta {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 55;
+        background: #090E1A;
+        border-top: 2px solid #EA580C;
+        padding: 10px 12px;
+        gap: 10px;
+        box-shadow: 0 -8px 24px rgba(2, 6, 23, 0.55);
+      }
+      .mobile-sticky-btn-sample {
+        flex: 1;
+        text-align: center;
+        background: #FFFFFF;
+        color: #0F172A;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        padding: 11px 12px;
+        border-radius: 10px;
+        text-decoration: none;
+      }
+      .mobile-sticky-btn-wa {
+        flex: 1.25;
+        text-align: center;
+        background: #EA580C;
+        color: #FFFFFF;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        padding: 11px 12px;
+        border-radius: 10px;
+        text-decoration: none;
+      }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-burnt-600 selection:text-white">
@@ -560,8 +623,8 @@
           <span class="inline-block w-2 h-2 rounded-full bg-burnt-500 animate-pulse shrink-0"></span>
           <span class="font-medium text-slate-200 leading-snug">
             MSME <strong class="text-amber-300 font-semibold">UDYAM-UP-28-0255774</strong>
-            <span class="hidden sm:inline">&nbsp;|&nbsp; UP FSDA Circular <strong class="text-white font-semibold">FSDA/OC/2026-27/3208</strong> Active Inspections</span>
-            <span class="sm:hidden"> &bull; <strong class="text-white font-semibold">UP FSDA 2026</strong></span>
+            <span class="hidden sm:inline">&nbsp;|&nbsp; UP FSDA Circular <strong class="text-white font-semibold">FSDA/OC/2026-27/3208</strong> &bull; Independent MSME Service (Not Affiliated with UP FSDA)</span>
+            <span class="sm:hidden"> &bull; <strong class="text-white font-semibold">Independent MSME Service</strong></span>
           </span>
         </div>
         <div class="hidden md:flex items-center gap-3 shrink-0 whitespace-nowrap text-slate-300">
@@ -754,11 +817,18 @@
         Built exclusively for <strong class="text-white font-semibold">Uttar Pradesh retail medical stores &amp; hospital pharmacies</strong>. Protect your drug licence from 7-day show-cause notices with a public compliance webpage, weekly stock updater, and printable counter QR standee.
       </p>
 
-      <!-- Improvised Primary CTA + Highlighted Read Govt. Circular CTA -->
-      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 pt-1">
+      <!-- Improvised Primary CTA + Sample-First CTA + Highlighted Read Govt. Circular CTA -->
+      <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-3 pt-1">
+        <a
+          href="/your-website"
+          class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2 bg-white hover:bg-orange-50 text-navy-900 font-heading text-sm px-5 py-3.5 rounded-xl border-2 border-white shadow-xl transition-all hover:-translate-y-0.5 text-center"
+        >
+          <span>See Sample Website</span>
+        </a>
+
         <a
           href="#whatsapp-onboarding"
-          class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2.5 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-sm sm:text-[15px] px-7 py-4 rounded-xl shadow-xl shadow-burnt-600/35 transition-all hover:-translate-y-0.5 text-center"
+          class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-sm px-6 py-3.5 rounded-xl shadow-xl shadow-burnt-600/35 transition-all hover:-translate-y-0.5 text-center"
         >
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -771,7 +841,7 @@
 
         <a
           href="/circular"
-          class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2.5 bg-white hover:bg-orange-50 text-navy-900 font-heading text-sm sm:text-[15px] px-6 py-4 rounded-xl border-2 border-burnt-500 ring-4 ring-burnt-500/20 shadow-xl shadow-burnt-500/20 transition-all hover:-translate-y-0.5 text-center"
+          class="btn-glossy shrink-0 inline-flex items-center justify-center gap-2 bg-white hover:bg-orange-50 text-navy-900 font-heading text-sm px-5 py-3.5 rounded-xl border-2 border-burnt-500 ring-4 ring-burnt-500/20 shadow-xl shadow-burnt-500/20 transition-all hover:-translate-y-0.5 text-center"
         >
           <span class="w-2.5 h-2.5 rounded-full bg-burnt-600 animate-pulse shrink-0"></span>
           <svg class="w-4 h-4 text-burnt-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
@@ -783,7 +853,7 @@
       </div>
 
       <!-- Compact 4-Highlight MSME & Coverage Trust Bar (Pure White Floating Card) -->
-      <div class="pt-3 max-w-4xl mx-auto">
+      <div class="pt-2 max-w-4xl mx-auto space-y-2">
         <div class="white-card-holder rounded-2xl p-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4 border-l-4 border-l-burnt-600 text-left">
           <div class="flex items-center gap-3 min-w-0">
             <picture class="shrink-0">
@@ -816,6 +886,9 @@
             </span>
           </div>
         </div>
+        <p class="text-[11px] text-slate-300 leading-snug">
+          No login required for customers or Drug Inspectors to view. Independent MSME service &mdash; not affiliated with UP FSDA. We help publish required information; inspection outcomes are decided by the authority.
+        </p>
       </div>
     </div>
   </section>
@@ -1249,6 +1322,16 @@
           </button>
         </div>
       </div>
+
+      <!-- Compact Why Not ₹499 Self-Serve Strip + Terms Link -->
+      <div class="pricing-vs-strip flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <p>
+          <strong class="text-burnt-600">Why not a &#8377;499 self-serve plan?</strong> Self-serve plans are cheaper because <strong>you</strong> upload stock every week. On our Pro &amp; Hospital plans, just forward your Marg/Vyapar/Excel export on WhatsApp &mdash; we publish all 52 weekly updates with a date stamp for you.
+        </p>
+        <a href="/terms" class="shrink-0 text-navy-900 hover:text-burnt-600 font-semibold underline whitespace-nowrap">
+          Renewal &amp; Refund Terms
+        </a>
+      </div>
     </div>
   </section>
 
@@ -1527,7 +1610,7 @@
           </button>
           <div id="faqBody4" class="faq-body px-5 sm:px-6">
             <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              During ongoing district inspection drives, stores without a live public website or counter QR are typically served a <strong class="text-navy-900 font-semibold">7-day show-cause notice</strong> before suspension proceedings begin. If you have received a notice, call <a href="tel:+917837313315" class="text-burnt-600 font-semibold underline">+91 7837313315</a> immediately—we prioritize rapid same-day deployment so you can submit your live URL and QR proof within the deadline.
+              During ongoing district inspection drives, stores without a live public website or counter QR are typically served a <strong class="text-navy-900 font-semibold">7-day show-cause notice</strong> before suspension proceedings begin. If you have received a notice, call or WhatsApp <a href="tel:+917837313315" class="text-burnt-600 font-semibold underline">+91 7837313315</a> with the notice photo&mdash;we prioritize rapid 24-hour setup so you can share your live URL and QR, while only the authority can decide your case.
             </p>
           </div>
         </div>
@@ -1562,14 +1645,14 @@
             aria-controls="faqBody6"
             class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
-            <span>6. Is PAPA SYSTEM a registered Indian enterprise?</span>
+            <span>6. Are you approved by UP FSDA, or an independent MSME service?</span>
             <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
           <div id="faqBody6" class="faq-body px-5 sm:px-6">
             <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Yes. <strong class="text-navy-900 font-semibold">PAPA SYSTEM</strong> is an official Government of India MSME Udyam Registered software and IT compliance services enterprise (<strong class="text-navy-900 font-semibold">Udyam Reg. No: UDYAM-UP-28-0255774</strong>, NIC Code 62013), headquartered in Greater Noida, Gautam Buddha Nagar, Uttar Pradesh.
+              No&mdash;<strong class="text-navy-900 font-semibold">PAPA SYSTEM</strong> is an independent Government of India MSME Udyam Registered software service (<strong class="text-navy-900 font-semibold">UDYAM-UP-28-0255774</strong>, NIC Code 62013, Greater Noida), not affiliated with or endorsed by UP FSDA. No software vendor is government-approved for this; we help publish the information reported as required.
             </p>
           </div>
         </div>
@@ -1668,7 +1751,7 @@
         </div>
 
         <div class="pt-4 pb-4 border-b border-slate-200 text-[11px] sm:text-xs text-slate-500 leading-relaxed">
-          <strong class="text-navy-900">Disclaimer:</strong> PAPA SYSTEM is an independent software and compliance technology provider (MSME Reg: UDYAM-UP-28-0255774), not affiliated with UP FSDA or any government department. Store details and medicine entries in the interactive preview are illustrative sample layouts.
+          <strong class="text-navy-900">Disclaimer:</strong> Information is based on published reports of UP FSDA Circular FSDA/OC/2026-27/3208 (reported effective 1 Nov 2026). Verify requirements from official sources. PAPA SYSTEM is an independent software and compliance technology provider (MSME Reg: UDYAM-UP-28-0255774), not affiliated with UP FSDA, CDSCO, Marg, or any government department or billing software company. Store details and medicine entries in the interactive preview are illustrative sample layouts.
         </div>
 
         <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
@@ -1679,13 +1762,13 @@
     </div>
   </footer>
 
-  <!-- Floating Brand-Native Robot Support Button (Exact Same Orange-on-Navy Robot as Header) -->
+  <!-- Floating Brand-Native Robot Support Button (Desktop & Tablet) -->
   <a
-    href="https://wa.me/917837313315?text=Hello%20PAPA%20SYSTEM%2C%20I%20want%20UP%20FSDA%202026%20Website%20%26%20Counter%20QR%20compliance%20setup%20for%20my%20pharmacy."
+    href="https://wa.me/917837313315?text=Namaste%2C%20mujhe%20FSDA%20website%20%2B%20QR%20chahiye.%20Meri%20pharmacy%20UP%20me%20hai."
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Instant Support Assistant"
-    class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white pl-2.5 pr-4 py-2 shadow-2xl border-2 border-burnt-500 transition-transform hover:scale-105"
+    class="desktop-floating-support fixed bottom-4 right-4 z-40 inline-flex items-center gap-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white pl-2.5 pr-4 py-2 shadow-2xl border-2 border-burnt-500 transition-transform hover:scale-105"
   >
     <span class="w-8 h-8 rounded-xl bg-navy-950 text-burnt-500 border border-navy-800 flex items-center justify-center shrink-0">
       <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
@@ -1701,6 +1784,12 @@
     </span>
     <span class="font-heading text-xs whitespace-nowrap">Live Support</span>
   </a>
+
+  <!-- Sticky Mobile Bottom CTA Bar (Sample + WhatsApp, Never Covers Footer) -->
+  <div class="mobile-sticky-cta" role="region" aria-label="Quick Mobile Actions">
+    <a href="/your-website" class="mobile-sticky-btn-sample">See Sample</a>
+    <a href="https://wa.me/917837313315?text=Namaste%2C%20FSDA%20website%20start%20karna%20hai.%20Meri%20pharmacy%20UP%20me%20hai." target="_blank" rel="noopener noreferrer" class="mobile-sticky-btn-wa">WhatsApp Setup</a>
+  </div>
 
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>

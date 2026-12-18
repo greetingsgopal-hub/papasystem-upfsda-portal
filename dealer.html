@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0F172A" />
+  <title>For Marg / Billing Software Dealers — PAPA SYSTEM</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #0F172A;
+      background-image: url('/medical-doodle-bg.svg');
+      background-size: 440px 440px;
+      background-repeat: repeat;
+      background-attachment: fixed;
+      color: #0F172A;
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    h1, h2 { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+    a:focus-visible { outline: 2px solid #F97316; outline-offset: 2px; }
+    .card {
+      width: 100%;
+      max-width: 720px;
+      background: #FFFFFF;
+      border-radius: 22px;
+      border: 2px solid #FFFFFF;
+      overflow: hidden;
+      box-shadow: 0 24px 48px rgba(2, 6, 23, 0.58);
+    }
+    .topbar {
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 18px 26px;
+      border-bottom: 4px solid #EA580C;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand img { height: 36px; width: auto; }
+    .brand-title { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF; }
+    .brand-title span { color: #EA580C; }
+    .pill {
+      background: #EA580C;
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+    .body { padding: 28px; }
+    h1 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 32px); line-height: 1.18; color: #0F172A; }
+    .lead { margin: 0 0 22px; font-size: 15.5px; color: #334155; }
+    .math-box {
+      background: #FFF7ED;
+      border: 1.5px solid #FED7AA;
+      border-left: 5px solid #EA580C;
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 22px;
+    }
+    .math-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #C2410C;
+      margin: 0 0 12px;
+    }
+    .math-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .math-cell {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+    .math-cell.highlight {
+      background: #0F172A;
+      border-color: #0F172A;
+      color: #FFFFFF;
+    }
+    .math-label { display: block; font-size: 11px; font-weight: 600; color: #64748B; text-transform: uppercase; }
+    .math-cell.highlight .math-label { color: #FDBA74; }
+    .math-num { display: block; font-family: 'Montserrat', sans-serif; font-size: 22px; color: #0F172A; margin-top: 2px; }
+    .math-cell.highlight .math-num { color: #FFFFFF; }
+    .math-note { margin: 0; font-size: 13.5px; color: #334155; }
+    .math-note strong { color: #0F172A; }
+    .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #EA580C;
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      box-shadow: 0 12px 24px -8px rgba(234, 88, 12, 0.45);
+    }
+    .cta:hover { background: #C2410C; }
+    .cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #0F172A;
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+    .cta-secondary:hover { background: #1E293B; }
+    .disclaimer {
+      margin: 0;
+      padding-top: 14px;
+      border-top: 1px solid #E2E8F0;
+      font-size: 12px;
+      color: #64748B;
+    }
+    @media (max-width: 600px) {
+      .math-grid { grid-template-columns: 1fr; }
+      .body, .topbar { padding-left: 18px; padding-right: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="topbar">
+      <a href="/" class="brand">
+        <picture>
+          <source srcset="/papa-logo-mark.webp" type="image/webp" />
+          <img src="/papa-logo-mark.png" alt="PAPA SYSTEM Official Shield Logo" width="81" height="90" />
+        </picture>
+        <span class="brand-title">PAPA <span>SYSTEM</span></span>
+      </a>
+      <span class="pill">For Billing Software Dealers Only</span>
+    </header>
+
+    <div class="body">
+      <h1>Your clients need FSDA website + QR. Sell it under your name.</h1>
+      <p class="lead">
+        We build and maintain it. You forward licence + pharmacist photo on WhatsApp. Live in 24 hours. Support is our job.
+      </p>
+
+      <div class="math-box">
+        <p class="math-title">Simple Maths (Per Pharmacy Client)</p>
+        <div class="math-grid">
+          <div class="math-cell">
+            <span class="math-label">You Charge Client</span>
+            <span class="math-num">&#8377;2,999/yr</span>
+          </div>
+          <div class="math-cell highlight">
+            <span class="math-label">You Keep</span>
+            <span class="math-num">&#8377;1,800</span>
+          </div>
+          <div class="math-cell">
+            <span class="math-label">We Get</span>
+            <span class="math-num">&#8377;1,200</span>
+          </div>
+        </div>
+        <p class="math-note">
+          <strong>&#8377;1,200 covers hosting, 52 weekly updates, print-ready counter QR &amp; support.</strong><br />
+          <strong>First 2 demos free. Client pasand kare tabhi paisa.</strong>
+        </p>
+      </div>
+
+      <div class="cta-row">
+        <a class="cta" href="https://wa.me/917837313315?text=Dealer%20demo%20chahiye%20-%202%20client" target="_blank" rel="noopener noreferrer">
+          WhatsApp &mdash; 2 Free Demos (+91 7837313315)
+        </a>
+        <a class="cta-secondary" href="/your-website">
+          See Sample Pharmacy Site
+        </a>
+      </div>
+
+      <p class="disclaimer">
+        Independent MSME service (UDYAM-UP-28-0255774). Not affiliated with UP FSDA or Marg. Direct dealer support: +91 7837313315.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
