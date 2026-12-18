@@ -430,7 +430,7 @@
           <a href="/circular" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Circular</a>
           <a href="#services" data-nav-section="services" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Services</a>
           <a href="#qr-generator" data-nav-section="qr-generator" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">QR Generator</a>
-          <a href="#live-demo" data-nav-section="live-demo" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Live Demo</a>
+          <a href="/your-website" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Your Website</a>
           <a href="#pricing" data-nav-section="pricing" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Pricing</a>
           <a href="#faq" data-nav-section="faq" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
         </nav>
@@ -493,7 +493,7 @@
       <a href="/circular" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-burnt-700 bg-orange-50/70 hover:bg-orange-100">Circular (FSDA 3208)</a>
       <a href="#services" data-nav-section="services" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Services</a>
       <a href="#qr-generator" data-nav-section="qr-generator" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">QR Generator</a>
-      <a href="#live-demo" data-nav-section="live-demo" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Live Demo</a>
+      <a href="/your-website" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Your Website</a>
       <a href="#pricing" data-nav-section="pricing" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Pricing</a>
       <a href="#faq" data-nav-section="faq" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">FAQ</a>
       <div class="pt-3 mt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -993,12 +993,12 @@
               <input
                 id="qrWebsiteUrl"
                 type="url"
-                value="https://www.papasystem.in/#live-demo"
-                placeholder="https://www.papasystem.in/#live-demo"
+                value="https://papasystem.in/your-website"
+                placeholder="https://papasystem.in/your-website"
                 class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
               />
               <p class="text-[11px] text-slate-500 mt-1">
-                Default QR scans directly to our live compliance demo below. Upon 24-hour activation, we point your QR to your store's dedicated live URL.
+                Default QR scans directly to our <a href="/your-website" class="text-burnt-600 font-semibold hover:underline">Your Website</a> preview page. Upon 24-hour activation, we point your QR to your store's dedicated live URL.
               </p>
             </div>
           </div>
@@ -1045,214 +1045,7 @@
     </div>
   </section>
 
-  <!-- ==================== 6. INTERACTIVE LIVE STORE COMPLIANCE DEMO SWITCHER ==================== -->
-  <section id="live-demo" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
-        <div class="max-w-2xl space-y-1.5 min-w-0">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
-            Interactive Store Compliance Preview
-          </span>
-          <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
-            What Drug Inspectors &amp; Customers See When They Scan Your QR
-          </h2>
-          <p class="text-slate-300 text-xs sm:text-sm">
-            Toggle between <strong class="text-white font-semibold">Retail Medical Store View</strong> and <strong class="text-white font-semibold">Hospital Pharmacy View (PTR / PTC / MRP)</strong> to inspect the exact layout we deploy.
-          </p>
-        </div>
-
-        <!-- Mode Toggle Tabs (Crisp White Pill Holder) -->
-        <div class="inline-flex flex-wrap sm:flex-nowrap p-1.5 rounded-xl bg-white border border-white shadow-xl self-start shrink-0 gap-1">
-          <button
-            id="tabRetailBtn"
-            type="button"
-            onclick="setDemoView('retail')"
-            class="px-4 py-2.5 rounded-lg font-heading text-xs sm:text-[13px] transition-all bg-navy-900 text-white shadow-sm whitespace-nowrap"
-          >
-            Retail Medical Store View
-          </button>
-          <button
-            id="tabHospitalBtn"
-            type="button"
-            onclick="setDemoView('hospital')"
-            class="px-4 py-2.5 rounded-lg font-heading text-xs sm:text-[13px] transition-all text-slate-700 hover:text-navy-900 whitespace-nowrap"
-          >
-            Hospital Pharmacy View (PTR / PTC / MRP)
-          </button>
-        </div>
-      </div>
-
-      <!-- Simulated Public Pharmacy Compliance Webpage (Crisp White Card Holder) -->
-      <div class="white-card-holder rounded-3xl border-2 border-white overflow-hidden">
-        <!-- Simulated Browser Bar -->
-        <div class="bg-navy-900 text-white border-b border-navy-800 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-2 shrink-0">
-            <span class="w-3 h-3 rounded-full bg-red-400"></span>
-            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
-            <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
-          </div>
-          <div id="demoBrowserUrl" class="flex-1 min-w-0 max-w-xl bg-navy-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs font-medium text-slate-200 truncate text-center">
-            https://shreebalajimedicos.papasystem.in &bull; SSL Verified Public Portal
-          </div>
-          <span class="text-[11px] font-semibold text-emerald-300 bg-emerald-500/20 border border-emerald-400/30 px-2.5 py-1 rounded-md whitespace-nowrap shrink-0">
-            No Login Required
-          </span>
-        </div>
-
-        <!-- Simulated Store Header & Credentials -->
-        <div class="p-4 sm:p-6 space-y-5">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-            <!-- Drug Licence & Premises Block (7 Cols) -->
-            <div class="lg:col-span-7 bg-white border-2 border-navy-900/15 rounded-2xl p-5 space-y-4 min-w-0">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span id="demoStoreBadge" class="px-2.5 py-1 rounded-md bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider whitespace-nowrap">
-                  Verified Retail Medical Store
-                </span>
-                <span id="demoStockTimestamp" class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-md whitespace-nowrap">
-                  Stock Updated: Today (Weekly Verified)
-                </span>
-              </div>
-
-              <div>
-                <h3 id="demoStoreTitle" class="font-heading text-xl sm:text-2xl text-navy-900">
-                  Shree Balaji Medicos &amp; General Store
-                </h3>
-                <p id="demoStoreAddress" class="text-xs sm:text-sm text-slate-600 mt-1">
-                  Licensed Premises: Shop No. 14, Sector-18 Market, Noida, Gautam Buddha Nagar, UP - 201301
-                </p>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-slate-200 text-xs">
-                <div class="bg-white p-3 rounded-xl border border-navy-900/15 min-w-0">
-                  <span class="text-slate-500 block">Drug Licence (Form 20)</span>
-                  <strong id="demoForm20" class="text-navy-900 font-semibold block mt-0.5 truncate">UP-GBN-20-2026-1042</strong>
-                </div>
-                <div class="bg-white p-3 rounded-xl border border-navy-900/15 min-w-0">
-                  <span class="text-slate-500 block">Drug Licence (Form 21)</span>
-                  <strong id="demoForm21" class="text-navy-900 font-semibold block mt-0.5 truncate">UP-GBN-21-2026-1043</strong>
-                </div>
-                <div class="bg-white p-3 rounded-xl border border-navy-900/15 min-w-0">
-                  <span class="text-slate-500 block">Valid Upto</span>
-                  <strong class="text-emerald-700 font-semibold block mt-0.5">31 Dec 2030 (Active)</strong>
-                </div>
-              </div>
-            </div>
-
-            <!-- Registered UPPC Pharmacist Badge & Avatar (5 Cols) -->
-            <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-5 flex flex-col justify-between min-w-0">
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="text-[11px] font-heading uppercase tracking-wider text-burnt-500">
-                  Registered Pharmacist On Duty
-                </span>
-                <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-300 whitespace-nowrap">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                  Present
-                </span>
-              </div>
-
-              <div class="flex items-center gap-4 min-w-0">
-                <!-- Clean SVG Pharmacist Portrait Avatar -->
-                <div class="w-16 h-16 rounded-2xl bg-navy-800 border-2 border-burnt-600 flex items-center justify-center shrink-0 overflow-hidden">
-                  <svg class="w-12 h-12 text-slate-200" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <circle cx="32" cy="22" r="11" fill="#CBD5E1" />
-                    <path d="M12 56C12 44.954 20.954 36 32 36C43.046 36 52 44.954 52 56" fill="#FFFFFF" />
-                    <path d="M27 36L32 45L37 36" stroke="#EA580C" stroke-width="2.5" stroke-linejoin="round" />
-                    <rect x="37" y="45" width="8" height="4" rx="1" fill="#EA580C" />
-                  </svg>
-                </div>
-
-                <div class="min-w-0 space-y-1">
-                  <h4 id="demoPharmacistName" class="font-heading text-base sm:text-lg text-white truncate">
-                    Rajesh Kumar Verma (B.Pharm)
-                  </h4>
-                  <p id="demoPharmacistReg" class="text-xs font-semibold text-amber-300 truncate">
-                    UPPC Reg. No: UPPC-78412
-                  </p>
-                  <p id="demoPharmacistShift" class="text-xs text-slate-300 truncate">
-                    Shift Timing: 09:00 AM – 09:30 PM
-                  </p>
-                </div>
-              </div>
-
-              <div class="mt-4 pt-3 border-t border-navy-800 flex items-center justify-between text-[11px] text-slate-400">
-                <span>Verified under FSDA/OC/2026-27/3208</span>
-                <span class="text-white font-semibold">UP Pharmacy Council</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Searchable Weekly Medicine Stock & Pricing Table -->
-          <div class="space-y-3">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div>
-                <h4 class="font-heading text-base sm:text-lg text-navy-900">
-                  Weekly Medicine Stock &amp; Price Disclosure Ledger
-                </h4>
-                <p id="demoTableSubtitle" class="text-xs text-slate-500">
-                  Showing generic salt, brand name, manufacturer &amp; live weekly availability.
-                </p>
-              </div>
-              <div class="w-full sm:w-72">
-                <input
-                  id="demoSearchInput"
-                  type="text"
-                  placeholder="Search medicine or generic salt..."
-                  class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600"
-                />
-              </div>
-            </div>
-
-            <div class="overflow-x-auto border border-slate-200 rounded-2xl">
-              <table class="w-full text-left border-collapse text-xs sm:text-sm">
-                <thead id="demoTableHead" class="bg-navy-900 text-white font-heading text-xs uppercase tracking-wider">
-                  <tr>
-                    <th class="py-3.5 px-4 whitespace-nowrap">Brand Name</th>
-                    <th class="py-3.5 px-4 whitespace-nowrap">Generic Salt / Molecule</th>
-                    <th class="py-3.5 px-4 whitespace-nowrap">Manufacturer</th>
-                    <th class="py-3.5 px-4 whitespace-nowrap">Weekly Stock Status</th>
-                  </tr>
-                </thead>
-                <tbody id="demoTableBody" class="divide-y divide-slate-200 bg-white">
-                  <tr class="hover:bg-slate-50">
-                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Augmentin 625 Duo Tablet</td>
-                    <td class="py-3 px-4 text-slate-700">Amoxicillin 500mg + Clavulanic Acid 125mg</td>
-                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">GlaxoSmithKline (GSK)</td>
-                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (140 Strips)</span></td>
-                  </tr>
-                  <tr class="hover:bg-slate-50">
-                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Pan-D Capsule PR</td>
-                    <td class="py-3 px-4 text-slate-700">Pantoprazole 40mg + Domperidone 30mg</td>
-                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Alkem Laboratories</td>
-                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (210 Strips)</span></td>
-                  </tr>
-                  <tr class="hover:bg-slate-50">
-                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Telma 40 Tablet</td>
-                    <td class="py-3 px-4 text-slate-700">Telmisartan 40mg IP</td>
-                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Glenmark Pharmaceuticals</td>
-                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (95 Strips)</span></td>
-                  </tr>
-                  <tr class="hover:bg-slate-50">
-                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Dolo 650 Tablet</td>
-                    <td class="py-3 px-4 text-slate-700">Paracetamol 650mg IP</td>
-                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Micro Labs Ltd</td>
-                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (320 Strips)</span></td>
-                  </tr>
-                  <tr class="hover:bg-slate-50">
-                    <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">Monocef 1gm Injection</td>
-                    <td class="py-3 px-4 text-slate-700">Ceftriaxone Sodium 1000mg</td>
-                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">Aristo Pharmaceuticals</td>
-                    <td class="py-3 px-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>In Stock (65 Vials)</span></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== 7. TRANSPARENT PRICING SECTION ==================== -->
+  <!-- ==================== 6. TRANSPARENT PRICING SECTION ==================== -->
   <section id="pricing" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mx-auto text-center space-y-2 mb-8">
@@ -1775,12 +1568,12 @@
               Compliance Portal
             </h3>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
-              <li><a href="/up-fsda-rule-2026" class="hover:text-burnt-600 transition-colors font-semibold text-navy-900">UP FSDA Rule 2026 Complete Guide</a></li>
+              <li><a href="/your-website" class="hover:text-burnt-600 transition-colors font-semibold text-navy-900">Your Website (Live Preview)</a></li>
+              <li><a href="/up-fsda-rule-2026" class="hover:text-burnt-600 transition-colors">UP FSDA Rule 2026 Complete Guide</a></li>
               <li><a href="/circular" class="hover:text-burnt-600 transition-colors">Read Govt. Circular (3208)</a></li>
               <li><a href="/hospital-pharmacy-ptr-ptc-mrp" class="hover:text-burnt-600 transition-colors">Hospital Pharmacy PTR / PTC / MRP</a></li>
               <li><a href="/weekly-medicine-stock-update" class="hover:text-burnt-600 transition-colors">Weekly Medicine Stock Update Guide</a></li>
               <li><a href="/about" class="hover:text-burnt-600 transition-colors">About &amp; Author Bio (E-E-A-T)</a></li>
-              <li><a href="#qr-generator" class="hover:text-burnt-600 transition-colors">Free Counter QR Generator</a></li>
               <li><a href="#pricing" class="hover:text-burnt-600 transition-colors">24-Hour Setup Plans</a></li>
             </ul>
           </div>
@@ -1914,7 +1707,7 @@
       const cleaned = (name || '')
         .toLowerCase()
         .replace(/[^a-z0-9]/g, '');
-      return cleaned ? `https://${cleaned}.papasystem.in` : 'https://www.papasystem.in/#live-demo';
+      return cleaned ? `https://${cleaned}.papasystem.in` : 'https://papasystem.in/your-website';
     }
 
     qrStoreNameInput.addEventListener('input', () => {
@@ -2065,7 +1858,7 @@
       const storeName = (qrStoreNameInput.value.trim() || 'SHREE BALAJI MEDICOS').toUpperCase();
       const licenceNo = (qrLicenceNoInput.value.trim() || 'UP-GBN-20-2026-1042').toUpperCase();
       const city = qrCityInput.value.trim() || 'Noida, Uttar Pradesh';
-      const siteUrl = qrWebsiteUrlInput.value.trim() || 'https://www.papasystem.in/#live-demo';
+      const siteUrl = qrWebsiteUrlInput.value.trim() || 'https://papasystem.in/your-website';
 
       // Background Crisp White Card
       ctx.fillStyle = '#FFFFFF';
@@ -2187,192 +1980,7 @@
       }
     });
 
-    // 3. Interactive Retail vs Hospital Pharmacy Demo Switcher
-    const medicineStockData = [
-      {
-        brand: 'Augmentin 625 Duo Tablet',
-        salt: 'Amoxicillin 500mg + Clavulanic Acid 125mg',
-        mfg: 'GlaxoSmithKline (GSK)',
-        stock: 'In Stock (140 Strips)',
-        ptr: '₹162.40',
-        ptc: '₹201.50',
-        mrp: '₹223.40',
-      },
-      {
-        brand: 'Pan-D Capsule PR',
-        salt: 'Pantoprazole 40mg + Domperidone 30mg',
-        mfg: 'Alkem Laboratories',
-        stock: 'In Stock (210 Strips)',
-        ptr: '₹144.00',
-        ptc: '₹178.00',
-        mrp: '₹199.00',
-      },
-      {
-        brand: 'Telma 40 Tablet',
-        salt: 'Telmisartan 40mg IP',
-        mfg: 'Glenmark Pharmaceuticals',
-        stock: 'In Stock (95 Strips)',
-        ptr: '₹172.80',
-        ptc: '₹212.00',
-        mrp: '₹236.50',
-      },
-      {
-        brand: 'Dolo 650 Tablet',
-        salt: 'Paracetamol 650mg IP',
-        mfg: 'Micro Labs Ltd',
-        stock: 'In Stock (320 Strips)',
-        ptr: '₹24.10',
-        ptc: '₹30.50',
-        mrp: '₹33.75',
-      },
-      {
-        brand: 'Monocef 1gm Injection',
-        salt: 'Ceftriaxone Sodium 1000mg',
-        mfg: 'Aristo Pharmaceuticals',
-        stock: 'In Stock (65 Vials)',
-        ptr: '₹42.50',
-        ptc: '₹54.00',
-        mrp: '₹62.80',
-      },
-    ];
-
-    let activeDemoMode = 'retail';
-    const demoSearchInput = document.getElementById('demoSearchInput');
-
-    function setDemoView(mode) {
-      activeDemoMode = mode;
-      const tabRetailBtn = document.getElementById('tabRetailBtn');
-      const tabHospitalBtn = document.getElementById('tabHospitalBtn');
-      const demoStoreBadge = document.getElementById('demoStoreBadge');
-      const demoStoreTitle = document.getElementById('demoStoreTitle');
-      const demoStoreAddress = document.getElementById('demoStoreAddress');
-      const demoForm20 = document.getElementById('demoForm20');
-      const demoForm21 = document.getElementById('demoForm21');
-      const demoBrowserUrl = document.getElementById('demoBrowserUrl');
-      const demoTableSubtitle = document.getElementById('demoTableSubtitle');
-      const demoPharmacistName = document.getElementById('demoPharmacistName');
-      const demoPharmacistReg = document.getElementById('demoPharmacistReg');
-      const demoPharmacistShift = document.getElementById('demoPharmacistShift');
-      const demoStockTimestamp = document.getElementById('demoStockTimestamp');
-
-      if (demoStockTimestamp) {
-        const todayStr = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
-        demoStockTimestamp.textContent = `Stock Updated: ${todayStr} (Weekly Verified)`;
-      }
-
-      if (mode === 'retail') {
-        tabRetailBtn.className = 'px-4 py-2.5 rounded-lg font-heading text-xs sm:text-[13px] transition-all bg-navy-900 text-white shadow-sm whitespace-nowrap';
-        tabHospitalBtn.className = 'px-4 py-2.5 rounded-lg font-heading text-xs sm:text-[13px] transition-all text-slate-600 hover:text-navy-900 whitespace-nowrap';
-        demoStoreBadge.textContent = 'Sample Retail Medical Store';
-        demoStoreBadge.className = 'px-2.5 py-1 rounded-md bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider whitespace-nowrap';
-        demoStoreTitle.textContent = 'Shree Balaji Medicos & General Store (Sample)';
-        demoStoreAddress.textContent = 'Licensed Premises: Shop No. 14, Sector-18 Market, Noida, Gautam Buddha Nagar, UP - 201301';
-        demoForm20.textContent = 'UP-GBN-20-2026-1042';
-        demoForm21.textContent = 'UP-GBN-21-2026-1043';
-        demoBrowserUrl.textContent = 'https://shreebalajimedicos.papasystem.in • Sample Retail Compliance Portal';
-        demoTableSubtitle.textContent = 'Showing generic salt, brand name, manufacturer & live weekly availability.';
-        if (demoPharmacistName) demoPharmacistName.textContent = 'Rajesh Kumar Verma (B.Pharm)';
-        if (demoPharmacistReg) demoPharmacistReg.textContent = 'UPPC Reg. No: UPPC-78412';
-        if (demoPharmacistShift) demoPharmacistShift.textContent = 'Shift Timing: 09:00 AM – 09:30 PM';
-      } else {
-        tabHospitalBtn.className = 'px-4 py-2.5 rounded-lg font-heading text-xs sm:text-[13px] transition-all bg-navy-900 text-white shadow-sm whitespace-nowrap';
-        tabRetailBtn.className = 'px-4 py-2.5 rounded-lg font-heading text-xs sm:text-[13px] transition-all text-slate-600 hover:text-navy-900 whitespace-nowrap';
-        demoStoreBadge.textContent = 'Sample Hospital Pharmacy (PTR / PTC / MRP)';
-        demoStoreBadge.className = 'px-2.5 py-1 rounded-md bg-navy-900 text-amber-300 font-heading text-[10px] uppercase tracking-wider whitespace-nowrap';
-        demoStoreTitle.textContent = 'Arogya Bhawan Multi-Specialty Hospital Pharmacy (Sample)';
-        demoStoreAddress.textContent = 'Licensed Premises: Ground Floor OPD Block, Gomti Nagar, Lucknow, UP - 226010';
-        demoForm20.textContent = 'UP-LKO-20-2026-4418';
-        demoForm21.textContent = 'UP-LKO-21-2026-4419';
-        demoBrowserUrl.textContent = 'https://arogyabhawanpharmacy.papasystem.in • Sample Hospital Price Transparency Portal';
-        demoTableSubtitle.textContent = 'Displaying mandatory Hospital Pharmacy PTR (Price to Retailer), PTC (Price to Consumer) & MRP.';
-        if (demoPharmacistName) demoPharmacistName.textContent = 'Dr. Anjali Mishra (M.Pharm)';
-        if (demoPharmacistReg) demoPharmacistReg.textContent = 'UPPC Reg. No: UPPC-62194 (Chief Pharmacist)';
-        if (demoPharmacistShift) demoPharmacistShift.textContent = 'Shift Roster: 24×7 Multi-Shift (3 Registered Pharmacists)';
-      }
-
-      renderDemoTable();
-    }
-
-    function renderDemoTable() {
-      const query = (demoSearchInput.value || '').trim().toLowerCase();
-      const thead = document.getElementById('demoTableHead');
-      const tbody = document.getElementById('demoTableBody');
-
-      if (activeDemoMode === 'retail') {
-        thead.innerHTML = `
-          <tr>
-            <th class="py-3.5 px-4 whitespace-nowrap">Brand Name</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">Generic Salt / Molecule</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">Manufacturer</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">Weekly Stock Status</th>
-          </tr>
-        `;
-      } else {
-        thead.innerHTML = `
-          <tr>
-            <th class="py-3.5 px-4 whitespace-nowrap">Brand Name</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">Generic Salt / Molecule</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">Manufacturer</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">PTR (Retailer)</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">PTC (Consumer)</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">MRP</th>
-            <th class="py-3.5 px-4 whitespace-nowrap">Stock Status</th>
-          </tr>
-        `;
-      }
-
-      const filtered = medicineStockData.filter(
-        (item) =>
-          item.brand.toLowerCase().includes(query) ||
-          item.salt.toLowerCase().includes(query) ||
-          item.mfg.toLowerCase().includes(query)
-      );
-
-      if (!filtered.length) {
-        const cols = activeDemoMode === 'retail' ? 4 : 7;
-        tbody.innerHTML = `<tr><td colspan="${cols}" class="py-6 px-4 text-center text-slate-500">No matching medicines found for "${escapeHtml(query)}".</td></tr>`;
-        return;
-      }
-
-      tbody.innerHTML = filtered
-        .map((item) => {
-          if (activeDemoMode === 'retail') {
-            return `
-              <tr class="hover:bg-slate-50">
-                <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">${item.brand}</td>
-                <td class="py-3 px-4 text-slate-700">${item.salt}</td>
-                <td class="py-3 px-4 text-slate-600 whitespace-nowrap">${item.mfg}</td>
-                <td class="py-3 px-4 whitespace-nowrap">
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                    ${item.stock}
-                  </span>
-                </td>
-              </tr>
-            `;
-          }
-          return `
-            <tr class="hover:bg-slate-50">
-              <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">${item.brand}</td>
-              <td class="py-3 px-4 text-slate-700">${item.salt}</td>
-              <td class="py-3 px-4 text-slate-600 whitespace-nowrap">${item.mfg}</td>
-              <td class="py-3 px-4 font-semibold text-slate-700 whitespace-nowrap">${item.ptr}</td>
-              <td class="py-3 px-4 font-bold text-burnt-700 whitespace-nowrap">${item.ptc}</td>
-              <td class="py-3 px-4 font-semibold text-navy-900 whitespace-nowrap">${item.mrp}</td>
-              <td class="py-3 px-4 whitespace-nowrap">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs">
-                  ${item.stock}
-                </span>
-              </td>
-            </tr>
-          `;
-        })
-        .join('');
-    }
-
-    demoSearchInput.addEventListener('input', renderDemoTable);
-
-    // 4. Plan Pre-selection & Smooth Scroll to WhatsApp Onboarding Form
+    // 3. Plan Pre-selection & Smooth Scroll to WhatsApp Onboarding Form
     function choosePlanAndScroll(planName, storeType) {
       const leadPlanSelect = document.getElementById('leadPlan');
       const leadStoreTypeSelect = document.getElementById('leadStoreType');
@@ -2501,7 +2109,7 @@
     }
 
     // 7. Active Navigation Section Underline (Click + Scrollspy)
-    const navSectionIds = ['home', 'services', 'qr-generator', 'live-demo', 'pricing', 'faq'];
+    const navSectionIds = ['home', 'services', 'qr-generator', 'pricing', 'faq'];
     const allNavLinks = document.querySelectorAll('[data-nav-section]');
 
     function setActiveNavSection(sectionId) {
@@ -2559,7 +2167,6 @@
     // Initialize Dynamic Components on Load
     window.addEventListener('DOMContentLoaded', () => {
       renderCounterStandee();
-      setDemoView('retail');
       updateActiveSectionOnScroll();
     });
     window.addEventListener('load', renderCounterStandee);

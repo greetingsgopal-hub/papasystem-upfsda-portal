@@ -12,6 +12,7 @@ PAPA SYSTEM builds and maintains login-free public compliance websites, weekly 7
 
 ## Key Pages
 - Home & Live Interactive Tools: https://papasystem.in/
+- Your Website (Interactive Retail & Hospital Pharmacy Preview): https://papasystem.in/your-website
 - UP FSDA Rule 2026 Complete Compliance Guide (English & Hindi): https://papasystem.in/up-fsda-rule-2026
 - UP FSDA Circular FSDA/OC/2026-27/3208 Summary (English & Hindi): https://papasystem.in/circular
 - Hospital Pharmacy PTR, PTC & MRP Price Disclosure Guide: https://papasystem.in/hospital-pharmacy-ptr-ptc-mrp
