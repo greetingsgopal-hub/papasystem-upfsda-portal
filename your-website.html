@@ -161,6 +161,78 @@
       background-color: #FFF7ED;
       border-left: 3px solid #EA580C;
     }
+
+    /* See Demo Dropdown */
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      background: transparent;
+      border: 0;
+      font: inherit;
+      color: inherit;
+    }
+    .nav-dropdown::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      height: 14px;
+    }
+    .nav-dropdown-menu {
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      min-width: 230px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: 0 20px 40px -12px rgba(2, 6, 23, 0.35);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+      z-index: 60;
+    }
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu,
+    .nav-dropdown.is-open .nav-dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .nav-dropdown-item {
+      display: flex;
+      flex-direction: column;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #0F172A;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .nav-dropdown-item:hover,
+    .nav-dropdown-item.is-active {
+      background-color: #FFF7ED;
+      color: #EA580C;
+    }
+    .nav-dropdown-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .nav-dropdown-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: #64748B;
+      margin-top: 2px;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-burnt-600 selection:text-white">
@@ -213,12 +285,29 @@
 
         <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-5 text-[13px] font-semibold text-navy-800 whitespace-nowrap">
           <a href="/" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Home</a>
-          <a href="/circular" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Circular</a>
           <a href="/#services" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Services</a>
-          <a href="/#qr-generator" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">QR Generator</a>
-          <a href="/your-website" aria-current="page" class="nav-link is-active whitespace-nowrap hover:text-burnt-600 transition-colors">Your Website</a>
+          <div class="nav-dropdown" id="seeDemoDropdown">
+            <button type="button" id="seeDemoBtn" aria-haspopup="true" aria-expanded="false" class="nav-link is-active nav-dropdown-btn whitespace-nowrap hover:text-burnt-600 transition-colors">
+              <span>See Demo</span>
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="/your-website" role="menuitem" aria-current="page" class="nav-dropdown-item is-active">
+                <span class="nav-dropdown-title">Your Website</span>
+                <span class="nav-dropdown-sub">Retail &amp; Hospital Portal Preview</span>
+              </a>
+              <a href="/your-qr" role="menuitem" class="nav-dropdown-item">
+                <span class="nav-dropdown-title">Your QR</span>
+                <span class="nav-dropdown-sub">Free Counter QR Standee Tool</span>
+              </a>
+            </div>
+          </div>
           <a href="/#pricing" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Pricing</a>
+          <a href="/circular" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Circular</a>
           <a href="/#faq" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
+          <a href="/blog" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Blog</a>
         </nav>
 
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
@@ -273,12 +362,16 @@
 
     <div id="mobileNavDrawer" class="hidden xl:hidden mx-3 sm:mx-6 mb-3 rounded-2xl bg-white border border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-2xl">
       <a href="/" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Home</a>
-      <a href="/circular" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-burnt-700 bg-orange-50/70 hover:bg-orange-100">Circular (FSDA 3208)</a>
       <a href="/#services" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Services</a>
-      <a href="/#qr-generator" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">QR Generator</a>
-      <a href="/your-website" aria-current="page" class="mobile-nav-link is-active block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Your Website</a>
+      <div class="rounded-xl bg-slate-100 border border-slate-200 p-2 space-y-1">
+        <div class="px-2 py-1 text-[11px] font-heading uppercase tracking-wider text-burnt-600">See Demo</div>
+        <a href="/your-website" aria-current="page" class="mobile-nav-link is-active block px-3 py-2 rounded-lg text-sm font-semibold text-navy-900 hover:bg-slate-200">Your Website</a>
+        <a href="/your-qr" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-navy-900 hover:bg-slate-200">Your QR</a>
+      </div>
       <a href="/#pricing" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Pricing</a>
+      <a href="/circular" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-burnt-700 bg-orange-50/70 hover:bg-orange-100">Circular (FSDA 3208)</a>
       <a href="/#faq" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">FAQ</a>
+      <a href="/blog" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Blog</a>
       <div class="pt-3 mt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         <a href="tel:+917837313315" class="text-center py-2.5 px-4 rounded-xl bg-navy-900 text-white font-heading text-xs whitespace-nowrap">
           Call Direct: +91 7837313315
@@ -296,6 +389,8 @@
       <!-- Breadcrumb -->
       <nav aria-label="Breadcrumb" class="text-xs text-slate-300 flex items-center gap-2">
         <a href="/" class="text-burnt-500 hover:underline font-semibold">Home</a>
+        <span aria-hidden="true">&rsaquo;</span>
+        <span class="text-slate-400">See Demo</span>
         <span aria-hidden="true">&rsaquo;</span>
         <span aria-current="page" class="text-white font-semibold">Your Website</span>
       </nav>
@@ -523,10 +618,10 @@
             Launch My Pharmacy Site in 24 Hrs
           </a>
           <a
-            href="/#qr-generator"
+            href="/your-qr"
             class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-heading text-xs sm:text-sm px-5 py-3 rounded-xl transition-colors whitespace-nowrap"
           >
-            Generate Free Counter QR
+            Create Your QR
           </a>
         </div>
       </div>
@@ -578,10 +673,10 @@
             </h3>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
               <li><a href="/" class="hover:text-burnt-600 transition-colors">Home</a></li>
-              <li><a href="/up-fsda-rule-2026" class="hover:text-burnt-600 transition-colors font-semibold text-navy-900">UP FSDA Rule 2026 Complete Guide</a></li>
+              <li><a href="/your-website" class="hover:text-burnt-600 transition-colors font-semibold text-burnt-600">Your Website (Live Preview)</a></li>
+              <li><a href="/your-qr" class="hover:text-burnt-600 transition-colors font-semibold text-navy-900">Your QR (Counter Standee)</a></li>
+              <li><a href="/blog" class="hover:text-burnt-600 transition-colors">UP FSDA 2026 Compliance Blog</a></li>
               <li><a href="/circular" class="hover:text-burnt-600 transition-colors">Read Govt. Circular (3208)</a></li>
-              <li><a href="/hospital-pharmacy-ptr-ptc-mrp" class="hover:text-burnt-600 transition-colors">Hospital Pharmacy PTR / PTC / MRP</a></li>
-              <li><a href="/weekly-medicine-stock-update" class="hover:text-burnt-600 transition-colors">Weekly Medicine Stock Update Guide</a></li>
               <li><a href="/about" class="hover:text-burnt-600 transition-colors">About &amp; Author Bio (E-E-A-T)</a></li>
               <li><a href="/#pricing" class="hover:text-burnt-600 transition-colors">24-Hour Setup Plans</a></li>
             </ul>
@@ -669,6 +764,22 @@
       iconClose.classList.toggle('hidden', isHidden);
       navToggleBtn.setAttribute('aria-expanded', String(isHidden));
     });
+
+    const seeDemoDropdown = document.getElementById('seeDemoDropdown');
+    const seeDemoBtn = document.getElementById('seeDemoBtn');
+    if (seeDemoDropdown && seeDemoBtn) {
+      seeDemoBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = seeDemoDropdown.classList.toggle('is-open');
+        seeDemoBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!seeDemoDropdown.contains(e.target)) {
+          seeDemoDropdown.classList.remove('is-open');
+          seeDemoBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
 
     function escapeHtml(str) {
       return String(str).replace(/[&<>"']/g, (ch) => ({

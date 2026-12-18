@@ -200,9 +200,6 @@
   <!-- Compiled Static Tailwind CSS -->
   <link rel="stylesheet" href="/styles.css?v=6" />
 
-  <!-- Deferred Non-Blocking QRCode Generator Library -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
-
   <style>
     html {
       scroll-padding-top: 96px;
@@ -371,6 +368,77 @@
       background-color: #FFF7ED;
       border-left: 3px solid #EA580C;
     }
+
+    /* See Demo Dropdown Menu */
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      background: transparent;
+      border: 0;
+      font: inherit;
+      color: inherit;
+    }
+    .nav-dropdown::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      height: 14px;
+    }
+    .nav-dropdown-menu {
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      min-width: 230px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: 0 20px 40px -12px rgba(2, 6, 23, 0.35);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+      z-index: 60;
+    }
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu,
+    .nav-dropdown.is-open .nav-dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .nav-dropdown-item {
+      display: flex;
+      flex-direction: column;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #0F172A;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .nav-dropdown-item:hover {
+      background-color: #FFF7ED;
+      color: #EA580C;
+    }
+    .nav-dropdown-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .nav-dropdown-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: #64748B;
+      margin-top: 2px;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-burnt-600 selection:text-white">
@@ -424,15 +492,32 @@
           </div>
         </a>
 
-        <!-- Single-Line Desktop Navigation (Never Wraps or Collides) -->
+        <!-- Single-Line Desktop Navigation (Exact Sequence: Home, Services, See Demo, Pricing, Circular, FAQ, Blog) -->
         <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-5 text-[13px] font-semibold text-navy-800 whitespace-nowrap">
           <a href="#home" data-nav-section="home" class="nav-link is-active whitespace-nowrap hover:text-burnt-600 transition-colors">Home</a>
-          <a href="/circular" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Circular</a>
           <a href="#services" data-nav-section="services" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Services</a>
-          <a href="#qr-generator" data-nav-section="qr-generator" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">QR Generator</a>
-          <a href="/your-website" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Your Website</a>
+          <div class="nav-dropdown" id="seeDemoDropdown">
+            <button type="button" id="seeDemoBtn" aria-haspopup="true" aria-expanded="false" class="nav-link nav-dropdown-btn whitespace-nowrap hover:text-burnt-600 transition-colors">
+              <span>See Demo</span>
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="/your-website" role="menuitem" class="nav-dropdown-item">
+                <span class="nav-dropdown-title">Your Website</span>
+                <span class="nav-dropdown-sub">Retail &amp; Hospital Portal Preview</span>
+              </a>
+              <a href="/your-qr" role="menuitem" class="nav-dropdown-item">
+                <span class="nav-dropdown-title">Your QR</span>
+                <span class="nav-dropdown-sub">Free Counter QR Standee Tool</span>
+              </a>
+            </div>
+          </div>
           <a href="#pricing" data-nav-section="pricing" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Pricing</a>
+          <a href="/circular" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Circular</a>
           <a href="#faq" data-nav-section="faq" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">FAQ</a>
+          <a href="/blog" class="nav-link whitespace-nowrap hover:text-burnt-600 transition-colors">Blog</a>
         </nav>
 
         <!-- Right-Aligned Burnt Orange Call CTA + Robot Support Icon + Mobile Hamburger -->
@@ -490,12 +575,16 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobileNavDrawer" class="hidden xl:hidden mx-3 sm:mx-6 mb-3 rounded-2xl bg-white border border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-2xl">
       <a href="#home" data-nav-section="home" class="mobile-nav-link is-active block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Home</a>
-      <a href="/circular" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-burnt-700 bg-orange-50/70 hover:bg-orange-100">Circular (FSDA 3208)</a>
       <a href="#services" data-nav-section="services" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Services</a>
-      <a href="#qr-generator" data-nav-section="qr-generator" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">QR Generator</a>
-      <a href="/your-website" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Your Website</a>
+      <div class="rounded-xl bg-slate-100 border border-slate-200 p-2 space-y-1">
+        <div class="px-2 py-1 text-[11px] font-heading uppercase tracking-wider text-burnt-600">See Demo</div>
+        <a href="/your-website" class="block px-3 py-2 rounded-lg text-sm font-semibold text-navy-900 hover:bg-slate-200">Your Website</a>
+        <a href="/your-qr" class="block px-3 py-2 rounded-lg text-sm font-semibold text-navy-900 hover:bg-slate-200">Your QR</a>
+      </div>
       <a href="#pricing" data-nav-section="pricing" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Pricing</a>
+      <a href="/circular" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-burnt-700 bg-orange-50/70 hover:bg-orange-100">Circular (FSDA 3208)</a>
       <a href="#faq" data-nav-section="faq" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">FAQ</a>
+      <a href="/blog" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 hover:bg-slate-100">Blog</a>
       <div class="pt-3 mt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         <a href="tel:+917837313315" class="text-center py-2.5 px-4 rounded-xl bg-navy-900 text-white font-heading text-xs whitespace-nowrap">
           Call Direct: +91 7837313315
@@ -908,144 +997,7 @@
     </div>
   </section>
 
-  <!-- ==================== 5. INTERACTIVE INSTANT PHARMACY COUNTER QR CODE STANDEE GENERATOR ==================== -->
-  <section id="qr-generator" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-4xl mx-auto text-center space-y-2 mb-6">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
-          Free Interactive Counter Tool
-        </span>
-        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
-          Instant Pharmacy Counter QR Standee Generator
-        </h2>
-        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-          Enter your store details to preview &amp; download your print-ready <strong class="text-white font-semibold">UP FSDA 2026 Counter QR Standee</strong>.
-        </p>
-      </div>
-
-      <div class="white-card-holder border-2 border-white rounded-3xl p-5 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-        <!-- Left Inputs (6 Cols) -->
-        <div class="lg:col-span-6 space-y-4 min-w-0">
-          <div class="border-b border-slate-200 pb-3">
-            <h3 class="font-heading text-base sm:text-lg text-navy-900">
-              1. Enter Your Pharmacy Details
-            </h3>
-            <p class="text-xs text-slate-600 mt-0.5">
-              The counter standee preview updates live on the right as you type.
-            </p>
-          </div>
-
-          <div class="space-y-3">
-            <div>
-              <label for="qrStoreName" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1">
-                Pharmacy / Medical Store Name *
-              </label>
-              <input
-                id="qrStoreName"
-                type="text"
-                value="SHREE BALAJI MEDICOS"
-                placeholder="e.g., Shree Balaji Medicos"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
-              />
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label for="qrLicenceNo" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1">
-                  Drug Licence No. (Form 20/21) *
-                </label>
-                <input
-                  id="qrLicenceNo"
-                  type="text"
-                  value="UP-GBN-20-2026-1042"
-                  placeholder="e.g., UP-GBN-20-2026-1042"
-                  class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
-                />
-              </div>
-
-              <div>
-                <label for="qrCity" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-1">
-                  City / District in UP *
-                </label>
-                <input
-                  id="qrCity"
-                  type="text"
-                  value="Noida, Uttar Pradesh"
-                  placeholder="e.g., Lucknow, Uttar Pradesh"
-                  class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
-                />
-              </div>
-            </div>
-
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <label for="qrWebsiteUrl" class="block text-xs font-semibold uppercase tracking-wider text-navy-900">
-                  Public Compliance Website URL *
-                </label>
-                <button
-                  type="button"
-                  id="resetAutoSlugBtn"
-                  class="text-[11px] font-semibold text-burnt-600 hover:text-burnt-700 underline whitespace-nowrap"
-                >
-                  Auto-sync from store name
-                </button>
-              </div>
-              <input
-                id="qrWebsiteUrl"
-                type="url"
-                value="https://papasystem.in/your-website"
-                placeholder="https://papasystem.in/your-website"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-burnt-600 focus:border-burnt-600"
-              />
-              <p class="text-[11px] text-slate-500 mt-1">
-                Default QR scans directly to our <a href="/your-website" class="text-burnt-600 font-semibold hover:underline">Your Website</a> preview page. Upon 24-hour activation, we point your QR to your store's dedicated live URL.
-              </p>
-            </div>
-          </div>
-
-          <div class="pt-1 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
-            <button
-              id="downloadStandeeBtn"
-              type="button"
-              class="btn-glossy inline-flex items-center justify-center gap-2 bg-burnt-600 hover:bg-burnt-700 text-white font-heading text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-xl shadow-md transition-all text-center"
-            >
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-              <span>Download Counter QR Standee (PNG)</span>
-            </button>
-
-            <a
-              href="#whatsapp-onboarding"
-              class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-heading text-xs sm:text-sm px-5 py-3 rounded-xl transition-colors text-center"
-            >
-              <span>Activate Live Link</span>
-            </a>
-          </div>
-
-          <p id="downloadStatusMsg" class="text-xs font-semibold text-emerald-700 hidden" role="status"></p>
-        </div>
-
-        <!-- Right Live High-Res HTML5 Canvas Standee Preview (6 Cols) -->
-        <div class="lg:col-span-6 flex flex-col items-center justify-center min-w-0">
-          <div class="w-full max-w-[290px] bg-white p-2.5 rounded-2xl border border-slate-200 shadow-xl">
-            <canvas
-              id="standeeCanvas"
-              width="720"
-              height="960"
-              aria-label="Live UP FSDA 2026 Counter QR Standee Preview"
-              class="w-full h-auto rounded-xl block"
-            ></canvas>
-          </div>
-          <p class="text-[11px] font-medium text-slate-500 mt-2 text-center">
-            High-resolution 720&times;960px print-ready card &bull; Scan with any phone camera to test URL
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== 6. TRANSPARENT PRICING SECTION ==================== -->
+  <!-- ==================== 5. TRANSPARENT PRICING SECTION ==================== -->
   <section id="pricing" class="py-10 sm:py-12 bg-navy-grid text-white border-b border-navy-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mx-auto text-center space-y-2 mb-8">
@@ -1569,10 +1521,10 @@
             </h3>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
               <li><a href="/your-website" class="hover:text-burnt-600 transition-colors font-semibold text-navy-900">Your Website (Live Preview)</a></li>
-              <li><a href="/up-fsda-rule-2026" class="hover:text-burnt-600 transition-colors">UP FSDA Rule 2026 Complete Guide</a></li>
+              <li><a href="/your-qr" class="hover:text-burnt-600 transition-colors font-semibold text-navy-900">Your QR (Counter Standee)</a></li>
+              <li><a href="/blog" class="hover:text-burnt-600 transition-colors">UP FSDA 2026 Compliance Blog</a></li>
+              <li><a href="/up-fsda-rule-2026" class="hover:text-burnt-600 transition-colors">UP FSDA Rule 2026 Guide</a></li>
               <li><a href="/circular" class="hover:text-burnt-600 transition-colors">Read Govt. Circular (3208)</a></li>
-              <li><a href="/hospital-pharmacy-ptr-ptc-mrp" class="hover:text-burnt-600 transition-colors">Hospital Pharmacy PTR / PTC / MRP</a></li>
-              <li><a href="/weekly-medicine-stock-update" class="hover:text-burnt-600 transition-colors">Weekly Medicine Stock Update Guide</a></li>
               <li><a href="/about" class="hover:text-burnt-600 transition-colors">About &amp; Author Bio (E-E-A-T)</a></li>
               <li><a href="#pricing" class="hover:text-burnt-600 transition-colors">24-Hour Setup Plans</a></li>
             </ul>
@@ -1672,313 +1624,22 @@
       });
     });
 
-    // 2. Instant Pharmacy Counter QR Standee Generator (HTML5 Canvas + Offline Fallback)
-    const qrStoreNameInput = document.getElementById('qrStoreName');
-    const qrLicenceNoInput = document.getElementById('qrLicenceNo');
-    const qrCityInput = document.getElementById('qrCity');
-    const qrWebsiteUrlInput = document.getElementById('qrWebsiteUrl');
-    const resetAutoSlugBtn = document.getElementById('resetAutoSlugBtn');
-    const downloadStandeeBtn = document.getElementById('downloadStandeeBtn');
-    const downloadStatusMsg = document.getElementById('downloadStatusMsg');
-    const standeeCanvas = document.getElementById('standeeCanvas');
-    const standeeLogoImg = new Image();
-    standeeLogoImg.crossOrigin = 'anonymous';
-    standeeLogoImg.src = '/papa-logo-mark.webp';
-    standeeLogoImg.onerror = () => {
-      if (!standeeLogoImg.src.endsWith('.png')) standeeLogoImg.src = '/papa-logo-mark.png';
-    };
-    standeeLogoImg.onload = () => {
-      renderCounterStandee();
-    };
-
-    let userEditedUrl = true;
-
-    function escapeHtml(str) {
-      return String(str).replace(/[&<>"']/g, (ch) => ({
-        '&': '&amp;',
-        '<': '&lt;',
-        '>': '&gt;',
-        '"': '&quot;',
-        "'": '&#39;',
-      }[ch]));
-    }
-
-    function slugifyStoreName(name) {
-      const cleaned = (name || '')
-        .toLowerCase()
-        .replace(/[^a-z0-9]/g, '');
-      return cleaned ? `https://${cleaned}.papasystem.in` : 'https://papasystem.in/your-website';
-    }
-
-    qrStoreNameInput.addEventListener('input', () => {
-      if (!userEditedUrl) {
-        qrWebsiteUrlInput.value = slugifyStoreName(qrStoreNameInput.value);
-      }
-      renderCounterStandee();
-    });
-
-    qrLicenceNoInput.addEventListener('input', renderCounterStandee);
-    qrCityInput.addEventListener('input', renderCounterStandee);
-
-    qrWebsiteUrlInput.addEventListener('input', () => {
-      userEditedUrl = true;
-      renderCounterStandee();
-    });
-
-    resetAutoSlugBtn.addEventListener('click', () => {
-      userEditedUrl = false;
-      qrWebsiteUrlInput.value = slugifyStoreName(qrStoreNameInput.value);
-      renderCounterStandee();
-    });
-
-    // Draw rounded rectangle helper on canvas
-    function fillRoundRect(ctx, x, y, w, h, r, fillStyle) {
-      ctx.save();
-      ctx.beginPath();
-      ctx.moveTo(x + r, y);
-      ctx.lineTo(x + w - r, y);
-      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
-      ctx.lineTo(x + w, y + h - r);
-      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
-      ctx.lineTo(x + r, y + h);
-      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
-      ctx.lineTo(x, y + r);
-      ctx.quadraticCurveTo(x, y, x + r, y);
-      ctx.closePath();
-      ctx.fillStyle = fillStyle;
-      ctx.fill();
-      ctx.restore();
-    }
-
-    // Wrap long store name cleanly on canvas
-    function drawWrappedCenteredText(ctx, text, centerX, startY, maxWidth, lineHeight, maxLines) {
-      const words = text.split(/\s+/).filter(Boolean);
-      const lines = [];
-      let currentLine = '';
-
-      for (let i = 0; i < words.length; i++) {
-        const testLine = currentLine ? `${currentLine} ${words[i]}` : words[i];
-        if (ctx.measureText(testLine).width <= maxWidth) {
-          currentLine = testLine;
-        } else {
-          if (currentLine) lines.push(currentLine);
-          currentLine = words[i];
-        }
-      }
-      if (currentLine) lines.push(currentLine);
-
-      const finalLines = lines.slice(0, maxLines);
-      finalLines.forEach((line, idx) => {
-        ctx.fillText(line, centerX, startY + idx * lineHeight);
+    // 2. See Demo Dropdown Toggle (Click & Keyboard Friendly)
+    const seeDemoDropdown = document.getElementById('seeDemoDropdown');
+    const seeDemoBtn = document.getElementById('seeDemoBtn');
+    if (seeDemoDropdown && seeDemoBtn) {
+      seeDemoBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = seeDemoDropdown.classList.toggle('is-open');
+        seeDemoBtn.setAttribute('aria-expanded', String(isOpen));
       });
-      return finalLines.length;
-    }
-
-    // Render QR matrix using qrcode-generator library or deterministic fallback pattern
-    function drawQrCodeOnCanvas(ctx, urlText, boxX, boxY, boxSize) {
-      const pad = 22;
-      const innerSize = boxSize - pad * 2;
-      fillRoundRect(ctx, boxX, boxY, boxSize, boxSize, 22, '#FFFFFF');
-
-      ctx.save();
-      ctx.strokeStyle = '#CBD5E1';
-      ctx.lineWidth = 3;
-      ctx.strokeRect(boxX + 3, boxY + 3, boxSize - 6, boxSize - 6);
-      ctx.restore();
-
-      if (typeof window.qrcode === 'function') {
-        try {
-          const qr = window.qrcode(0, 'M');
-          qr.addData(urlText || 'https://www.papasystem.in');
-          qr.make();
-          const count = qr.getModuleCount();
-          const cellSize = innerSize / count;
-
-          ctx.fillStyle = '#0F172A';
-          for (let row = 0; row < count; row++) {
-            for (let col = 0; col < count; col++) {
-              if (qr.isDark(row, col)) {
-                ctx.fillRect(
-                  Math.round(boxX + pad + col * cellSize),
-                  Math.round(boxY + pad + row * cellSize),
-                  Math.ceil(cellSize),
-                  Math.ceil(cellSize)
-                );
-              }
-            }
-          }
-          return;
-        } catch (err) {
-          // Proceed to deterministic fallback renderer below
+      document.addEventListener('click', (e) => {
+        if (!seeDemoDropdown.contains(e.target)) {
+          seeDemoDropdown.classList.remove('is-open');
+          seeDemoBtn.setAttribute('aria-expanded', 'false');
         }
-      }
-
-      // Deterministic Fallback QR Matrix Renderer (Guaranteed offline rendering)
-      const grid = 25;
-      const cell = innerSize / grid;
-      let hash = 2166136261;
-      for (let i = 0; i < urlText.length; i++) {
-        hash ^= urlText.charCodeAt(i);
-        hash = Math.imul(hash, 16777619);
-      }
-
-      function isFinder(r, c) {
-        return (r < 7 && c < 7) || (r < 7 && c >= grid - 7) || (r >= grid - 7 && c < 7);
-      }
-
-      ctx.fillStyle = '#0F172A';
-      for (let r = 0; r < grid; r++) {
-        for (let c = 0; c < grid; c++) {
-          let dark = false;
-          if (isFinder(r, c)) {
-            const lr = r >= grid - 7 ? r - (grid - 7) : r;
-            const lc = c >= grid - 7 ? c - (grid - 7) : c;
-            dark = lr === 0 || lr === 6 || lc === 0 || lc === 6 || (lr >= 2 && lr <= 4 && lc >= 2 && lc <= 4);
-          } else {
-            const bit = ((hash >>> ((r * 7 + c * 13) % 24)) ^ (r * 31 + c * 17)) & 1;
-            dark = bit === 1;
-          }
-          if (dark) {
-            ctx.fillRect(
-              Math.round(boxX + pad + c * cell),
-              Math.round(boxY + pad + r * cell),
-              Math.ceil(cell),
-              Math.ceil(cell)
-            );
-          }
-        }
-      }
+      });
     }
-
-    function renderCounterStandee() {
-      const ctx = standeeCanvas.getContext('2d');
-      const W = standeeCanvas.width;  // 720
-      const H = standeeCanvas.height; // 960
-
-      const storeName = (qrStoreNameInput.value.trim() || 'SHREE BALAJI MEDICOS').toUpperCase();
-      const licenceNo = (qrLicenceNoInput.value.trim() || 'UP-GBN-20-2026-1042').toUpperCase();
-      const city = qrCityInput.value.trim() || 'Noida, Uttar Pradesh';
-      const siteUrl = qrWebsiteUrlInput.value.trim() || 'https://papasystem.in/your-website';
-
-      // Background Crisp White Card
-      ctx.fillStyle = '#FFFFFF';
-      ctx.fillRect(0, 0, W, H);
-
-      // Top Deep Navy Header Block
-      ctx.fillStyle = '#0F172A';
-      ctx.fillRect(0, 0, W, 210);
-
-      // Diagonal Burnt Orange Geometric Accent Slash
-      ctx.save();
-      ctx.beginPath();
-      ctx.moveTo(W - 180, 0);
-      ctx.lineTo(W, 0);
-      ctx.lineTo(W, 210);
-      ctx.lineTo(W - 255, 210);
-      ctx.closePath();
-      ctx.fillStyle = '#EA580C';
-      ctx.fill();
-      ctx.restore();
-
-      // Top Header Text + Exact PAPA SYSTEM Logo Badge
-      ctx.fillStyle = '#FFFFFF';
-      ctx.textAlign = 'left';
-      ctx.font = '700 22px Montserrat, sans-serif';
-      ctx.fillText('UP FSDA 2026', 44, 66);
-      ctx.fillStyle = '#FDBA74';
-      ctx.font = '700 18px Inter, sans-serif';
-      ctx.fillText('PUBLIC COMPLIANCE PORTAL', 44, 98);
-
-      // Circular Ref Pill inside Header
-      fillRoundRect(ctx, 44, 122, 340, 42, 10, 'rgba(255,255,255,0.12)');
-      ctx.fillStyle = '#FFFFFF';
-      ctx.font = '600 16px Inter, sans-serif';
-      ctx.fillText('REF: FSDA/OC/2026-27/3208', 62, 149);
-
-      // Exact PAPA SYSTEM Emblem in Crisp White Rounded Badge on Standee Header
-      if (standeeLogoImg.complete && standeeLogoImg.naturalWidth > 0) {
-        fillRoundRect(ctx, W - 134, 48, 92, 92, 18, '#FFFFFF');
-        const lScale = Math.min(72 / standeeLogoImg.naturalWidth, 72 / standeeLogoImg.naturalHeight);
-        const lw = standeeLogoImg.naturalWidth * lScale;
-        const lh = standeeLogoImg.naturalHeight * lScale;
-        ctx.drawImage(standeeLogoImg, W - 134 + (92 - lw) / 2, 48 + (92 - lh) / 2, lw, lh);
-      }
-
-      // Pharmacy Name Section
-      ctx.textAlign = 'center';
-      ctx.fillStyle = '#0F172A';
-      ctx.font = '700 32px Montserrat, sans-serif';
-      const lineCount = drawWrappedCenteredText(ctx, storeName, W / 2, 266, W - 88, 40, 2);
-
-      const badgeY = lineCount > 1 ? 332 : 296;
-
-      // City Subline
-      ctx.fillStyle = '#475569';
-      ctx.font = '600 19px Inter, sans-serif';
-      ctx.fillText(city, W / 2, badgeY);
-
-      // Drug Licence Pill Badge
-      const pillW = 500;
-      const pillX = (W - pillW) / 2;
-      fillRoundRect(ctx, pillX, badgeY + 18, pillW, 44, 12, '#FFF7ED');
-      ctx.strokeStyle = '#EA580C';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(pillX, badgeY + 18, pillW, 44);
-      ctx.fillStyle = '#C2410C';
-      ctx.font = '700 18px Inter, sans-serif';
-      ctx.fillText(`D.L. NO: ${licenceNo}`, W / 2, badgeY + 46);
-
-      // Scannable QR Code Container
-      const qrBoxSize = 310;
-      const qrBoxX = (W - qrBoxSize) / 2;
-      const qrBoxY = badgeY + 84;
-      drawQrCodeOnCanvas(ctx, siteUrl, qrBoxX, qrBoxY, qrBoxSize);
-
-      // Scan Instruction Banner
-      const scanY = qrBoxY + qrBoxSize + 36;
-      ctx.fillStyle = '#0F172A';
-      ctx.font = '700 18px Montserrat, sans-serif';
-      ctx.fillText('SCAN TO VERIFY LICENCE, PHARMACIST & WEEKLY STOCK', W / 2, scanY);
-
-      // Live Website URL Pill
-      ctx.fillStyle = '#EA580C';
-      ctx.font = '600 18px Inter, sans-serif';
-      const displayUrl = siteUrl.length > 46 ? siteUrl.slice(0, 43) + '...' : siteUrl;
-      ctx.fillText(displayUrl, W / 2, scanY + 34);
-
-      // Bottom Burnt Orange & Deep Navy Footer Bars
-      ctx.fillStyle = '#EA580C';
-      ctx.fillRect(0, H - 96, W, 46);
-      ctx.fillStyle = '#FFFFFF';
-      ctx.font = '700 17px Montserrat, sans-serif';
-      ctx.fillText('POWERED BY PAPA SYSTEM • MSME UDYAM-UP-28-0255774', W / 2, H - 67);
-
-      ctx.fillStyle = '#090E1A';
-      ctx.fillRect(0, H - 50, W, 50);
-      ctx.fillStyle = '#FDE68A';
-      ctx.font = '600 16px Inter, sans-serif';
-      ctx.fillText('SUPPORT: +91 7837313315  |  WWW.PAPASYSTEM.IN', W / 2, H - 19);
-    }
-
-    downloadStandeeBtn.addEventListener('click', () => {
-      try {
-        const cleanSlug = (qrStoreNameInput.value.trim() || 'pharmacy')
-          .toLowerCase()
-          .replace(/[^a-z0-9]+/g, '-');
-        const link = document.createElement('a');
-        link.download = `${cleanSlug}-up-fsda-counter-qr-standee.png`;
-        link.href = standeeCanvas.toDataURL('image/png');
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-
-        downloadStatusMsg.textContent = 'Counter QR Standee PNG downloaded! Ready to print and paste near your billing counter.';
-        downloadStatusMsg.classList.remove('hidden');
-      } catch (err) {
-        downloadStatusMsg.textContent = 'Preview ready above — right-click or long-press the standee image to save.';
-        downloadStatusMsg.classList.remove('hidden');
-      }
-    });
 
     // 3. Plan Pre-selection & Smooth Scroll to WhatsApp Onboarding Form
     function choosePlanAndScroll(planName, storeType) {
@@ -2109,7 +1770,7 @@
     }
 
     // 7. Active Navigation Section Underline (Click + Scrollspy)
-    const navSectionIds = ['home', 'services', 'qr-generator', 'pricing', 'faq'];
+    const navSectionIds = ['home', 'services', 'pricing', 'faq'];
     const allNavLinks = document.querySelectorAll('[data-nav-section]');
 
     function setActiveNavSection(sectionId) {
@@ -2166,10 +1827,8 @@
 
     // Initialize Dynamic Components on Load
     window.addEventListener('DOMContentLoaded', () => {
-      renderCounterStandee();
       updateActiveSectionOnScroll();
     });
-    window.addEventListener('load', renderCounterStandee);
   </script>
 </body>
 </html>
