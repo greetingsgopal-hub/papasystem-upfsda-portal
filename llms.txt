@@ -11,7 +11,9 @@ PAPA SYSTEM builds and maintains login-free public compliance websites, weekly 7
 - Hospital Pharmacy Enterprise: INR 4,999/year — Everything in Pro (including PAPA Sync Agent + 52 weekly auto stock updates) plus full Manufacturer, Brand, Generic Salt, PTR, PTC, and MRP ledger, 24x7 multi-shift pharmacist roster, dedicated account manager.
 
 ## PAPA Sync Agent
-- PAPA Sync Agent: Windows folder-sync program installed during onboarding on Marg/billing PC, auto-publishes weekly stock export, included in Pro (Rs2,999/yr) and Hospital (Rs4,999/yr) plans, no extra charge. Status: onboarding installation, not a public download. Works with Marg / Vyapar exports (independent service, not affiliated with Marg).
+- PAPA Sync Agent: Windows folder-sync program for Marg/billing PC, auto-publishes weekly stock export (30-second export, rest automatic + WhatsApp confirmation), included in Pro (Rs2,999/yr) and Hospital (Rs4,999/yr) plans, no extra charge. Status: remote onboarding setup by PAPA SYSTEM, not a public download. Works with Marg / Vyapar exports (independent service, not affiliated with Marg).
+- Installation: done remotely by PAPA SYSTEM via AnyDesk during onboarding (~5 minutes). Dealer does not install anything and makes no visit. Chemist only shares a code.
+- Fallback: WhatsApp Excel file option if remote install is not possible (old PC, internet issue, or Vyapar/mobile-only store).
 
 ## Key Pages
 - Home & Live Interactive Tools: https://papasystem.in/
