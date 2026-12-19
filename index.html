@@ -112,7 +112,7 @@
           {
             "@type": "Offer",
             "name": "Pro Pharmacy + Automated Stock",
-            "description": "Everything in Starter Retail Plan plus PAPA Sync Agent (Windows folder-sync program set up remotely by PAPA SYSTEM via AnyDesk on your Marg/billing PC during onboarding, ~5 minutes — you only share a code) + 52 weekly auto stock updates (WhatsApp Excel file fallback if remote install not possible or for Vyapar/mobile-only stores), Custom .IN Domain Setup & DNS Configuration, and Priority Drug Inspector Audit Support.",
+            "description": "Everything in Starter Retail Plan plus PAPA Sync Agent (automated weekly stock publishing compatible with any pharmacy billing software) + 52 weekly auto stock updates, Custom .IN Domain Setup & DNS Configuration, and Priority Drug Inspector Audit Support.",
             "price": "2999",
             "priceCurrency": "INR",
             "availability": "https://schema.org/InStock",
@@ -146,7 +146,7 @@
             "name": "2. How frequently must our medicine stock list be updated?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Under the directive, available medicine stock must be updated at least once every 7 days with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, PAPA SYSTEM sets up PAPA Sync Agent remotely via AnyDesk (~5 minutes — you only share a code) so your 30-second Marg stock export publishes automatically with the date stamp and WhatsApp confirmation. If remote install is not possible or you use Vyapar/mobile-only, the WhatsApp Excel file option is included; Starter uses self-service upload."
+              "text": "Under the directive, available medicine stock must be updated at least once every 7 days with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, PAPA Sync Agent keeps your weekly stock published automatically with a visible date stamp and WhatsApp confirmation (compatible with any pharmacy billing software). The Starter plan uses self-service upload."
             }
           },
           {
@@ -186,15 +186,15 @@
             "name": "7. PAPA Sync Agent kya hai? Kya iska alag charge hai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "PAPA Sync Agent ek chhota Windows program hai jo Marg/billing computer ke liye bana hai. Installation PAPA team khud AnyDesk se 5 minute me remote karegi — dealer ya aapko kahin jaane ya technical kaam karne ki zarurat nahi, aapko sirf ek code batana hai (public download nahi hai). Uske baad har hafte sirf 30-second stock export, baaki automatic publish + WhatsApp confirmation. Agent ka koi alag charge nahi hai, Pro (₹2,999/yr) aur Hospital (₹4,999/yr) plan me included hai."
+              "text": "PAPA Sync Agent hamara smart automated weekly stock publishing tool hai jo aapki pharmacy website par har hafte medicine stock aur Last Updated date ko seamlessly update rakhta hai. Iska koi alag charge nahi hai — ye Pro aur Hospital plans me included hai."
             }
           },
           {
             "@type": "Question",
-            "name": "8. Mere paas Marg nahi, Vyapar hai to?",
+            "name": "8. Mere paas Marg nahi, Vyapar ya koi aur pharmacy software hai to?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Koi dikkat nahi — PAPA Sync Agent Marg / Vyapar export ke saath kaam karta hai. Computer/internet ki dikkat ho, remote install sambhav na ho, ya aap Vyapar / mobile-only store chalate hon, to WhatsApp par Excel/CSV stock file bhejne ka option bhi Pro aur Hospital plans me included hai."
+              "text": "Koi dikkat nahi — PAPA Sync Agent kisi bhi pharmacy billing software (Marg, Vyapar, Busy, Redbook, Tally, ya Excel/CSV) ke saath integrate ho sakta hai. Mobile-only stores ke liye WhatsApp par stock file bhejne ka option bhi available hai."
             }
           }
         ]
@@ -577,59 +577,6 @@
       box-shadow: 0 10px 24px -10px rgba(2, 6, 23, 0.45);
     }
 
-    /* PAPA Sync Agent Highlight Banner inside Services */
-    .sync-agent-banner {
-      margin-top: 14px;
-      background: #FFFFFF;
-      color: #0F172A;
-      border-radius: 16px;
-      border: 2px solid #FFFFFF;
-      border-left: 5px solid #EA580C;
-      padding: 14px 18px;
-      box-shadow: 0 14px 28px -12px rgba(2, 6, 23, 0.55);
-    }
-    .sync-agent-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-    .sync-agent-title {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 15px;
-      color: #0F172A;
-      margin: 0;
-    }
-    .sync-agent-pill {
-      display: inline-block;
-      background: #FFF7ED;
-      border: 1px solid #FED7AA;
-      color: #C2410C;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 3px 9px;
-      border-radius: 9999px;
-      white-space: nowrap;
-    }
-    .sync-agent-body {
-      margin: 0;
-      font-size: 12.5px;
-      line-height: 1.5;
-      color: #334155;
-    }
-    .sync-agent-note {
-      margin: 6px 0 0;
-      font-size: 11.5px;
-      line-height: 1.45;
-      color: #475569;
-    }
-
     /* Sticky Mobile Bottom CTA Bar (Never Covers Footer) */
     .mobile-sticky-cta {
       display: none;
@@ -941,7 +888,7 @@
                 MSME Registered: <span class="text-burnt-600">UDYAM-UP-28-0255774</span>
               </p>
               <p class="text-xs text-slate-600 mt-0.5">
-                All 75 UP Districts &bull; PAPA Sync Agent (Remote AnyDesk Setup) &bull; Support: <a href="tel:+917837313315" class="text-navy-900 font-semibold underline decoration-burnt-600">+91 7837313315</a>
+                All 75 UP Districts &bull; PAPA Sync Agent Included &bull; Support: <a href="tel:+917837313315" class="text-navy-900 font-semibold underline decoration-burnt-600">+91 7837313315</a>
               </p>
             </div>
           </div>
@@ -1185,11 +1132,11 @@
               PAPA Sync Agent &mdash; Weekly Stock Auto-Publish
             </h3>
             <p class="text-xs text-slate-600 leading-snug">
-              PAPA team AnyDesk se 5 min me remote laga degi. Har hafte sirf 30-second Marg export, baaki automatic publish + WhatsApp confirmation.
+              Automated weekly stock publishing compatible with any pharmacy billing software &mdash; keeps your live stock and Last Updated date fresh.
             </p>
           </div>
           <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] font-semibold text-burnt-600">
-            &check; Remote AnyDesk Setup by PAPA Team
+            &check; Included in Pro &amp; Hospital Plans
           </div>
         </div>
 
@@ -1234,20 +1181,6 @@
             &check; PTR / PTC / MRP &amp; Generic Salt Columns Included
           </div>
         </div>
-      </div>
-
-      <!-- PAPA Sync Agent Highlight Strip -->
-      <div class="sync-agent-banner">
-        <div class="sync-agent-head">
-          <h3 class="sync-agent-title">PAPA Sync Agent &mdash; hum remote laga denge, aapko kuch install nahi karna</h3>
-          <span class="sync-agent-pill">Included in Pro &amp; Hospital &bull; No Extra Charge</span>
-        </div>
-        <p class="sync-agent-body">
-          Onboarding par hamari team <strong class="text-navy-900">AnyDesk se 5 minute me</strong> aapke Marg computer par <strong class="text-navy-900">Sync Agent remote laga degi</strong> (public download nahi hai). Aapko sirf ek code batana hai. Uske baad har hafte <strong class="text-navy-900">sirf 30-second stock export</strong>, baaki automatic publish + WhatsApp confirmation. Agent ka koi alag charge nahi, Pro/Hospital plan me included hai.
-        </p>
-        <p class="sync-agent-note">
-          <strong class="text-navy-900">Fallback:</strong> Computer/internet ki dikkat ho ya aap Vyapar / mobile-only store chalate hon, to WhatsApp par Excel file ka option bhi hai. Marg / Vyapar export ke saath kaam karta hai.
-        </p>
       </div>
     </div>
   </section>
@@ -1330,7 +1263,7 @@
               <span class="text-xs font-semibold text-slate-500">/ year</span>
             </div>
             <p class="text-xs text-slate-600 mt-1 leading-snug">
-              Sirf 30-second export, baaki automatic &mdash; PAPA team AnyDesk se 5 min me remote laga degi.
+              Automated weekly stock publishing with PAPA Sync Agent &mdash; compatible with any pharmacy software.
             </p>
 
             <ul class="pricing-list">
@@ -1412,7 +1345,7 @@
       <!-- Compact Why Not ₹499 Self-Serve Strip + Terms Link -->
       <div class="pricing-vs-strip flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <p>
-          <strong class="text-burnt-600">Why not a &#8377;499 self-serve plan?</strong> &#8377;499 self-serve me har hafte khud upload karna padta hai. PAPA Pro &amp; Hospital me hamari team <strong>AnyDesk se 5 minute me PAPA Sync Agent remote laga degi</strong> &mdash; sirf 30-second export ke baad stock automatic publish + WhatsApp confirmation, koi alag charge nahi (WhatsApp Excel fallback bhi).
+          <strong class="text-burnt-600">Why not a &#8377;499 self-serve plan?</strong> &#8377;499 self-serve me har hafte khud upload karna padta hai. PAPA Pro &amp; Hospital me <strong>PAPA Sync Agent</strong> included hai jo kisi bhi pharmacy software ke saath aapki website par weekly stock aur date stamp ko seamlessly update rakhta hai &mdash; koi alag charge nahi.
         </p>
         <a href="/terms" class="shrink-0 text-navy-900 hover:text-burnt-600 font-semibold underline whitespace-nowrap">
           Renewal &amp; Refund Terms
@@ -1587,200 +1520,200 @@
   <!-- ==================== 9. INSPECTION & COMPLIANCE FAQ ACCORDION ==================== -->
   <section id="faq" class="viewport-section compact-section bg-navy-grid text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center space-y-2 mb-5">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-burnt-600 text-white font-heading text-[11px] uppercase tracking-wider">
+      <div class="text-center space-y-1 mb-3">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-burnt-600 text-white font-heading text-[10px] uppercase tracking-wider">
           Inspection &amp; Compliance FAQ
         </span>
-        <h2 class="font-heading text-2xl sm:text-3xl text-white tracking-tight">
+        <h2 class="font-heading text-xl sm:text-2xl text-white tracking-tight">
           Frequently Asked Questions on UP FSDA 2026 Rules
         </h2>
       </div>
 
       <!-- Concise AI Search / GEO Quick-Reference Answers -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-5">
-        <article class="white-card-holder rounded-2xl p-4 border-l-4 border-l-burnt-600">
-          <h3 class="font-heading text-sm text-navy-900 mb-1">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3">
+        <article class="white-card-holder rounded-2xl p-3.5 border-l-4 border-l-burnt-600">
+          <h3 class="font-heading text-xs sm:text-sm text-navy-900 mb-1">
             What is the UP FSDA new rule (2026)?
           </h3>
-          <p class="text-xs text-slate-700 leading-relaxed">
+          <p class="text-xs text-slate-700 leading-snug">
             Under UP FSDA Circular <strong class="text-navy-900">FSDA/OC/2026-27/3208</strong> (effective November 1, 2026), all licensed Uttar Pradesh retail and hospital pharmacies must maintain a public login-free website showing valid Form 20/21 drug licences, UPPC pharmacist photo, weekly medicine stock updates, and a billing counter QR code.
           </p>
         </article>
-        <article class="white-card-holder rounded-2xl p-4 border-l-4 border-l-navy-900">
-          <h3 class="font-heading text-sm text-navy-900 mb-1">
+        <article class="white-card-holder rounded-2xl p-3.5 border-l-4 border-l-navy-900">
+          <h3 class="font-heading text-xs sm:text-sm text-navy-900 mb-1">
             How to display weekly medicine stock online in UP?
           </h3>
-          <p class="text-xs text-slate-700 leading-relaxed">
-            Export your available medicine stock list every 7 days (Marg / Vyapar export ke saath kaam karta hai). On Pro &amp; Hospital plans, <strong class="text-navy-900">PAPA SYSTEM</strong> sets up <strong class="text-navy-900">PAPA Sync Agent</strong> remotely via AnyDesk (~5 minutes &mdash; you only share a code) so your 30-second export publishes automatically with a visible date stamp, plus PTR/PTC/MRP for hospital pharmacies. Computer/internet ki dikkat ho ya Vyapar/mobile-only store ho, to WhatsApp Excel file option bhi hai; Starter uses self-service upload.
+          <p class="text-xs text-slate-700 leading-snug">
+            Publish your available medicine stock list every 7 days with a visible last-updated timestamp (plus Manufacturer, Brand, Generic Salt, PTR, PTC, and MRP for hospital pharmacies). <strong class="text-navy-900">PAPA Sync Agent</strong> integrates with any pharmacy billing software to keep your weekly stock published automatically on Pro &amp; Hospital plans; Starter uses self-service upload.
           </p>
         </article>
       </div>
 
-      <div class="space-y-2.5" id="faqAccordion">
+      <div class="space-y-1.5" id="faqAccordion">
         <!-- FAQ 1 (Crisp White Card Holder) -->
-        <div class="faq-card is-open white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
-            aria-expanded="true"
+            aria-expanded="false"
             aria-controls="faqBody1"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>1. Who must follow UP FSDA Circular FSDA/OC/2026-27/3208?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody1" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <div id="faqBody1" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
               Every licensed retail medical store (Form 20 / Form 21) and every hospital-attached or indoor pharmacy across all 75 districts of Uttar Pradesh must maintain a publicly accessible website displaying valid drug licences, registered pharmacist credentials, weekly medicine stock status, and a scannable QR code at the billing counter.
             </p>
           </div>
         </div>
 
         <!-- FAQ 2 (Crisp White Card Holder) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody2"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>2. How frequently must our medicine stock list be updated?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody2" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Under the directive, available medicine stock must be updated <strong class="text-navy-900 font-semibold">at least once every 7 days</strong> with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, <strong class="text-navy-900 font-semibold">PAPA SYSTEM</strong> sets up <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> remotely via AnyDesk (~5 minutes &mdash; you only share a code) so your 30-second Marg stock export publishes automatically with the date stamp and WhatsApp confirmation. If remote install is not possible or you use Vyapar/mobile-only, the WhatsApp Excel file option is included; Starter uses self-service upload.
+          <div id="faqBody2" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
+              Under the directive, available medicine stock must be updated <strong class="text-navy-900 font-semibold">at least once every 7 days</strong> with a clear last-updated date timestamp visible on the public webpage. On our Pro and Hospital plans, <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> keeps your weekly stock published automatically with a visible date stamp and WhatsApp confirmation (compatible with any pharmacy billing software). The Starter plan uses self-service upload.
             </p>
           </div>
         </div>
 
         <!-- FAQ 3 (Crisp White Card Holder) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody3"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>3. What extra pricing disclosures apply to Hospital Pharmacies?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody3" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <div id="faqBody3" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
               In addition to drug licences, pharmacist photo, and weekly stock, hospital pharmacies must publicly display each medicine's <strong class="text-navy-900 font-semibold">Manufacturer Name, Brand Name, Generic Salt/Molecule, PTR (Price to Retailer), PTC (Price to Consumer), and printed MRP</strong> so patients and inspectors can verify transparent pricing.
             </p>
           </div>
         </div>
 
         <!-- FAQ 4 (Crisp White Card Holder) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody4"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>4. What happens if a Drug Inspector issues a 7-day show-cause notice?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody4" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <div id="faqBody4" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
               During ongoing district inspection drives, stores without a live public website or counter QR are typically served a <strong class="text-navy-900 font-semibold">7-day show-cause notice</strong> before suspension proceedings begin. If you have received a notice, call or WhatsApp <a href="tel:+917837313315" class="text-burnt-600 font-semibold underline">+91 7837313315</a> with the notice photo&mdash;we prioritize rapid 24-hour setup so you can share your live URL and QR, while only the authority can decide your case.
             </p>
           </div>
         </div>
 
         <!-- FAQ 5 (Crisp White Card Holder) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody5"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>5. How fast will my pharmacy website and counter QR go live?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody5" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <div id="faqBody5" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
               Your complete compliance portal and printable counter QR standee go live within <strong class="text-navy-900 font-semibold">24 hours</strong> of receiving your Form 20/21 drug licence copy, pharmacist photo &amp; UPPC registration number, and initial stock list on WhatsApp.
             </p>
           </div>
         </div>
 
         <!-- FAQ 6 (Crisp White Card Holder) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody6"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>6. Are you approved by UP FSDA, or an independent MSME service?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody6" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <div id="faqBody6" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
               No&mdash;<strong class="text-navy-900 font-semibold">PAPA SYSTEM</strong> is an independent Government of India MSME Udyam Registered software service (<strong class="text-navy-900 font-semibold">UDYAM-UP-28-0255774</strong>, NIC Code 62013, Greater Noida), not affiliated with or endorsed by UP FSDA. No software vendor is government-approved for this; we help publish the information reported as required.
             </p>
           </div>
         </div>
 
         <!-- FAQ 7 (PAPA Sync Agent) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody7"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
             <span>7. PAPA Sync Agent kya hai? Kya iska alag charge hai?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody7" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> ek chhota Windows program hai jo Marg/billing computer ke liye bana hai. <strong class="text-navy-900 font-semibold">Installation PAPA team khud AnyDesk se 5 minute me remote karegi</strong> &mdash; dealer ya aapko kahin jaane ya technical kaam karne ki zarurat nahi, aapko sirf ek code batana hai (public download nahi hai). Uske baad har hafte sirf 30-second stock export, baaki automatic publish + WhatsApp confirmation. Agent ka koi alag charge nahi hai, Pro (&#8377;2,999/yr) aur Hospital (&#8377;4,999/yr) plan me included hai.
+          <div id="faqBody7" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
+              <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> hamara smart automated weekly stock publishing tool hai jo aapki pharmacy website par har hafte medicine stock aur Last Updated date ko seamlessly update rakhta hai. Iska koi alag charge nahi hai &mdash; ye Pro aur Hospital plans me included hai.
             </p>
           </div>
         </div>
 
-        <!-- FAQ 8 (Vyapar / Mobile-Only Stores) -->
-        <div class="faq-card white-card-holder border-2 border-white rounded-2xl overflow-hidden">
+        <!-- FAQ 8 (Any Pharmacy Billing Software) -->
+        <div class="faq-card white-card-holder border-2 border-white rounded-xl overflow-hidden">
           <button
             type="button"
             onclick="toggleFaqCard(this)"
             aria-expanded="false"
             aria-controls="faqBody8"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-heading text-sm sm:text-base text-navy-900 hover:bg-orange-50/50 transition-colors"
+            class="w-full px-4 sm:px-5 py-2.5 text-left flex items-center justify-between gap-3 font-heading text-xs sm:text-sm text-navy-900 hover:bg-orange-50/50 transition-colors"
           >
-            <span>8. Mere paas Marg nahi, Vyapar hai to?</span>
-            <svg class="faq-arrow w-5 h-5 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <span>8. Mere paas Marg nahi, Vyapar ya koi aur pharmacy software hai to?</span>
+            <svg class="faq-arrow w-4 h-4 text-burnt-600 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div id="faqBody8" class="faq-body px-5 sm:px-6">
-            <p class="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Koi dikkat nahi &mdash; PAPA Sync Agent Marg / Vyapar export ke saath kaam karta hai. Computer/internet ki dikkat ho, remote install sambhav na ho, ya aap Vyapar / mobile-only store chalate hon, to <strong class="text-navy-900 font-semibold">WhatsApp par Excel/CSV stock file bhejne ka option</strong> bhi Pro aur Hospital plans me included hai.
+          <div id="faqBody8" class="faq-body px-4 sm:px-5">
+            <p class="pb-3 text-xs text-slate-600 leading-relaxed">
+              Koi dikkat nahi &mdash; <strong class="text-navy-900 font-semibold">PAPA Sync Agent</strong> kisi bhi pharmacy billing software (Marg, Vyapar, Busy, Redbook, Tally, ya Excel/CSV) ke saath integrate ho sakta hai. Mobile-only stores ke liye WhatsApp par stock file bhejne ka option bhi available hai.
             </p>
           </div>
         </div>
